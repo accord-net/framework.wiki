@@ -1,1 +1,1 @@
-Welcome to the Accord.NET-Framework wiki!
+Check more about the project at the [Accord.NET Framework project page](http://accord.googlecode.com)
