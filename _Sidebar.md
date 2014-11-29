@@ -1,1 +1,15 @@
+0. [Accord.NET Framework](https://github.com/accord-net/framework/wiki)
+1. [Getting started](Getting-started)
+2. [How to use](How-to-use)
+2.1. [Classification](Classification)
+2.2. [Regression](Regression)
+2.3. [Clustering](Clustering)
+2.4. [Distributions](Distributions)
+2.5. [Hypothesis Tests](Hypothesis-Tests)
+2.6. [Kernel Methods](Kernel-Methods)
+2.7. [Imaging](Imaging)
+2.8. [Audio](Audio)
+2.9. [Vision](Vision)
+3. [Sample applications](Sample-applications)
+
 Help improve this wiki! Those pages can be edited by anyone that would like to contribute examples and documentation to the framework.
