@@ -1,1 +1,1 @@
-[Download the latest version of the .NET machine learning framework](https://github.com/accord-net/framework/releases/download/v2.13.1/Accord.NET-2.13.1-installer.exe) or install it [through NuGet](http://www.nuget.org/packages?q=Accord.NET).
+[Download the latest version of the .NET machine learning framework](https://github.com/accord-net/framework/releases) or install it [through NuGet](http://www.nuget.org/packages?q=Accord.NET).
