@@ -59,6 +59,39 @@ ScatterplotBox.Show("Naive Bayes results", inputs, answers)
 
 ## Support Vector Machines
 
+### Linear
+
+```csharp
+// Create a linear binary machine with 2 inputs
+var svm = new SupportVectorMachine(inputs: 2);
+
+// Create a L2-regularized L2-loss optimization algorithm for
+// the dual form of the learning problem. This is *exactly* the
+// same method used by LIBLINEAR when specifying -s 1 in the 
+// command line (i.e. L2R_L2LOSS_SVC_DUAL).
+//
+var teacher = new LinearCoordinateDescent(svm, inputs, outputs);
+
+// Teach the vector machine
+double error = teacher.Run();
+
+// Classify the samples using the model
+int[] answers = inputs.Apply(svm.Compute).Apply(System.Math.Sign);
+
+// Plot the results
+ScatterplotBox.Show("Expected results", inputs, outputs);
+ScatterplotBox.Show("LinearSVM results", inputs, answers);
+
+// Grab the index of multipliers higher than 0
+int[] idx = teacher.Lagrange.Find(x => x > 0); 
+
+// Select the input vectors for those
+double[][] sv = inputs.Submatrix(idx);
+
+// Plot the support vectors selected by the machine
+ScatterplotBox.Show("Support vectors", sv).Hold();
+```
+### Kernel
 ## Decision Trees
 
 ```csharp
