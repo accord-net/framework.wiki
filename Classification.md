@@ -92,6 +92,40 @@ double[][] sv = inputs.Submatrix(idx);
 ScatterplotBox.Show("Support vectors", sv).Hold();
 ```
 ### Kernel
+
+```csharp
+// Estimate the kernel from the data
+var gaussian = Gaussian.Estimate(inputs);
+
+// Create a Gaussian binary support machine with 2 inputs
+var svm = new KernelSupportVectorMachine(gaussian, inputs: 2);
+
+// Create a new Sequential Minimal Optimization (SMO) learning 
+// algorithm and estimate the complexity parameter C from data
+var teacher = new SequentialMinimalOptimization(svm, inputs, outputs)
+{
+    UseComplexityHeuristic = true
+};
+
+// Teach the vector machine
+double error = teacher.Run();
+
+// Classify the samples using the model
+int[] answers = inputs.Apply(svm.Compute).Apply(System.Math.Sign);
+
+// Plot the results
+ScatterplotBox.Show("Expected results", inputs, outputs);
+ScatterplotBox.Show("GaussianSVM results", inputs, answers);
+
+// Grab the index of multipliers higher than 0
+int[] idx = teacher.Lagrange.Find(x => x > 0);
+
+// Select the input vectors for those
+double[][] sv = inputs.Submatrix(idx);
+
+// Plot the support vectors selected by the machine
+ScatterplotBox.Show("Support vectors", sv).Hold();
+```
 ## Decision Trees
 
 ```csharp
