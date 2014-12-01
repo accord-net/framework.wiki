@@ -15,8 +15,6 @@
 
 Help improve this wiki! Those pages can be edited by anyone that would like to contribute examples and documentation to the framework.
 
-Have you found this software useful? Consider donating *US$10* so it can get even better!
+Have you found this software useful? Consider donating **only U$10** so it can get even better! This software is completely free and will **always stay free**. Enjoy!
 
-[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N4Q6YQSPWN8BG)
-
-This software is completely free and will *always stay free*. Enjoy!
+ [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N4Q6YQSPWN8BG)
