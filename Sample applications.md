@@ -13,7 +13,7 @@ This sample application shows how to use the [K-Means clustering algorithm](http
 
 Color clustering sample application
 
-## Handwriting recognition (Multi-class Kernel SVM)
+## Handwriting recognition (Multi-class SVMs)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Handwriting%20(SVMs))
