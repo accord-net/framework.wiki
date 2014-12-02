@@ -12,3 +12,14 @@ This sample application shows how to use the [K-Means clustering algorithm](http
 ![Color clustering sample application](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)
 
 Color clustering sample application
+
+## Handwriting recognition (Multi-class Kernel SVM)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Handwriting%20(SVMs))
+
+This sample application shows how to perform handwritten digit recognition using [Multi-class Kernel Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm).
+
+![Recognition of handwritten digits with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)
+
+Handwritten digits with SVMs sample application
