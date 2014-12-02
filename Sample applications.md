@@ -33,6 +33,6 @@ Handwritten digits with SVMs sample application
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-kda.png)
+![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)
 
 Handwritten digits with KDA sample application
