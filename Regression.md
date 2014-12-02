@@ -6,9 +6,15 @@ In a regression problem, we would typically have some input vectors *x* and some
 
 ## Linear Regression
 
+See [Simple Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_SimpleLinearRegression.htm)
+
 ## Multivariate Linear Regression
 
+See [Multivariate Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_MultivariateLinearRegression.htm)
+
 ## Multiple Linear Regression
+
+See [Multiple Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_MultipleLinearRegression.htm) and [Partial Least Squares](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_PartialLeastSquaresAnalysis.htm)
 
 ## Logistic Regression 
 
@@ -21,3 +27,5 @@ In a regression problem, we would typically have some input vectors *x* and some
 # Variations
 
 ## Regression models censored in time
+
+See [Cox's Proportional Hazards Model](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_ProportionalHazards.htm)
