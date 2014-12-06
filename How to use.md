@@ -44,6 +44,14 @@ Video capturing is done using AForge.NET.
 
 ## Manipulating matrices
 
+## Data preprocessing
+
+Before attempting to learn a machine learning model, a good practice is to preprocess, normalize and clean your data. One of the simplest ways to normalize data is by [transforming them to Z-scores](http://accord-framework.net/docs/html/M_Accord_Statistics_Tools_ZScores_2.htm). In order to transform your data to Z-Scores, you can use the following method:
+
+```csharp
+double[][] scores = Accord.Statistics.Tools.ZScores(inputs);
+```
+
 ## Learning from input and output pairs
 
 ## Finding similarity groups in data
