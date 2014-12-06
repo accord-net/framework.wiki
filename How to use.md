@@ -52,6 +52,17 @@ Before attempting to learn a machine learning model, a good practice is to prepr
 double[][] scores = Accord.Statistics.Tools.ZScores(inputs);
 ```
 
+In case you would like to [subtract the mean from your data, you can use the Center method](http://accord-framework.net/docs/html/M_Accord_Statistics_Tools_Center_4.htm)
+
+```csharp
+double[][] centered = Accord.Statistics.Tools.Center(inputs);
+```
+And to [divide by the standard deviation you can use the Standardize method](http://accord-framework.net/docs/html/M_Accord_Statistics_Tools_Standardize_4.htm)
+
+```csharp
+double[][] standard = Accord.Statistics.Tools.Standardize(inputs);
+```
+
 ## Learning from input and output pairs
 
 ## Finding similarity groups in data
