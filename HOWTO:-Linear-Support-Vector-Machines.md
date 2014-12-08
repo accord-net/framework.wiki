@@ -1,4 +1,4 @@
-# Linear-SVM: Mastering linear support vector machines
+# Linear support vector machines
 
 Besides the name, linear machines can be learned with or without the use of kernels. If the problem is known to be non-linearly separable, you can still use any kernel that implements the [ITransform interface](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_ITransform.htm) to explictly transform input points into a kernel space and perform linear classification in this extended space.
 
