@@ -149,7 +149,7 @@ ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
 
 
-## Learning a LIBLINEAR/LIBSVM classification problem
+## Learning a LIBLINEAR/LIBSVM problem
 
 ```csharp
 // Create a new LibSVM sparse format data reader
