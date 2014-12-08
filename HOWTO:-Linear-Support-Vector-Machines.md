@@ -4,7 +4,7 @@ Besides the name, linear machines can be learned with or without the use of kern
 
  - Download the sample project containing the all source code below and the framework's NuGet packages.
 
-## Learning a linearly separable AND problem (without kernels)
+## Learning without kernels
 
 ```csharp
 // Create a simple binary AND
@@ -61,7 +61,7 @@ ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
 
 
-## Learning a non-linearly separable XOR problem (with kernels)
+## Learning with kernels
 
 ```csharp
 // Create a simple binary XOR
@@ -149,7 +149,7 @@ ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
 
 
-## Learning a LIBLINEAR/LIBSVM classification problem in sparse format
+## Learning a LIBLINEAR/LIBSVM classification problem
 
 ```csharp
 // Create a new LibSVM sparse format data reader
