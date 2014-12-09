@@ -33,7 +33,7 @@ int[] outputs = problem.GetColumn(2).ToInt32();
 // Plot the problem on screen
 ScatterplotBox.Show("AND", inputs, outputs).Hold();
 ```
-https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20%5Bon%20hold%5D.png
+![Binary AND classification problem](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20%5Bon%20hold%5D.png)
 
 The AND problem is considered a linearly separable problem because we can easily draw a simple line that separates the red dots from the blue dots.
 
@@ -65,7 +65,8 @@ int[] answers = inputs.Apply(x => Math.Sign(svm.Compute(x)));
 // Plot the results
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
-https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20SVM's%20answer%20%5Bon%20hold%5D.png
+
+![SVM's outputs for the AND classification problem](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20SVM's%20answer%20%5Bon%20hold%5D.png)
 
 As we can see, as expected, the SVM's answer perfectly match the expected results for an AND function. As such, we can see that a linear SVM was perfectly able to learn the AND function without effort.
 
@@ -98,7 +99,7 @@ int[] outputs = problem.GetColumn(2).ToInt32();
 // Plot the problem on screen
 ScatterplotBox.Show("XOR", inputs, outputs).Hold();
 ```
-https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20%5Bon%20hold%5D.png
+![XOR binary classification problem](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20%5Bon%20hold%5D.png)
 
 The XOR problem is considered a non-linearly separable problem because we cannot simply draw a line that separates the red dots from the blue dots.
 
@@ -131,7 +132,8 @@ int[] answers = inputs.Apply(x => Math.Sign(svm.Compute(x)));
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
 
-https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D.png
+![SVM's outputs for the XOR classification problem](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D.png)
+
 As we can see, a linear SVM cannot learn the binary XOR function. The output the machine produces differs from what we have been expecting. This happens because the XOR is a non-linearly separable problem, and a linear support vector machine is only able to learn linearly separable problems. However, with the aid of kernels, we can attempt to transform this non-linearly separable problem into a linearly separable problem. We now we will see that we don't have to give up all of the advantages of a linear classification model in order to do that by using explicit kernel expansions instead of the kernel trick to do that.
 
 ```csharp
@@ -171,7 +173,7 @@ answers = expansion.Apply(x => Math.Sign(svm.Compute(x)));
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
 
-https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D-2.png
+![SVM's outputs for the XOR classification problem after the non-linear transformation](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D-2.png)
 
 As we can see, after we apply a higher-dimensional transformation for our original input domain, the problem becomes linearly separable. And as such, we can learn a linaer machine that is able to draw an hyperplane separating the blue dots from the red dots even if they were not linearly separable in the original input space.
 
