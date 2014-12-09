@@ -6,6 +6,8 @@ Besides the name, linear machines can be learned with or without the use of kern
 
 ## Learning without kernels
 
+In this example, we will create a linear SVM to model a binary AND function. The binary AND is an operation that takes two bit values and computes their [logical conjunction](http://en.wikipedia.org/wiki/Logical_conjunction). This is the same as returning zero whenever at least one of the inputs is zero, and one when both inputs are one. The This is a linearly separable problem, and as such, should be perfectly learned by a linear vector machine.
+
 ```csharp
 // Create a simple binary AND
 // classification problem:
@@ -30,8 +32,12 @@ int[] outputs = problem.GetColumn(2).ToInt32();
 
 // Plot the problem on screen
 ScatterplotBox.Show("AND", inputs, outputs).Hold();
+```
+https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20%5Bon%20hold%5D.png
 
+The AND problem is considered a linearly separable problem because we can easily draw a simple line that separates the red dots from the blue dots.
 
+```csharp
 // However, SVMs expect the output value to be
 // either -1 or +1. As such, we have to convert
 // it so the vector contains { -1, -1, -1, +1 }:
@@ -59,9 +65,13 @@ int[] answers = inputs.Apply(x => Math.Sign(svm.Compute(x)));
 // Plot the results
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
+https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/AND%20SVM's%20answer%20%5Bon%20hold%5D.png
 
+As we can see, as expected, the SVM's answer perfectly match the expected results for an AND function. As such, we can see that a linear SVM was perfectly able to learn the AND function without effort.
 
 ## Learning with kernels
+
+In this example, we will create a linear SVM to model a binary XOR function. The binary XOR is an operation that takes two bit values and computes their [exclusive OR](http://en.wikipedia.org/wiki/Exclusive_or). It is a function that outputs 1 when the two values are different, and zero if they are the same. This is not a linearly separable problem, and as such, we can't expect it to be perfectly learned by a linear vector machine. However, we will see that we can still use kernels in this task in order to transform this problem from non-linearly separable to actually linearly separable, with a few extra steps.
 
 ```csharp
 // Create a simple binary XOR
@@ -87,8 +97,12 @@ int[] outputs = problem.GetColumn(2).ToInt32();
 
 // Plot the problem on screen
 ScatterplotBox.Show("XOR", inputs, outputs).Hold();
+```
+https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20%5Bon%20hold%5D.png
 
+The XOR problem is considered a non-linearly separable problem because we cannot simply draw a line that separates the red dots from the blue dots.
 
+```csharp
 // However, SVMs expect the output value to be
 // either -1 or +1. As such, we have to convert
 // it so the vector contains { -1, -1, -1, +1 }:
@@ -115,7 +129,12 @@ int[] answers = inputs.Apply(x => Math.Sign(svm.Compute(x)));
 
 // Plot the results
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
+```
 
+https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D.png
+As we can see, a linear SVM cannot learn the binary XOR function. The output the machine produces differs from what we have been expecting. This happens because the XOR is a non-linearly separable problem, and a linear support vector machine is only able to learn linearly separable problems. However, with the aid of kernels, we can attempt to transform this non-linearly separable problem into a linearly separable problem. We now we will see that we don't have to give up all of the advantages of a linear classification model in order to do that by using explicit kernel expansions instead of the kernel trick to do that.
+
+```csharp
 // Use an explicit kernel expansion to transform the 
 // non-linear classification problem into a linear one
 //
@@ -124,9 +143,13 @@ Quadratic quadratic = new Quadratic(constant: 1);
             
 // Project the inptus into a higher dimensionality space
 double[][] expansion = inputs.Apply(quadratic.Transform);
+```
 
+At this point, we transformed our initial 2-dimensional problem into a higher dimensionality classification problem. According to [Cover's theorem](http://en.wikipedia.org/wiki/Cover's_theorem), the probability of a problem being linearly separable increases as the dimensionality of the space is increased when we project the original problem it into a higher-dimensional space via some non-linear transformation.
 
-            
+Now, all we have to do is to learn a linear SVM that can operate in this expanded higher-dimensionality space.
+
+```csharp         
 // Create a new linear-SVM for the transformed input space
 svm = new SupportVectorMachine(inputs: expansion[0].Length);
 
@@ -147,6 +170,10 @@ answers = expansion.Apply(x => Math.Sign(svm.Compute(x)));
 // Plot the results
 ScatterplotBox.Show("SVM's answer", inputs, answers).Hold();
 ```
+
+https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/XOR%20SVM's%20answer%20%5Bon%20hold%5D-2.png
+
+As we can see, after we apply a higher-dimensional transformation for our original input domain, the problem becomes linearly separable. And as such, we can learn a linaer machine that is able to draw an hyperplane separating the blue dots from the red dots even if they were not linearly separable in the original input space.
 
 
 ## Learning a LIBLINEAR/LIBSVM problem
