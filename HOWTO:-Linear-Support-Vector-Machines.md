@@ -180,6 +180,8 @@ As we can see, after we apply a higher-dimensional transformation for our origin
 
 ## Learning a LIBLINEAR/LIBSVM problem
 
+In this example, we will use the framework's [Accord.IO module](http://accord-framework.net/docs/html/N_Accord_IO.htm) to create a sparse data reader that is able to learn data written in [LIBSVM's sparse sample data format](http://accord-framework.net/docs/html/T_Accord_IO_SparseReader.htm). The [dataset chosen for this example is available at LibSVM's website](http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html).
+
 ```csharp
 // Create a new LibSVM sparse format data reader
 // to read the Wisconsin's Breast Cancer dataset
@@ -217,3 +219,5 @@ var m = new ConfusionMatrix(predicted: answers, expected: outputs);
 // Show it onscreen
 DataGridBox.Show(new ConfusionMatrixView(m));
 ```
+
+![SVM's confusion matrix for Wisconsin's Breast Cancer dataset](https://github.com/accord-net/framework/blob/development/Samples/Tutorials/Classification/1.%20Linear%20SVMs/Resources/Data%20Grid.png)
