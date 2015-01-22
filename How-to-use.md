@@ -6,6 +6,7 @@ If you plan to load data into your application (which is most likely the case), 
 
 ### Tables
 
+#### Excel and Excel compatible files (such as .csv)
 To import a table from Excel or .CSV files, you can use the [ExcelReader class](http://accord-framework.net/docs/html/T_Accord_IO_ExcelReader.htm) class. To load the contents of "Sheet1" located in "worksheet.xlsx", use:
 
 ```csharp
