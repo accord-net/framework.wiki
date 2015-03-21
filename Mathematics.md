@@ -530,11 +530,39 @@ Func<double[], double[]> gradient = calculator.Compute;
 double[] result = gradient(2, -1); // answer is (4, 1)
 ```
 
-For integration methods, there are several approaches you can use. You can use the simplistic but efficient Trapezoid approximation:
+For integration methods, there are several approaches you can use. You can use the simplistic but efficient Trapezoid approximation. Let's say we would like to compute the definite integral of the function *f(x) = cos(x)* in the interval -1 to +1 using a variety of integration methods, including the [trapezoidal rule](http://accord-framework.net/docs/html/T_Accord_Math_Integration_TrapezoidalRule.htm), [Romberg's Method](http://accord-framework.net/docs/html/T_Accord_Math_Integration_RombergMethod.htm) and [Non-adaptive Gauss-Kronrod](http://accord-framework.net/docs/html/T_Accord_Math_Integration_NonAdaptiveGaussKronrod.htm). Those methods can compute definite integrals where the integration interval is finite:
 
-or more elaborated methods such as InfiniteAdaptiveGaussKronrod or even Monte-Carlo approximation methods
+```csharp
+// Declare the function we want to integrate
+Func&lt;double, double> f = (x) => Math.Cos(x);
 
-Check the other methods available in the Accord.Math.Differentiation and Accord.Math.Integration namespaces.
+// We would like to know its integral from -1 to +1
+double a = -1, b = +1;
+
+// Integrate!
+double trapez  = TrapezoidalRule.Integrate(f, a, b, steps: 1000); // 1.6829414
+double romberg = RombergMethod.Integrate(f, a, b);                // 1.6829419
+double nagk    = NonAdaptiveGaussKronrod.Integrate(f, a, b);      // 1.6829419
+```
+
+Moreover, it is also possible to calculate the value of improper integrals
+(it is, integrals with infinite bounds) using [Infinite adaptive Gauss-Kronrod](http://accord-framework.net/docs/html/T_Accord_Math_Integration_InfiniteAdaptiveGaussKronrod.htm),
+as shown below. Let's say we would like to compute the area under the Gaussian
+curve from *-∞* to *+∞*. While this function has infinite bounds, this
+function is known to integrate to 1.
+
+```csharp
+// Declare the Normal distribution's density function (which is the Gaussian's bell curve)
+Func&lt;double, double> g = (x) => (1 / Math.Sqrt(2 * Math.PI)) * Math.Exp(-(x * x) / 2);
+
+// Integrate!
+double iagk = InfiniteAdaptiveGaussKronrod.Integrate(g,
+    Double.NegativeInfinity, Double.PositiveInfinity);   // Result should be 0.99999...
+```
+
+For multivariate functions, you can utilize [Monte-Carlo approximation methods](http://accord-framework.net/docs/html/T_Accord_Math_Integration_MonteCarloIntegration.htm).
+
+Check the other methods available in the [Accord.Math.Differentiation](http://accord-framework.net/docs/html/N_Accord_Math_Differentiation.htm) and [Accord.Math.Integration](http://accord-framework.net/docs/html/N_Accord_Math_Integration.htm) namespaces.
 
 # Special functions
 
