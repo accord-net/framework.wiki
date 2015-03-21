@@ -63,11 +63,11 @@ Sounds can be loaded from files or recorded on-the-fly using a capture device.
 
 Video capturing is done using AForge.NET.
 
-## Manipulating matrices
+## [Manipulating matrices](Mathematics)
 
-The framework provides matrix manipulation routines through extension methods. Just import the Accord.Math namespace into your source file and all common .NET datatypes will be extended with several extension methods related to mathematics.
+The framework provides matrix manipulation routines through extension methods. Just import the Accord.Math namespace into your source file and all common .NET datatypes will be extended with several extension methods related to mathematics. *Please see the [Mathematics](Mathematics) page for more examples and details*.
 
-http://accord.googlecode.com/svn/wiki/samples/accord-math-matrixoperations-img.png
+http://accord-framework.net/images/samples/accord-math-matrixoperations-img.png
 
 One common task in matrix manipulation is to [decompose a matrix](http://en.wikipedia.org/wiki/Matrix_decomposition) into various forms. Some examples of the decompositions supported by the framework are listed below. Those decompositions can be used to solve linear systems, compute matrix inverses and pseudo-inverses and extract other useful information about data.
 
