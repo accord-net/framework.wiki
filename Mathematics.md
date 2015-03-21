@@ -560,14 +560,73 @@ double iagk = InfiniteAdaptiveGaussKronrod.Integrate(g,
     Double.NegativeInfinity, Double.PositiveInfinity);   // Result should be 0.99999...
 ```
 
-For multivariate functions, you can utilize [Monte-Carlo approximation methods](http://accord-framework.net/docs/html/T_Accord_Math_Integration_MonteCarloIntegration.htm).
-
-Check the other methods available in the [Accord.Math.Differentiation](http://accord-framework.net/docs/html/N_Accord_Math_Differentiation.htm) and [Accord.Math.Integration](http://accord-framework.net/docs/html/N_Accord_Math_Integration.htm) namespaces.
+For multivariate functions, you can utilize [Monte-Carlo approximation methods](http://accord-framework.net/docs/html/T_Accord_Math_Integration_MonteCarloIntegration.htm).Check the other methods available in the [Accord.Math.Differentiation](http://accord-framework.net/docs/html/N_Accord_Math_Differentiation.htm) and [Accord.Math.Integration](http://accord-framework.net/docs/html/N_Accord_Math_Integration.htm) namespaces.
 
 # Special functions
 
-Complete sets of special functions, such as factorials, log-factorials, combinatorics and more specialized functions, such as the [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Bessel.htm Bessel], [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Gamma.htm Gamma], [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Beta.htm Beta] and [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Normal.htm Normal (Gaussian)] functions. 
+Some mathematical functions appear multiple times in many different fields, such as statistics and physics. Those functions include the Gamma function, the Bessel, the Beta and the Normal (Phi) functions. Moreover, several variations of those functions also exist. The framework offers all of those, plus tool functions to compute factorials, log-factorials, combinatoric problems and others.
 
+The example below shows most of the special functions (but not all) available in the framework.
+
+```csharp
+// Bessel function of order 0
+double j0  = Bessel.J0(1);      //  0.765197686557967
+double j05 = Bessel.J0(5);      // -0.177596771314338
+
+// Bessel function of order n
+double j2  = Bessel.J(2, 17.3); // 0.117351128521774
+double j01 = Bessel.J(0, 1);    // 0.765197686557967
+double j05 = Bessel.J(0, 5);    // -0.177596771314338
+
+// Bessel function of the second kind, of order 0.
+double y0  = Bessel.Y0(64);     // 0.037067103232088
+
+// Bessel function of the second kind, of order n.
+double y2  = Bessel.Y(2, 4);    // 0.215903594603615
+double y0  = Bessel.Y(0, 64);   // 0.037067103232088
+```
+
+```csharp
+// Beta functions
+double beta  = Beta.Function(4, 0.42);               // 1.2155480852832423
+double logb  = Beta.Log(4, 15.2);                    // -9.46087817876467
+double incbc = Beta.Incbcf(4, 2, 4.2);               // -0.23046874999999992
+double incbd = Beta.Incbd(4, 2, 4.2);                // 0.7375
+double pwrsr = Beta.PowerSeries(4, 2, 4.2);          // -3671.801280000001
+
+double inc  = Beta.Incomplete(a: 5, b: 4, x: 0.5);   // 0.36328125
+double inci = Beta.IncompleteInverse(0.5, 0.6, 0.1); // 0.019145979066925722
+double mult = Beta.Multinomial(0.42, 0.5, 5.2 );     // 0.82641912952987062
+```
+
+```csharp   
+// Compute main Gamma function and variants
+double gam = Gamma.Function(0.17);        // 5.4511741801042106
+double gp = Gamma.Function(0.17, p: 2);   // -39.473585841300675
+double log = Gamma.Log(0.17);             // 1.6958310313607003
+double logp = Gamma.Log(0.17, p: 2);      // 3.6756317353404273
+double stir = Gamma.Stirling(0.17);       // 24.040352622960743
+double psi = Gamma.Digamma(0.17);         // -6.2100942259248626
+double tri = Gamma.Trigamma(0.17);        // 35.915302055854525
+
+// Compute the incomplete regularized Gamma functions P and Q:
+double P = Gamma.LowerIncomplete(4.2, x); // 0.000015685073063633753
+double Q = Gamma.UpperIncomplete(4.2, x); // 0.9999843149269364
+```
+
+```csharp
+// Compute standard precision Normal functions
+double phi  = Normal.Function(0.42);      //  0.66275727315175048
+double phic = Normal.Complemented(0.42);  //  0.33724272684824952
+double inv  = Normal.Inverse(0.42);       // -0.20189347914185085
+
+// Compute at the limits
+double phi  = Normal.Function(16.6);      //  1.0
+double phic = Normal.Complemented(16.6);  //  3.4845465199504055E-62
+
+// Compute Owens' T function
+double t = OwensT.Function(h: 2, a: 42); // 0.011375065974089608
+```
 
 # Matrix manipulation example
 
