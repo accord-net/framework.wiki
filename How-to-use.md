@@ -32,8 +32,8 @@ double[,] matrix = table.ToMatrix();
 The framework can load any MATLAB-compatible .mat file using the [MatReader class](http://accord-framework.net/docs/html/T_Accord_IO_MatReader.htm). It can also parse matrices written in MATLAB, Octave, Mathematica and C#/NET formats directly from text. Examples are shown below.
 
 ```csharp
-double[,] a = Matrix.Parse(@"1 2`
-                            `3 4");
+double[,] a = Matrix.Parse(@"1 2
+                             3 4");
 
 matrix[,] b = Matrix.Parse("[1 2; 3 4]", OctaveMatrixFormatProvider.InvariantCulture);
 
