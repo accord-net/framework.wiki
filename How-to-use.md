@@ -45,6 +45,60 @@ Video capturing is done using AForge.NET.
 
 ## Manipulating matrices
 
+The framework provides matrix manipulation routines through extension methods. Just import the Accord.Math namespace into your source file and all common .NET datatypes will be extended with several extension methods related to mathematics.
+
+http://accord.googlecode.com/svn/wiki/samples/accord-math-matrixoperations-img.png
+
+One common task in matrix manipulation is to [decompose a matrix](http://en.wikipedia.org/wiki/Matrix_decomposition) into various forms. Some examples of the decompositions supported by the framework are listed below. Those decompositions can be used to solve linear systems, compute matrix inverses and pseudo-inverses and extract other useful information about data.
+
+<table>
+<tbody align="left">
+<tr>
+<th>Decompositions</th>
+<th>Multidimensional</th>
+<th>Jagged</th>
+</tr>
+<tr>
+<td>
+Cholesky
+</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_CholeskyDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_CholeskyDecompositionF.htm">float</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_CholeskyDecompositionD.htm">decimal</a>)</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_JaggedCholeskyDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_JaggedCholeskyDecompositionF.htm">float</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_JaggedCholeskyDecompositionD.htm">decimal</a>)</td>
+</tr>
+<tr>
+<td>Eigenvalue (EVD)</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_EigenvalueDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_EigenvalueDecompositionF.htm">float</a>)</td>
+<td></td>
+</tr>
+<tr>
+<td>Generalized Eigenvalue [<a href="http://crsouza.blogspot.com.br/2010/06/generalized-eigenvalue-decomposition-in.html">1</a>]</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_GeneralizedEigenvalueDecomposition.htm">double</a>)</td>
+<td></td>
+</tr>
+<tr>
+<td>Nonnegative Factorization</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_NonnegativeMatrixFactorization.htm">double</a>)</td>
+<td></td>
+</tr>
+<tr>
+<td>LU</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_LuDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_LuDecompositionF.htm">float</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_LuDecompositionD.htm">decimal</a>)</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_JaggedLuDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_LuDecompositionF.htm">float</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_JaggedLuDecompositionD.htm">decimal</a>)</td>
+</tr>
+<tr>
+<td>QR</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_QrDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_QrDecompositionF.htm">float</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_QrDecompositionD.htm">decimal</a>)</td>
+<td></td>
+</tr>
+<tr>
+<td>Singular value (SVD)</td>
+<td>(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_SingularValueDecomposition.htm">double</a>)(<a href="http://accord-framework.net/docs/html/T_Accord_Math_Decompositions_SingularValueDecompositionF.htm">float</a>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
 ## Data preprocessing
 
 Before attempting to learn a machine learning model, a good practice is to preprocess, normalize and clean your data. One of the simplest ways to normalize data is by [transforming them to Z-scores](http://accord-framework.net/docs/html/M_Accord_Statistics_Tools_ZScores_2.htm). In order to transform your data to Z-Scores, you can use the following method:
