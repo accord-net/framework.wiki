@@ -9,7 +9,7 @@ using Accord.Math;
 
 After this, all common .NET datatypes will be extended with several extension methods related to mathematics.
 
-http://accord.googlecode.com/svn/wiki/samples/accord-math-matrixoperations-img.png
+https://accord-framework.net/images/samples/accord-math-matrixoperations-img.png
 
 ### Creating matrices
 The most straightforward way to declare a matrix in Accord.NET is simply using:
@@ -369,6 +369,29 @@ double[] solution = cobyla.Solution;  // Vector should be [sqrt(0.5), sqrt(0.5)]
 ```
 
 # Derivatives and Integrals
+
+You can compute your own derivatives / gradient vectors using numerical methods, such as [Newton's Finite Differences method](http://accord-framework.net/docs/html/T_Accord_Math_Differentiation_FiniteDifferences.htm). 
+
+```csharp
+// Create a simple function with two parameters: f(x,y) = x² + y
+Func<double[], double> function = x => Math.Pow(x[0], 2) + x[1];
+
+// Create a new finite differences calculator
+var calculator = new FiniteDifferences(2, function);
+
+// The gradient function should be g(x,y) = <2x, 1>
+Func<double[], double[]> gradient = calculator.Compute;
+
+// Evaluate the gradient function at the point (2, -1)
+double[] result = gradient(2, -1); // answer is (4, 1)
+```
+
+For integration methods, there are several approaches you can use. You can use the simplistic but efficient Trapezoid approximation:
+
+or more elaborated methods such as InfiniteAdaptiveGaussKronrod or even Monte-Carlo approximation methods
+
+Check the other methods available in the Accord.Math.Differentiation and Accord.Math.Integration namespaces.
+
 # Special functions
 
 Complete sets of special functions, such as factorials, log-factorials, combinatorics and more specialized functions, such as the [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Bessel.htm Bessel], [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Gamma.htm Gamma], [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Beta.htm Beta] and [http://accord.googlecode.com/svn/docs/html/AllMembers_T_Accord_Math_Normal.htm Normal (Gaussian)] functions. 
