@@ -47,8 +47,8 @@ string str = @"double[,] matrix =
                   { 5, 6 },
                }";
 
-matrix[,] c = Matrix.Parse(str, CSharpMatrixFormatProvider.InvariantCulture);
-```csharp
+double[,] c = Matrix.Parse(str, CSharpMatrixFormatProvider.InvariantCulture);
+```
 
 
 ### Images
