@@ -56,6 +56,7 @@ double[,] diagonal = Matrix.Diagonal(v); // matrix with v on its diagonal
 ```
 
 ### Examples
+```csharp
 // 1.1 Using standard .NET declaration
 double[,] A = 
 {
@@ -79,6 +80,7 @@ double[,] B =
     // 1.2 Using Accord extension methods with implicit typing
     var I = Matrix.Identity(3);
 }
+```
 
 ## Vector operations
 Albeit being simple double[] matrices, the framework leverages .NET extension methods to support all basic matrix operations. 
