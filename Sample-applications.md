@@ -20,7 +20,7 @@ Color clustering sample application
 
 This sample application shows how to perform handwritten digit recognition using [Multi-class Kernel Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm).
 
-![Recognition of handwritten digits with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)
+[![Recognition of handwritten digits with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
 
 Handwritten digits with SVMs sample application
 
@@ -33,6 +33,6 @@ Handwritten digits with SVMs sample application
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).zip)
 
 Handwritten digits with KDA sample application
