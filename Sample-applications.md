@@ -9,7 +9,7 @@ This page enlists the sample applications that come with the framework, includin
 
 This sample application shows how to use the [K-Means clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm) and the [mean shift clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm) to perform [color clustering](http://crsouza.blogspot.com.br/2010/10/k-means-clustering.html), reducing the number of distinct colors in a given image.
 
-![Color clustering sample application](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)
+[![Color clustering sample application](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)
 
 Color clustering sample application
 
