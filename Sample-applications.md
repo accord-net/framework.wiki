@@ -73,7 +73,7 @@ The Harris sample application demonstrates how to perform corners detection usin
 
 [![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)<br /><sub>Corner point detection with the Harris algorithm.</sub>
 
-The current implementation supports both [http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm Harris and Nobel corner measures]. Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
+The current implementation supports both [Harris and Nobel corner measures](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm). Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
 
 A suitable choice for the threshold parameter when using Harris measure may range around 10,000 to 30,000, while when using Nobel it may range around 20 to 100. Best sigma values are usually higher than 0.3 and lesser than 5.0.
 
@@ -85,6 +85,8 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
 [![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
+
+[![SURF features computed on each image](http://accord-framework.net/images/samples/accord-imaging-surf-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>SURF features computed on each image.</sub>
 
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
@@ -112,6 +114,8 @@ Demonstrates how to perform automatic image stitching by interest point matching
 
 For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
 
+
+
 ## Image stitching (SURF)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)
@@ -120,6 +124,7 @@ For more details about the method, please be sure to read the accompanying artic
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
 [![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
+
 
 
 ## Wavelets
@@ -136,24 +141,52 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 # Machine Learning
 
-## Color clustering (KMeans and MeanShift)
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Clustering%20(K-Means))
-
-This sample application shows how to use the [K-Means clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm) and the [mean shift clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm) to perform [color clustering](http://crsouza.blogspot.com.br/2010/10/k-means-clustering.html), reducing the number of distinct colors in a given image.
-
-[![Color clustering sample application](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)<br /><sub>Color clustering sample application.</sub>
-
-## Handwriting recognition (Multi-class SVMs)
+## Handwriting (Multi-class SVM)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Handwriting%20(SVMs))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Handwriting%20(K-Means))
 
-This sample application shows how to perform handwritten digit recognition using [Multi-class Kernel Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm).
+This sample application shows how to teach [Multi-class Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using [Sequential Minimal Optimization](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm) to recognize handwritten digits from the UCI's Optdigits dataset.
 
-[![Recognition of handwritten digits with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
-<sub>Handwritten digits with SVMs sample application</sub>
+[![Handwritten digits recognition with SVMs](accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)<br /><sub>Handwritten digits recognition with SVMs.</sub>
+
+
+
+## Classification (Kernel SVMs)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Classification%20(SVMs))
+
+This sample application shows how to use [Kernel Support Vector Machines (kSVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_KernelSupportVectorMachine.htm) to solve a classification problem. The sample application comes with default sample data with can be loaded in the File -> Open menu.
+
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Data classification with SVMs.</sub>
+
+After a sample data has been loaded, one can configure the settings and create a learning machine in the second tab. The picture below shows the decision surface for the Ying-Yang classification data generated by an heuristically initialized Gaussian-kernel SVM after it has been trained using Sequential Minimal Optimization (SMO). The framework offers an extensive list of kernel functions to choose from.
+
+
+
+
+
+## Classification (Naive Bayes)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Naive%20Bayes)
+
+This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
+
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+
+
+## Classification (Naive Bayes)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Naive%20Bayes)
+
+This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
+
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+
+
 
 # Statistics
 
