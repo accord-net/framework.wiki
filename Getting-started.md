@@ -26,19 +26,13 @@ At this point we can start adding references to our project. Right-click the pro
 
 If you wish to report information using visual controls, install also Accord.Controls.
 
-![](http://accord-framework.net/images/guides/starting/vs-6.png)
-
-![](http://accord-framework.net/images/guides/starting/vs-7.png)
-
 Now we are ready to start developing our application. The following code demonstrates how to create and teach a SVM to recognize the classic XOR problem. The XOR problem is a classical nonlinearly separable problem which can not be solved by a simple linear classifier (such as a Perceptron, or a Linear SVM). The problem consists on learning the following boolean function.
 
 | a | b | a ⊕ b |
-|---|---|-------|
-| 0 | 0 | 0     | 
-| 0 | 1 | 1     | 
-| 1 | 0 | 1     | 
-| 1 | 0 | 1     | 
-| 1 | 1 | 0     | 
+|:-:|:-:|:-----:|
+| 0 | 0 |   0   |
+| 0 | 1 |   1   |
+| 1 | 0 |   1   |
 
 The inputs of the problem are given by the <strong>a</strong> and <strong>b</strong> columns. The output is the result on <strong>a &oplus; b</strong>. To solve it, we will use a Polynomial kernel machine. Support Vector Machines require the outputs to be either -1 or +1, so we will assign -1 to any zero values in the output columns.
 
@@ -46,60 +40,60 @@ The code for the sample application is shown below.
 
 
 ```csharp
-        using System;
-        using Accord.Controls;
-        using Accord.MachineLearning.VectorMachines;
-        using Accord.MachineLearning.VectorMachines.Learning;
-        using Accord.Math; using Accord.Statistics.Kernels;
+using System;
+using Accord.Controls;
+using Accord.MachineLearning.VectorMachines;
+using Accord.MachineLearning.VectorMachines.Learning;
+using Accord.Math; using Accord.Statistics.Kernels;
 
-        namespace SampleApplication1 
+namespace SampleApplication1 
+{ 
+    class Program 
+    { 
+        [MTAThread]
+        static void Main(string[] args)
         { 
-            class Program 
+            double[][] inputs = 
+            {
+                /* 1.*/ new double[] { 0, 0 },
+                /* 2.*/ new double[] { 1, 0 }, 
+                /* 3.*/ new double[] { 0, 1 }, 
+                /* 4.*/ new double[] { 1, 1 },
+            };
+            
+            int[] outputs = 
             { 
-                [MTAThread]
-                static void Main(string[] args)
-                { 
-                    double[][] inputs = 
-                    {
-                        /* 1.*/ new double[] { 0, 0 },
-                        /* 2.*/ new double[] { 1, 0 }, 
-                        /* 3.*/ new double[] { 0, 1 }, 
-                        /* 4.*/ new double[] { 1, 1 },
-                    };
-                    
-                    int[] outputs = 
-                    { 
-                        /* 1. 0 xor 0 = 0: */ -1,
-                        /* 2. 1 xor 0 = 1: */ +1,
-                        /* 3. 0 xor 1 = 1: */ +1,
-                        /* 4. 1 xor 1 = 0: */ -1,
-                    };
-                    
-                    // Create a new machine with a polynomial kernel and two inputs 
-                    var ksvm = new KernelSupportVectorMachine(new Gaussian(), 2);
-                    
-                    // Create the learning algorithm with the given inputs and outputs
-                    var smo = new SequentialMinimalOptimization(machine: ksvm, inputs: inputs, outputs: outputs)
-                    {
-                        Complexity = 100 // Create a hard-margin SVM 
-                    };
-                    
-                    
-                    // Teach the machine 
-                    double error = smo.Run();
-                    
-                    Console.WriteLine("error:" + error); 
-                    
-                    // Show results on screen 
-                    ScatterplotBox.Show("Training data", inputs, outputs); 
-                    
-                    ScatterplotBox.Show("SVM results", inputs, 
-                        inputs.Apply(p => System.Math.Sign(ksvm.Compute(p))));
+                /* 1. 0 xor 0 = 0: */ -1,
+                /* 2. 1 xor 0 = 1: */ +1,
+                /* 3. 0 xor 1 = 1: */ +1,
+                /* 4. 1 xor 1 = 0: */ -1,
+            };
+            
+            // Create a new machine with a polynomial kernel and two inputs 
+            var ksvm = new KernelSupportVectorMachine(new Gaussian(), 2);
+            
+            // Create the learning algorithm with the given inputs and outputs
+            var smo = new SequentialMinimalOptimization(machine: ksvm, inputs: inputs, outputs: outputs)
+            {
+                Complexity = 100 // Create a hard-margin SVM 
+            };
+            
+            
+            // Teach the machine 
+            double error = smo.Run();
+            
+            Console.WriteLine("error:" + error); 
+            
+            // Show results on screen 
+            ScatterplotBox.Show("Training data", inputs, outputs); 
+            
+            ScatterplotBox.Show("SVM results", inputs, 
+                inputs.Apply(p => System.Math.Sign(ksvm.Compute(p))));
 
-                    Console.ReadKey(); 
-                }
-            } 
+            Console.ReadKey(); 
         }
+    } 
+}
 ```
 
 In case you need to add any missing namespace references, you can always right-click the name of a class and let Visual Studio complete it for you.
@@ -110,3 +104,5 @@ Once the application code is finished, we can run it by hitting F5 (or equivalen
 
 ![](http://accord-framework.net/images/guides/starting/vs-10.png)
 ![](http://accord-framework.net/images/guides/starting/vs-11.png)
+
+* Download [the source code presented on this guide](http://accord-framework.net/images/guides/starting/SampleApplication1.zip).
