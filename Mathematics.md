@@ -1,13 +1,13 @@
 # Matrices
 
-Declaring and using matrices in the Accord.NET Framework does not requires much. In fact, it does not require anything else that is not already present at the .NET Framework. If you have already existing and working code using other libraries, you don't have to convert your matrices to any special format used by Accord.NET. This is because Accord.NET is built to interoperate with other libraries and existing solutions, relying solely on default .NET structures to work.
+Declaring and using matrices in the Accord.NET Framework does not requires much. In fact, it does not require anything else that is not already present at the .NET Framework. If you already have working code that uses another library, you don't have to convert your matrices to a different format. This is because Accord.NET is built to interoperate with other libraries and existing solutions, relying solely on default .NET structures to work.
 
 To begin, please add the following using directive on top of your .cs (or equivalent) source code file:
 ```csharp
 using Accord.Math;
 ```
 
-After this, all common .NET datatypes will be extended with several extension methods related to mathematics.
+After this, all .NET numeric types will be extended with mathematics methods.
 
 ![Matrix operations in the Accord.NET Framework through extension methods.](http://accord-framework.net/images/samples/accord-math-matrixoperations-img.png)
 
