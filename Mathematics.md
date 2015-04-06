@@ -1,4 +1,4 @@
-# Matrices
+# Matrices and vectors
 
 Declaring and using matrices in the Accord.NET Framework does not requires much. In fact, it does not require anything else that is not already present at the .NET Framework. If you already have working code that uses another library, you don't have to convert your matrices to a different format. This is because Accord.NET is built to interoperate with other libraries and existing solutions, relying solely on default .NET structures to work.
 
@@ -11,7 +11,8 @@ After this, all .NET numeric types will be extended with mathematics methods.
 
 ![Matrix operations in the Accord.NET Framework through extension methods.](http://accord-framework.net/images/samples/accord-math-matrixoperations-img.png)
 
-### Creating matrices
+## Declaring and creating matrices and vectors
+
 The most straightforward way to declare a matrix in Accord.NET is simply using:
 
 ```csharp
@@ -33,56 +34,32 @@ Yep, that is right. You don't need to create any fancy custom Matrix classes or 
     new double[] { 5, 6 },
 };
 ```
+Special purpose matrices can also be created through specialized methods. Those include indice vectors
 
-Special purpose matrices can also be created through specialized methods. Those include
-
-#### Vector of indices
 ```csharp
 int[] idx = Matrix.Indices(0, 10);  // { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
 ```
+and interval vectors
 
-#### Interval vector with fixed steps
 ```csharp
 double[] interval = Matrix.Interval(from: -2, to: 4); // { -2, -1, 0, 1, 2, 3, 4 };
 ```
 
-#### Notable matrices
+and some notable matrices like
+
 ```csharp
 double[,] I = Matrix.Identity(3);     // creates a 3x3 identity matrix
 double[,] magic = Matrix.Magic(5);    // creates a magic square matrix of size 5
 
 double[] ones = Matrix.Vector(5, 1.0);   // generates { 1, 1, 1, 1, 1 }
 double[,] diagonal = Matrix.Diagonal(v); // matrix with v on its diagonal
+
+double[,] A = Matrix.Identity(3).Multiply(2);
+double[,] B = Matrix.Diagonal(3, 2.0);         
 ```
 
-### Examples
-```csharp
-// 1.1 Using standard .NET declaration
-double[,] A = 
-{
-    {1, 2, 3},
-    {6, 2, 0},
-    {0, 0, 1}
-};
+## Vector operations and properties
 
-double[,] B = 
-{
-    {2, 0, 0},
-    {0, 2, 0},
-    {0, 0, 2}
-};
-
-{
-    // 1.2 Using Accord extension methods
-    double[,] Bi = Matrix.Identity(3).Multiply(2);
-    double[,] Bj = Matrix.Diagonal(3, 2.0); // both are equal to B
-
-    // 1.2 Using Accord extension methods with implicit typing
-    var I = Matrix.Identity(3);
-}
-```
-
-## Vector operations
 Albeit being simple double[] matrices, the framework leverages .NET extension methods to support all basic matrix operations. 
 
 ```csharp
@@ -93,7 +70,7 @@ double[] b = v.ElementwiseDivide(2);   // v ./ 2: { 2,  2.5,  3 }
 double[] c = v.ElementwisePower(2);    // v .^ 2: { 16,  25, 36 }
 ```
 
-You can also perform operations between vectors and matrices:
+Operations include common products such as the [inner](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_InnerProduct.htm), the [outer](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_OuterProduct.htm), the [Kronecker](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_KroneckerProduct.htm) and the [Cartesian](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_CartesianProduct__1_2.htm).
 
 ```csharp
   // Declare two vectors
@@ -119,7 +96,8 @@ You can also perform operations between vectors and matrices:
   u.ApplyInPlace(Math.Cos); // can also do optionally in-place
 ```
 
-Operations involving a matrix
+You can also perform operations between vectors and matrices:
+
 ```csharp
   // Declare a matrix
   double[,] M = 
@@ -142,7 +120,10 @@ Operations involving a matrix
 
 Please note this is by no means an extensive list; please take a look on all members available on this class or (preferably) use IntelliSense to navigate through all possible options when trying to perform an operation.
 
-## Matrix properties
+
+### Matrix operations and properties
+
+You can use the framework to compute some matrix properties:
 
 ```csharp
 // 3.1 Calculating the determinant
@@ -166,7 +147,7 @@ double tr = A.Trace();
 }
 ```
 
-## Matrix operations
+and also perform a number of matrix operations:
 
 ```csharp
 {
@@ -204,6 +185,8 @@ A.ElementwiseDivide(B); // A./B
 
 ## Linear Algebra
 
+You can use the framework to solve linear algebra problems:
+
 ```csharp
 // 4.1 Computing the inverse
 var invA = A.Inverse();
@@ -214,7 +197,8 @@ var pinvA = A.PseudoInverse();
 // 4.3 Solving a linear system (Ax = B)
 var x = A.Solve(B);
 ```
-## Decompositions
+
+## Matrix decompositions
 
 One common task in matrix manipulation is to [decompose a matrix](http://en.wikipedia.org/wiki/Matrix_decomposition) into various forms. Some examples of the decompositions supported by the framework are listed below. Those decompositions can be used to solve linear systems, compute matrix inverses and pseudo-inverses and extract other useful information about data.
 
@@ -334,7 +318,8 @@ string str = @"double[,] matrix =
 double[,] c = Matrix.Parse(str, CSharpMatrixFormatProvider.InvariantCulture);
 ```
 
-# Optimization
+
+# Numeric optimization
 
 Another very common task in mathematics, machine learning and statistics is the need to optimize (i.e. find the maximum or minimum) of a function. The Accord.Math.Optimization namespace contains classes for constrained and unconstrained optimization, such as for example [(Conjugate Gradient) (CG)](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_ConjugateGradient.htm), [Broyden–Fletcher–Goldfarb–Shanno (BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BroydenFletcherGoldfarbShanno.htm) and the [Bounded Broyden–Fletcher–Goldfarb–Shanno (Bounded-BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BoundedBroydenFletcherGoldfarbShanno.htm) for unconstrained optimization; the [Goldfarb-Idnani](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_GoldfarbIdnaniQuadraticSolver.htm) solver for Quadratic Programming (QP) problems, the [Augmented Lagrangian](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_AugmentedLagrangianSolver.htm) method for nonlinear optimization and gradient-free methods such as [Cobyla](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_Cobyla.htm). It also provides methods for univariate search such as [Brent's method](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BrentSearch.htm) for finding function roots, maximum or minimum values of an univariate function. 
 
@@ -536,7 +521,7 @@ For integration methods, there are several approaches you can use. You can use t
 
 ```csharp
 // Declare the function we want to integrate
-Func&lt;double, double> f = (x) => Math.Cos(x);
+Func<double, double> f = (x) => Math.Cos(x);
 
 // We would like to know its integral from -1 to +1
 double a = -1, b = +1;
@@ -555,7 +540,7 @@ function is known to integrate to 1.
 
 ```csharp
 // Declare the Normal distribution's density function (which is the Gaussian's bell curve)
-Func&lt;double, double> g = (x) => (1 / Math.Sqrt(2 * Math.PI)) * Math.Exp(-(x * x) / 2);
+Func<double, double> g = (x) => (1 / Math.Sqrt(2 * Math.PI)) * Math.Exp(-(x * x) / 2);
 
 // Integrate!
 double iagk = InfiniteAdaptiveGaussKronrod.Integrate(g,
