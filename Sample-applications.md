@@ -1,5 +1,62 @@
 This page enlists the sample applications that come with the framework, including their download links and source code locations.
 
+Table of Contents
+=================
+
+  * [Audio](#audio)
+    * [Audio beat detector](#audio-beat-detector)
+    * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
+    * [Wave Recorder](#wave-recorder)
+  * [Imaging](#imaging)
+    * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
+    * [Corners detection (FAST)](#corners-detection-fast)
+    * [Corners detection (Harris)](#corners-detection-harris)
+    * [Corners detection (SURF)](#corners-detection-surf)
+    * [Image stitching (FREAK)](#image-stitching-freak)
+    * [Image stitching (Harris)](#image-stitching-harris)
+    * [Image stitching (SURF)](#image-stitching-surf)
+    * [Wavelets](#wavelets)
+  * [Machine Learning](#machine-learning)
+    * [RANdom SAmple Consensus (RANSAC)](#random-sample-consensus-ransac)
+    * [Handwriting (Multi-class SVM)](#handwriting-multi-class-svm)
+    * [Classification (Kernel SVMs)](#classification-kernel-svms)
+    * [Classification (Naive Bayes)](#classification-naive-bayes)
+    * [Classification (Decision Trees)](#classification-decision-trees)
+    * [Regression (Kernel SVM)](#regression-kernel-svm)
+    * [Clustering (K-Means and MeanShift)](#clustering-k-means-and-meanshift)
+    * [Clustering (Gaussian Mixture Models)](#clustering-gaussian-mixture-models)
+  * [Mathematics](#mathematics)
+    * [Quadratic Programming (QP) Solver](#quadratic-programming-qp-solver)
+    * [Denavit-Hartenberg Kinematics](#denavit-hartenberg-kinematics)
+  * [Neuro](#neuro)
+    * [Classification (Levenberg-Marquardt)](#classification-levenberg-marquardt)
+    * [Deep Belief Networks and Boltzmann Machines](#deep-belief-networks-and-boltzmann-machines)
+    * [Levenberg-Marquardt](#levenberg-marquardt)
+    * [Resilient Backpropagation (RProp)](#resilient-backpropagation-rprop)
+  * [Statistics](#statistics)
+    * [Handwriting recognition (KDA)](#handwriting-recognition-kda)
+    * [Hidden Markov Models](#hidden-markov-models)
+    * [Kernel Discriminant Analysis (KDA)](#kernel-discriminant-analysis-kda)
+    * [Kernel Principal Component Analysis (KPCA)](#kernel-principal-component-analysis-kpca)
+    * [Linear Discriminant Analysis (LDA)](#linear-discriminant-analysis-lda)
+    * [Principal Component Analysis (PCA)](#principal-component-analysis-pca)
+    * [Independent Component Analysis (ICA)](#independent-component-analysis-ica)
+    * [Partial Least Squares (PLS)](#partial-least-squares-pls)
+    * [Linear and Logistic Regression Analysis](#linear-and-logistic-regression-analysis)
+    * [Receiver Operating Characteristic (ROC) Curves](#receiver-operating-characteristic-roc-curves)
+    * [Cox's Proportional Hazards](#coxs-proportional-hazards)
+    * [Mouse Gesture Recognition](#mouse-gesture-recognition)
+  * [Vision](#vision)
+    * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
+    * [Face Tracking (Camshift)](#face-tracking-camshift)
+    * [Head-based Controller](#head-based-controller)
+    * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
+  * [Video](#video)
+    * [Screencast Capture Lite](#screencast-capture-lite)
+
+
+
+
 # Audio
 
 ## Audio beat detector
@@ -12,7 +69,6 @@ A simple beat detector that listens to an input device and tries to detect peaks
 [![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)<br /><sub>Audio beat detector and metronome.</sub>
 
 
-
 ## Spectrum analyzer (Fourier)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)
@@ -23,7 +79,6 @@ The Fourier sample application shows how to capture sounds from a capture device
 [![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)<br /><sub>Fourier spectrum analyzer sample application</sub>
 
 
-
 ## Wave Recorder
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recording.zip)
@@ -32,6 +87,9 @@ The Fourier sample application shows how to capture sounds from a capture device
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
 
 [![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.zip)<br /><sub>Wave recorder sample application.</sub>
+
+
+
 
 
 
@@ -49,6 +107,7 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 [![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).zip)<br /><sub>Image classification sample application.</sub>
 
+[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).zip)<br /><sub>SURF features extracted from one of the images.</sub>
 
 
 ## Corners detection (FAST)
@@ -61,7 +120,6 @@ The FAST sample application demonstrates how to perform corners detection using 
 [![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).zip)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
 The current code is based on the excellent [Edward Rosten's implementation](http://www.edwardrosten.com/work/fast.html), and is dual licensed under the [permissive BSD license](http://en.wikipedia.org/wiki/BSD_licenses).
-
 
 
 ## Corners detection (Harris)
@@ -77,6 +135,7 @@ The current implementation supports both [Harris and Nobel corner measures](http
 
 A suitable choice for the threshold parameter when using Harris measure may range around 10,000 to 30,000, while when using Nobel it may range around 20 to 100. Best sigma values are usually higher than 0.3 and lesser than 5.0.
 
+
 ## Corners detection (SURF)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)
@@ -91,7 +150,6 @@ The SURF sample application shows how to use the [Speeded-Up Robust Features (SU
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
 
-
 ## Image stitching (FREAK)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)
@@ -100,7 +158,6 @@ The current implementation is based on the excellent [OpenSURF library](http://w
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
 [![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
-
 
 
 ## Image stitching (Harris)
@@ -115,7 +172,6 @@ Demonstrates how to perform automatic image stitching by interest point matching
 For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
 
 
-
 ## Image stitching (SURF)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)
@@ -124,7 +180,6 @@ For more details about the method, please be sure to read the accompanying artic
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
 [![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
-
 
 
 ## Wavelets
@@ -141,6 +196,17 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 # Machine Learning
 
+## RANdom SAmple Consensus (RANSAC)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/RANSAC)
+
+This sample application shows how to use the [Random Sample Consensus (RANSAC)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_RANSAC_1.htm) algorithm to fit [linear regression models](http://accord-framework.net/docs/html/N_Accord_Statistics_Models_Regression_Linear.htm). The algorithm works with any model or function, producing a robust version of the model which is less sensitive to outliers. Here is a [detailed explanation on how RANSAC works](http://crsouza.blogspot.com.br/2010/06/random-sample-consensus-ransac-in-c.html).
+
+
+[![Robust linear estimation with RANSAC](http://accord-framework.net/images/samples/accord-machinelearning-ransac.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.zip)<br /><sub>Robust linear estimation with RANSAC.</sub>
+
+
 ## Handwriting (Multi-class SVM)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
@@ -148,8 +214,7 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 This sample application shows how to teach [Multi-class Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using [Sequential Minimal Optimization](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm) to recognize handwritten digits from the UCI's Optdigits dataset.
 
-[![Handwritten digits recognition with SVMs](accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)<br /><sub>Handwritten digits recognition with SVMs.</sub>
-
+[![Handwritten digits recognition with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)<br /><sub>Handwritten digits recognition with SVMs.</sub>
 
 
 ## Classification (Kernel SVMs)
@@ -159,22 +224,16 @@ This sample application shows how to teach [Multi-class Support Vector Machines]
 
 This sample application shows how to use [Kernel Support Vector Machines (kSVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_KernelSupportVectorMachine.htm) to solve a classification problem. The sample application comes with default sample data with can be loaded in the File -> Open menu.
 
-[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Data classification with SVMs.</sub>
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-1.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Sample nonlinear problem.</sub>
 
-After a sample data has been loaded, one can configure the settings and create a learning machine in the second tab. The picture below shows the decision surface for the Ying-Yang classification data generated by an heuristically initialized Gaussian-kernel SVM after it has been trained using Sequential Minimal Optimization (SMO). The framework offers an extensive list of kernel functions to choose from.
+After a sample data has been loaded, one can configure the settings and create a learning machine in the second tab. The picture below shows the decision surface for the Ying-Yang classification data generated by a [heuristically](http://accord-framework.net/docs/html/M_Accord_Statistics_Kernels_Gaussian_Estimate.htm) initialized [Gaussian-kernel](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_Gaussian.htm) SVM after it has been trained using [Sequential Minimal Optimization (SMO)](https://code.google.com/p/accord/source/browse/trunk/Sources/Accord.MachineLearning/VectorMachines/Learning/SequentialMinimalOptimization.cs?r=353). The framework offers an [extensive list of kernel functions to choose from](http://accord-framework.net/docs/html/N_Accord_Statistics_Kernels.htm).
+
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Decision surface generated by a Gaussian SVM.</sub>
 
 
+[![Sparse support vectors.](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-3.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Sparse support vectors.</sub>
 
-
-
-## Classification (Naive Bayes)
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Naive%20Bayes)
-
-This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
-
-[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+[![SVM Classification results](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-4.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>SVM Classification results.</sub>
 
 
 ## Classification (Naive Bayes)
@@ -184,7 +243,105 @@ This application shows how to use [Naive Bayes](http://accord-framework.net/docs
 
 This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
 
-[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+[![Data classification with Naive Bayes](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+
+
+
+## Classification (Decision Trees)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-decision-trees.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Decision%20Trees)
+
+The Decision Trees sample application demonstrates how to create and use Decision Trees in C#. Decision trees are simple predictive models which map input attributes to a target value using simple conditional rules. Trees are commonly used in problems whose solutions must be readily understandable or explainable by humans, such as in computer-aided diagnostics and credit analysis. 
+
+Here is a [detailed explanation on Decision Trees](http://crsouza.blogspot.com.br/2012/01/decision-trees-in-c.html).
+
+[![Data classification with decision trees](http://accord-framework.net/images/samples/accord-machinelearning-classification-trees.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Decision Trees.</sub>
+
+
+## Regression (Kernel SVM)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
+
+Function regression using (Kernel) Support Vector Machines.
+
+[![Function regression with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-regression-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).zip)<br /><sub>Function regression with SVMs.</sub>
+
+
+## Clustering (K-Means and MeanShift)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
+
+This sample application shows how to use the [K-Means clustering algorithm](http://accord.googlecode.com/svn/docs/html/T_Accord_MachineLearning_KMeans.htm) and the [mean shift clustering algorithm](http://accord.googlecode.com/svn/docs/html/T_Accord_MachineLearning_MeanShift.htm) to perform [color clustering](http://crsouza.blogspot.com.br/2010/10/k-means-clustering.html), reducing the number of distinct colors in a given image.
+
+[![Color clustering with K-Means and MeanShift](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)<br /><sub>Color clustering with K-Means and MeanShift.</sub>
+
+
+## Clustering (Gaussian Mixture Models)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
+
+This sample application shows how to use [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering and classification using soft-decision margins.
+
+[![Clustering data with GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-gmm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.zip)<br /><sub>Clustering data with GMMs.</sub>
+
+
+# Mathematics
+
+## Quadratic Programming (QP) Solver
+
+
+## Denavit-Hartenberg Kinematics
+
+
+
+
+# Neuro
+
+## Classification (Levenberg-Marquardt)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-classification-(ann).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Classification%20(Levenberg-Marquardt))
+
+This sample application shows how to use the Levenberg-Marquardt learning algorithm together with Bayesian regularization to teach a feed-forward neural network.
+
+[![Levenberg-Marquardt neural network learning](http://img.youtube.com/vi/wHlhmP7nN9o/0.jpg)](http://www.youtube.com/watch?v=wHlhmP7nN9o)<br /><sub>Data classification with Neural Networks using the Levenberg-Marquardt algorithm with and without Bayesian regularization.</sub>
+
+
+## Deep Belief Networks and Boltzmann Machines
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-deep-learning.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Deep%20Learning)
+
+This sample application shows how to learn Deep Neural Networks using Restricted Boltzmann Machines and the Contrastive-Divergence algorithm.
+
+[![Deep neural network learning](http://img.youtube.com/vi/m7dA86oyJvU/0.jpg)](http://www.youtube.com/watch?v=m7dA86oyJvU)<br /><sub>Deep neural network learning.</sub>
+
+## Levenberg-Marquardt
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Levenberg-Marquardt)
+
+An adaptation of the original AForge.NET Neuro sample applications to work with
+Levenberg-Marquardt instead of Backpropagation. Includes solutions for approximation,
+time-series prediction and the exclusive-or (XOR) problem using neural networks
+trained by Levenberg-Marquardt. For more information regarding the method of Levenberg-Marquardt, please take a look on [Neural Network Learning by the Leveberg-Marquardt Algorithm with Bayesian Regularization](http://crsouza.blogspot.com.br/2009/11/neural-network-learning-by-levenberg_18.html).
+
+[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
+
+
+## Resilient Backpropagation (RProp)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-resilient-backpropagation.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Resilient-Backpropagation)
+
+An adaptation of the original AForge.NET Neuro sample applications to work with
+Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Levenberg-Marquardt.
+
+[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
 
 
 
@@ -200,3 +357,72 @@ This sample application shows how to perform handwritten digit recognition using
 [![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).zip)
 
 <sub>Handwritten digits with KDA sample application</sub>
+
+
+## Hidden Markov Models
+
+
+## Kernel Discriminant Analysis (KDA)
+
+
+## Kernel Principal Component Analysis (KPCA)
+
+
+## Linear Discriminant Analysis (LDA)
+
+
+## Principal Component Analysis (PCA)
+
+
+## Independent Component Analysis (ICA)
+
+
+## Partial Least Squares (PLS)
+
+
+## Linear and Logistic Regression Analysis
+
+
+## Receiver Operating Characteristic (ROC) Curves
+
+
+## Cox's Proportional Hazards
+
+
+## Mouse Gesture Recognition
+
+
+
+# Vision
+
+## Face Detection (Haar object detector)
+
+
+## Face Tracking (Camshift)
+
+
+## Head-based Controller
+
+
+## Color glove segmentation and tracking
+
+
+
+
+# Video
+
+## Screencast Capture Lite
+
+ * Go to the [project's website](http://cesarsouza.github.io/screencast-capture/).
+
+Screencast Capture Lite is a tool for recording the desktop screen and saving it
+to a video file, preserving quality as much as possible. It is a real application,
+and also a demonstration of the use of the AForge.NET and Accord.NET Frameworks
+to build multimedia applications, capturing video and audio streams from different
+sources.
+
+[![Screencast capture lite](http://img.youtube.com/vi/nZp0ngXb_Ro/0.jpg)](http://www.youtube.com/watch?v=nZp0ngXb_Ro)<br /><sub>Screencast Capture Lite.</sub>
+
+ 
+ 
+ 
