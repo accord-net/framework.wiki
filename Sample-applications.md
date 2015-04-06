@@ -43,6 +43,7 @@ Table of Contents
     * [Independent Component Analysis (ICA)](#independent-component-analysis-ica)
     * [Partial Least Squares (PLS)](#partial-least-squares-pls)
     * [Linear and Logistic Regression Analysis](#linear-and-logistic-regression-analysis)
+    * [Eigenfaces (PCA)](#eigenfaces-pca)
     * [Receiver Operating Characteristic (ROC) Curves](#receiver-operating-characteristic-roc-curves)
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
@@ -144,8 +145,6 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
 [![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
-
-[![SURF features computed on each image](http://accord-framework.net/images/samples/accord-imaging-surf-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>SURF features computed on each image.</sub>
 
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
@@ -293,9 +292,24 @@ This sample application shows how to use [Gaussian Mixture Models](http://accord
 
 ## Quadratic Programming (QP) Solver
 
+* Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Solver%20(Goldfarb-Idnani))
+  
+Quadratic Programming (QP) problem solving using the dual method of Goldfarb and
+Idnani. Translated from the original Fortran code by Berwin A. Turlach.
+
+[![Quadratic Programming Solver](http://accord-framework.net/images/samples/accord-math-solver-(goldfarb-idnani).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).zip)<br /><sub>Quadratic Programming Solver.</sub>  
+
+
 
 ## Denavit-Hartenberg Kinematics
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Kinematics)
+
+Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
+    
+[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.zip)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
 
 
 
@@ -361,51 +375,213 @@ This sample application shows how to perform handwritten digit recognition using
 
 ## Hidden Markov Models
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Handwriting%20(KDA))
+
+Demonstrates how to use Hidden Markov Models (HMMs) and Accord.NET Markov Sequence
+Classifiers to recognize sequences of discrete observations.
+
+[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).zip) 
+
+<sub>Hidden Markov Model sample application</sub>
+
 
 ## Kernel Discriminant Analysis (KDA)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(KDA))
+
+Sample application demonstrating how to use Kernel Discriminant Analysis (also known
+as KDA, or *Non-linear (Multiple) Discriminant Analysis using Kernels*) to perform
+non-linear transformation and classification. The sample datasets which can be used
+in the application are available under the Resources folder in the main directory
+of the application.
+
+[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).zip) 
+
+<sub>Kernel discriminant analysis</sub>
 
 
 ## Kernel Principal Component Analysis (KPCA)
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kpca).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(KPCA))
+
+Sample application demonstrating how to use Kernel Principal Component Analysis
+(KPCA) to perform non-linear transformations and dimensionality reduction. The sample
+datasets which can be used in the application are available under the Resources
+folder in the main directory of the application.
+
+[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip) 
+
+<sub>Kernel principal component analysis</sub>
+
 
 ## Linear Discriminant Analysis (LDA)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(LDA))
+
+Sample application demonstrating how to use Linear Discriminant Analysis (also known
+as LDA, or *Fisher's (Multiple) Linear Discriminant Analysis*) to perform linear
+transformations and classification. The sample datasets which can be used in the
+application are available under the Resources folder in the main directory of the
+application
+
+[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).zip) 
+
+<sub>Linear discriminant analysis</sub>
 
 
 ## Principal Component Analysis (PCA)
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(PCA))
+
+Sample application demonstrating how to use Principal Component Analysis (PCA) to
+perform linear transformations and dimensionality reduction. The sample datasets
+which can be used in the application are available under the Resources folder in
+the main directory of the application
+
+[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip) 
+
+<sub>Principal component analysis</sub>
+
 
 ## Independent Component Analysis (ICA)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/samples/accord-statistics-sound-demixing-(ica).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(ICA))
+
+Sample application demonstrating how to use Independent Component Analysis (ICA)
+to perform blind source separation of audio signals. The audio is processed using
+the Accord.Audio modules of the framework.
+
+[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sound-demixing-(ica).zip) 
+
+<sub>Independent component analysis for blind source separation</sub>
 
 
 ## Partial Least Squares (PLS)
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(PLS))
+
+Demonstrates how to use Partial Least Squares to fit a (multiple and multivariate)
+linear regression model from high-dimensionality data.
+
+[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).zip) 
+
+<sub>Partial least squares analysis</sub>
+
 
 ## Linear and Logistic Regression Analysis
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Regression%20(Linear%20and%20Logistic))
+ 
+Sample application for creating and fitting Logistic Regression models. Also fits
+a multiple linear regression model for comparison purposes, and performs chi-square
+tests and computes Wald's statistics for the logistic regression coefficients.
+
+[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
+
+
+## Eigenfaces (PCA)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Eigenfaces%20(PCA))
+
+Sample application demonstrating how to use Principal Component Analysis (PCA) to perform image classification. The application implements the Eigenfaces technique to distinguish between depth images of human hands in different shapes.
+
+[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).zip) 
+
+<sub>Principal component analysis</sub>
 
 
 ## Receiver Operating Characteristic (ROC) Curves
 
+ * Download the [application](accord-statistics-performance-(roc).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Performance%20(ROC))
+ 
+Sample application demonstrating how to create and visualize Receiver-Operating
+Characteristic Curves from a given set of results from a test or a classification
+process.
+
+[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](accord-statistics-performance-(roc).zip)
+
 
 ## Cox's Proportional Hazards
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-survival-(cox).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Survival%20(Cox))
+ 
+How to perform survival analysis using Cox's Proportional Hazards model for both
+regression and prediction of time-censured data.
+
+[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
 
 
 ## Mouse Gesture Recognition
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-gestures-(hmms).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Gestures%20(HMMs))
+ 
+Learning and recognition of mouse gestures using hidden Markov model-based classifiers and Hidden Conditional Random Fields. Showcased in a series of CodeProject articles under the name *Sequence Classifiers in C#*.
+
+[![Mouse gesture recognition with hidden Markov models](http://img.youtube.com/vi/jn6rjAf3HeQ/0.jpg)](http://www.youtube.com/watch?v=jn6rjAf3HeQ)
+
+<sub>Mouse gesture recognition with hidden Markov models.</sub>
 
 
 # Vision
 
 ## Face Detection (Haar object detector)
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Face%20detection%20(Viola-Jones))
+ 
+Face detection using the Face detection based in Haar-like rectangular features method often known as the Viola-Jones method
+
+[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).zip)
+
+<sub>Haar cascade face detection.</sub>
+
 
 ## Face Tracking (Camshift)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Face%20tracking%20(Camshift))
+ 
+Face (or object) tracking using Viola-Jones for face detection and Camshift as the object tracker. Can be used in RGB and HSL color spaces (may require some tuning for HSL)
+
+[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).zip)
+
+<sub>Face tracking with the Camshift algorithm.</sub>
 
 
 ## Head-based Controller
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-controller-(interface-control).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Controller%20(interface%20control))
+
+Sample application demonstrating how to use the Accord.Vision.Controls.Controller component to provide joystick-like controls for a Windows Form application. Its component design makes adding support for head-based controlling as easy as dragging and dropping a component into a Form.
+
+[![Controlling a computer interface using computer vision](http://img.youtube.com/vi/tqAfqJsW2Wo/0.jpg)](http://www.youtube.com/watch?v=tqAfqJsW2Wo)
+
+<sub>Controlling a computer interface using computer vision.</sub>
+
 
 ## Color glove segmentation and tracking
 
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Gloves%20(Color%20tracking))
+
+How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
+
+[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).zip)
+
+<sub>Color-based video tracking.</sub>
 
 
 
