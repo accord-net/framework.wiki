@@ -1,5 +1,16 @@
 This page enlists the sample applications that come with the framework, including their download links and source code locations.
 
+# Audio
+
+## Fourier
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Audio/Fourier%20(FFT))
+
+The Fourier sample application shows how to capture sounds from a capture device (such as a microphone jack) using the Accord.NET Framework. The signal can be analyzed, processed and transformed using the framework's Fourier and Hilbert transform functions.
+
+[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png](https://github.com/accord-net/framework/tree/development/Samples/Audio/Fourier%20(FFT))<br /><sub>Fourier spectrum analyzer sample application</sub>
+
 # Machine Learning
 
 ## Color clustering (KMeans and MeanShift)
