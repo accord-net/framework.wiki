@@ -23,7 +23,7 @@ The most straightforward way to declare a matrix in Accord.NET is simply using:
 };
 ```
 
-Yep, that is right. You don't need to create any fancy custom Matrix classes or vectors to make Accord.NET work, which is a plus if you have already existent code using other libraries. You are also free to use both the multidimensional matrix syntax above or the jagged matrix syntax below:
+Yep, that is right. You don't need to create any fancy custom Matrix classes or vectors to make Accord.NET work, which is a plus if your code uses other libraries. You are also free to use both the multidimensional matrix syntax above or the jagged matrix syntax below:
 
 ```csharp
  double[][] matrix = 
