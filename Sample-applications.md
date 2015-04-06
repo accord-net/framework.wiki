@@ -22,12 +22,12 @@ The Fourier sample application shows how to capture sounds from a capture device
 
 ## Wave Recorder
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recording).zip)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Audio/Recorder)
 
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
 
-[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recorder.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.zip)<br /><sub>Wave recorder sample application.</sub>
+[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.zip)<br /><sub>Wave recorder sample application.</sub>
 
 # Machine Learning
 
