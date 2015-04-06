@@ -22,9 +22,13 @@ C++/CLI.
 
 ![](http://accord-framework.net/images/guides/starting/vs-3.png)
 
-At this point we can start adding references to our project. Right-click the project name on the Solution Browser and select &quot;Manage NuGet packages&quot;. Since we are going to develop a sample application which uses Support Vector Machines, we will want to install Accord.MachineLearning through NuGet.
+At this point we can start adding references to our project. Right-click the project name on the Solution Browser and select &quot;Manage NuGet packages&quot;.
 
-If you wish to report information using visual controls, install also Accord.Controls.
+![](http://accord-framework.net/images/guides/starting/nuget.png)
+
+Since we are going to develop a sample application which uses Support Vector Machines, we will want to install Accord.MachineLearning through NuGet. If you wish to report information using visual controls, install also Accord.Controls.
+
+## Coding
 
 Now we are ready to start developing our application. The following code demonstrates how to create and teach a SVM to recognize the classic XOR problem. The XOR problem is a classical nonlinearly separable problem which can not be solved by a simple linear classifier (such as a Perceptron, or a Linear SVM). The problem consists on learning the following boolean function.
 
