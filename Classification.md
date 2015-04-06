@@ -157,13 +157,24 @@ ScatterplotBox.Show("Decision Tree results", inputs, answers)
 
 ## Neural Networks
 
+See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
+
 ## Logistic Regresssion
 
+See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_LogisticRegression.htm).
 
 # Variations
 
 ## Multi-label problems
 
+In some problems, samples can belong to more than one single class at a time. Those problems are denoted *multiple label* classification problems and can be solved in different manners. One way to attack a multi-label problem is by using a 1-vs-all support vector machine.
+
+See [Multi-label SVM](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MultilabelSupportVectorMachine.htm).
+
 ## Sequence classification
 
-How do I classify sequences with hidden Markov Models?
+A sequence classification problem is a classification problem where input vectors can have varying length. Those problems can be attacked in multiple ways. One of them is to use a classifier that has been specifically designed to work with sequences. The other one is to extract a fixed number of features from those varying length vectors, and then use them with any standard classification algorithms, such as support vector machines.
+
+For an example on how to transform sequences into fixed length vectors, see [Dynamic Time Warp Support Vector Machine](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_DynamicTimeWarping.htm).
+
+For examples of sequence classifiers, see [Hidden Markov Classifier Learning](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Markov_Learning_HiddenMarkovClassifierLearning.htm) and [Hidden Conditional Random Field Learning](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Fields_Learning_HiddenResilientGradientLearning_1.htm).
