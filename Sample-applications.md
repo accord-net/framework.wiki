@@ -58,35 +58,81 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework-net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
 
-[![Interest point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).zip)<br /><sub>Interest point detection with the FAST algorithm.</sub>
+[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).zip)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
 The current code is based on the excellent [Edward Rosten's implementation](http://www.edwardrosten.com/work/fast.html), and is dual licensed under the [permissive BSD license](http://en.wikipedia.org/wiki/BSD_licenses).
 
+
+
 ## Corners detection (Harris)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Corners%20(Harris))
 
-The Harris sample application demonstrates how to perform corners detection using the [http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html Harris algorithm].
+The Harris sample application demonstrates how to perform corners detection using the [Harris algorithm](http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html).
 
-[![Interest point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)<br /><sub>Interest point detection with the Harris algorithm.</sub>
+[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)<br /><sub>Corner point detection with the Harris algorithm.</sub>
 
 The current implementation supports both [http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm Harris and Nobel corner measures]. Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
 
 A suitable choice for the threshold parameter when using Harris measure may range around 10,000 to 30,000, while when using Nobel it may range around 20 to 100. Best sigma values are usually higher than 0.3 and lesser than 5.0.
 
-## Corners detection (Harris)
+## Corners detection (SURF)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Corners%20(SURF))
 
-The Harris sample application demonstrates how to perform corners detection using the [http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html Harris algorithm].
+The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
-[![Interest point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)<br /><sub>Interest point detection with the Harris algorithm.</sub>
+[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
 
-The current implementation supports both [http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm Harris and Nobel corner measures]. Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
+The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
-A suitable choice for the threshold parameter when using Harris measure may range around 10,000 to 30,000, while when using Nobel it may range around 20 to 100. Best sigma values are usually higher than 0.3 and lesser than 5.0.
+
+
+## Image stitching (FREAK)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(FREAK))
+
+Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
+
+[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
+
+
+
+## Image stitching (Harris)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(Harris))
+
+Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [Harris corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornersDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [correlation window matching](http://accord-framework.net/docs/html/T_Accord_Imaging_CorrelationMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
+
+[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).zip)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
+
+For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
+
+## Image stitching (SURF)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(SURF))
+
+Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
+
+[![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
+
+
+## Wavelets
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.zip)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Wavelets)
+
+The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
+
+[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.zip)<br /><sub>Wavelets sample application.</sub>
+
+
+
 
 # Machine Learning
 
