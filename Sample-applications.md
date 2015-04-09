@@ -62,32 +62,32 @@ Table of Contents
 
 ## Audio beat detector
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Audio/Beat%20detection)
 
 A simple beat detector that listens to an input device and tries to detect peaks in the audio signal. It is a statistics-based beat detector in the sense it searches local energy peaks which may contain a beat.
 
-[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)<br /><sub>Audio beat detector and metronome.</sub>
+[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)<br /><sub>Audio beat detector and metronome.</sub>
 
 
 ## Spectrum analyzer (Fourier)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Audio/Fourier%20(FFT))
 
 The Fourier sample application shows how to capture sounds from a capture device (such as a microphone jack) using the Accord.NET Framework. The signal can be analyzed, processed and transformed using the framework's Fourier and Hilbert transform functions.
 
-[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).zip)<br /><sub>Fourier spectrum analyzer sample application</sub>
+[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)<br /><sub>Fourier spectrum analyzer sample application</sub>
 
 
 ## Wave Recorder
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recording.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recording.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Audio/Recorder)
 
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
 
-[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.zip)<br /><sub>Wave recorder sample application.</sub>
+[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.rar)<br /><sub>Wave recorder sample application.</sub>
 
 
 
@@ -98,7 +98,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 
 ## Classification (Bag-of-Words and SVM)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Clustering%20(K-Means))
 
 Shows how to perform image classification using the [Bag-of-Visual-Words (BoW)](http://accord-framework.net/docs/html/T_Accord_Imaging_BagOfVisualWords.htm) model
@@ -106,31 +106,31 @@ with [SURF features](http://accord-framework.net/docs/html/T_Accord_Imaging_Spee
 
 The BoW model is used to transform the many SURF feature points in a image in a single, fixed-length feature vector. The feature vector is then used to train [Support Vector Machines (SVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using a [variety of kernels](http://accord-framework.net/docs/html/N_Accord_Statistics_Kernels.htm).
 
-[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).zip)<br /><sub>Image classification sample application.</sub>
+[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)<br /><sub>Image classification sample application.</sub>
 
-[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).zip)<br /><sub>SURF features extracted from one of the images.</sub>
+[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)<br /><sub>SURF features extracted from one of the images.</sub>
 
 
 ## Corners detection (FAST)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Corners%20(FAST))
 
 The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework-net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
 
-[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).zip)<br /><sub>Corner point detection with the FAST algorithm.</sub>
+[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).rar)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
 The current code is based on the excellent [Edward Rosten's implementation](http://www.edwardrosten.com/work/fast.html), and is dual licensed under the [permissive BSD license](http://en.wikipedia.org/wiki/BSD_licenses).
 
 
 ## Corners detection (Harris)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Corners%20(Harris))
 
 The Harris sample application demonstrates how to perform corners detection using the [Harris algorithm](http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html).
 
-[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).zip)<br /><sub>Corner point detection with the Harris algorithm.</sub>
+[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).rar)<br /><sub>Corner point detection with the Harris algorithm.</sub>
 
 The current implementation supports both [Harris and Nobel corner measures](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm). Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
 
@@ -139,56 +139,56 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 
 ## Corners detection (SURF)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Corners%20(SURF))
 
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
-[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).zip)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
+[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).rar)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
 
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
 
 ## Image stitching (FREAK)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(FREAK))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).zip)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
+[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).rar)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
 
 
 ## Image stitching (Harris)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(Harris))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [Harris corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornersDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [correlation window matching](http://accord-framework.net/docs/html/T_Accord_Imaging_CorrelationMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).zip)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
+[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).rar)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
 
 For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
 
 
 ## Image stitching (SURF)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Panorama%20(SURF))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).zip)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
+[![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
 
 
 ## Wavelets
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Wavelets)
 
 The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
 
-[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.zip)<br /><sub>Wavelets sample application.</sub>
+[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.rar)<br /><sub>Wavelets sample application.</sub>
 
 
 
@@ -197,119 +197,119 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 ## RANdom SAmple Consensus (RANSAC)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/RANSAC)
 
 This sample application shows how to use the [Random Sample Consensus (RANSAC)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_RANSAC_1.htm) algorithm to fit [linear regression models](http://accord-framework.net/docs/html/N_Accord_Statistics_Models_Regression_Linear.htm). The algorithm works with any model or function, producing a robust version of the model which is less sensitive to outliers. Here is a [detailed explanation on how RANSAC works](http://crsouza.blogspot.com.br/2010/06/random-sample-consensus-ransac-in-c.html).
 
 
-[![Robust linear estimation with RANSAC](http://accord-framework.net/images/samples/accord-machinelearning-ransac.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.zip)<br /><sub>Robust linear estimation with RANSAC.</sub>
+[![Robust linear estimation with RANSAC](http://accord-framework.net/images/samples/accord-machinelearning-ransac.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.rar)<br /><sub>Robust linear estimation with RANSAC.</sub>
 
 
 ## Handwriting (Multi-class SVM)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Handwriting%20(K-Means))
 
 This sample application shows how to teach [Multi-class Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using [Sequential Minimal Optimization](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm) to recognize handwritten digits from the UCI's Optdigits dataset.
 
-[![Handwritten digits recognition with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).zip)<br /><sub>Handwritten digits recognition with SVMs.</sub>
+[![Handwritten digits recognition with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-handwriting-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-handwriting-(svms).rar)<br /><sub>Handwritten digits recognition with SVMs.</sub>
 
 
 ## Classification (Kernel SVMs)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Classification%20(SVMs))
 
 This sample application shows how to use [Kernel Support Vector Machines (kSVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_KernelSupportVectorMachine.htm) to solve a classification problem. The sample application comes with default sample data with can be loaded in the File -> Open menu.
 
-[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-1.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Sample nonlinear problem.</sub>
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-1.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)<br /><sub>Sample nonlinear problem.</sub>
 
 After a sample data has been loaded, one can configure the settings and create a learning machine in the second tab. The picture below shows the decision surface for the Ying-Yang classification data generated by a [heuristically](http://accord-framework.net/docs/html/M_Accord_Statistics_Kernels_Gaussian_Estimate.htm) initialized [Gaussian-kernel](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_Gaussian.htm) SVM after it has been trained using [Sequential Minimal Optimization (SMO)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm). The framework offers an [extensive list of kernel functions to choose from](http://accord-framework.net/docs/html/N_Accord_Statistics_Kernels.htm).
 
-[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Decision surface generated by a Gaussian SVM.</sub>
+[![Data classification with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)<br /><sub>Decision surface generated by a Gaussian SVM.</sub>
 
 
-[![Sparse support vectors.](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-3.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>Sparse support vectors.</sub>
+[![Sparse support vectors.](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-3.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)<br /><sub>Sparse support vectors.</sub>
 
-[![SVM Classification results](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-4.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).zip)<br /><sub>SVM Classification results.</sub>
+[![SVM Classification results](http://accord-framework.net/images/samples/accord-machinelearning-classification-svm-4.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)<br /><sub>SVM Classification results.</sub>
 
 
 ## Classification (Naive Bayes)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Naive%20Bayes)
 
 This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
 
-[![Data classification with Naive Bayes](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Naive Bayes.</sub>
+[![Data classification with Naive Bayes](http://accord-framework.net/images/samples/accord-machinelearning-classification-nbayes.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.rar)<br /><sub>Data classification with Naive Bayes.</sub>
 
 
 
 ## Classification (Decision Trees)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-decision-trees.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-decision-trees.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Decision%20Trees)
 
 The Decision Trees sample application demonstrates how to create and use Decision Trees in C#. Decision trees are simple predictive models which map input attributes to a target value using simple conditional rules. Trees are commonly used in problems whose solutions must be readily understandable or explainable by humans, such as in computer-aided diagnostics and credit analysis. 
 
 Here is a [detailed explanation on Decision Trees](http://crsouza.blogspot.com.br/2012/01/decision-trees-in-c.html).
 
-[![Data classification with decision trees](http://accord-framework.net/images/samples/accord-machinelearning-classification-trees.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.zip)<br /><sub>Data classification with Decision Trees.</sub>
+[![Data classification with decision trees](http://accord-framework.net/images/samples/accord-machinelearning-classification-trees.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.rar)<br /><sub>Data classification with Decision Trees.</sub>
 
 
 ## Regression (Kernel SVM)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
 
 Function regression using (Kernel) Support Vector Machines.
 
-[![Function regression with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-regression-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).zip)<br /><sub>Function regression with SVMs.</sub>
+[![Function regression with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-regression-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)<br /><sub>Function regression with SVMs.</sub>
 
 
 ## Clustering (K-Means and MeanShift)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
 
 This sample application shows how to use the [K-Means clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm) and the [mean shift clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm) to perform [color clustering](http://crsouza.blogspot.com.br/2010/10/k-means-clustering.html), reducing the number of distinct colors in a given image.
 
-[![Color clustering with K-Means and MeanShift](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).zip)<br /><sub>Color clustering with K-Means and MeanShift.</sub>
+[![Color clustering with K-Means and MeanShift](http://accord-framework.net/images/samples/accord-machinelearning-clustering-meanshift-kmeans.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).rar)<br /><sub>Color clustering with K-Means and MeanShift.</sub>
 
 
 ## Clustering (Gaussian Mixture Models)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
 
 This sample application shows how to use [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering and classification using soft-decision margins.
 
-[![Clustering data with GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-gmm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.zip)<br /><sub>Clustering data with GMMs.</sub>
+[![Clustering data with GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-gmm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)<br /><sub>Clustering data with GMMs.</sub>
 
 
 # Mathematics
 
 ## Quadratic Programming (QP) Solver
 
-* Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).zip)
+* Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Solver%20(Goldfarb-Idnani))
   
 Quadratic Programming (QP) problem solving using the dual method of Goldfarb and
 Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 
-[![Quadratic Programming Solver](http://accord-framework.net/images/samples/accord-math-solver-(goldfarb-idnani).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).zip)<br /><sub>Quadratic Programming Solver.</sub>  
+[![Quadratic Programming Solver](http://accord-framework.net/images/samples/accord-math-solver-(goldfarb-idnani).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)<br /><sub>Quadratic Programming Solver.</sub>  
 
 
 
 ## Denavit-Hartenberg Kinematics
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Kinematics)
 
 Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
     
-[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.zip)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
+[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.rar)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
 
 
 
@@ -317,7 +317,7 @@ Demonstrates how to use Denavit-Hartenberg parameters and equations to model kin
 
 ## Classification (Levenberg-Marquardt)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-classification-(ann).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-classification-(ann).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Classification%20(Levenberg-Marquardt))
 
 This sample application shows how to use the Levenberg-Marquardt learning algorithm together with Bayesian regularization to teach a feed-forward neural network.
@@ -327,7 +327,7 @@ This sample application shows how to use the Levenberg-Marquardt learning algori
 
 ## Deep Belief Networks and Boltzmann Machines
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-deep-learning.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-deep-learning.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Deep%20Learning)
 
 This sample application shows how to learn Deep Neural Networks using Restricted Boltzmann Machines and the Contrastive-Divergence algorithm.
@@ -336,7 +336,7 @@ This sample application shows how to learn Deep Neural Networks using Restricted
 
 ## Levenberg-Marquardt
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Levenberg-Marquardt)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
@@ -344,18 +344,18 @@ Levenberg-Marquardt instead of Backpropagation. Includes solutions for approxima
 time-series prediction and the exclusive-or (XOR) problem using neural networks
 trained by Levenberg-Marquardt. For more information regarding the method of Levenberg-Marquardt, please take a look on [Neural Network Learning by the Leveberg-Marquardt Algorithm with Bayesian Regularization](http://crsouza.blogspot.com.br/2009/11/neural-network-learning-by-levenberg_18.html).
 
-[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
 
 
 ## Resilient Backpropagation (RProp)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-resilient-backpropagation.zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-resilient-backpropagation.rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Resilient-Backpropagation)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
 Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Levenberg-Marquardt.
 
-[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.zip)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
 
 
 
@@ -363,32 +363,32 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
 ## Handwriting recognition (KDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Handwriting%20(KDA))
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).zip)
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).rar)
 
 <sub>Handwritten digits with KDA sample application</sub>
 
 
 ## Hidden Markov Models
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Handwriting%20(KDA))
 
 Demonstrates how to use Hidden Markov Models (HMMs) and Accord.NET Markov Sequence
 Classifiers to recognize sequences of discrete observations.
 
-[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).zip) 
+[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).rar) 
 
 <sub>Hidden Markov Model sample application</sub>
 
 
 ## Kernel Discriminant Analysis (KDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(KDA))
 
 Sample application demonstrating how to use Kernel Discriminant Analysis (also known
@@ -397,14 +397,14 @@ non-linear transformation and classification. The sample datasets which can be u
 in the application are available under the Resources folder in the main directory
 of the application.
 
-[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).zip) 
+[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).rar) 
 
 <sub>Kernel discriminant analysis</sub>
 
 
 ## Kernel Principal Component Analysis (KPCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kpca).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kpca).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(KPCA))
 
 Sample application demonstrating how to use Kernel Principal Component Analysis
@@ -412,14 +412,14 @@ Sample application demonstrating how to use Kernel Principal Component Analysis
 datasets which can be used in the application are available under the Resources
 folder in the main directory of the application.
 
-[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip) 
+[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar) 
 
 <sub>Kernel principal component analysis</sub>
 
 
 ## Linear Discriminant Analysis (LDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(LDA))
 
 Sample application demonstrating how to use Linear Discriminant Analysis (also known
@@ -428,14 +428,14 @@ transformations and classification. The sample datasets which can be used in the
 application are available under the Resources folder in the main directory of the
 application
 
-[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).zip) 
+[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).rar) 
 
 <sub>Linear discriminant analysis</sub>
 
 
 ## Principal Component Analysis (PCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to
@@ -443,88 +443,88 @@ perform linear transformations and dimensionality reduction. The sample datasets
 which can be used in the application are available under the Resources folder in
 the main directory of the application
 
-[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).zip) 
+[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar) 
 
 <sub>Principal component analysis</sub>
 
 
 ## Independent Component Analysis (ICA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/samples/accord-statistics-sound-demixing-(ica).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/samples/accord-statistics-sound-demixing-(ica).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(ICA))
 
 Sample application demonstrating how to use Independent Component Analysis (ICA)
 to perform blind source separation of audio signals. The audio is processed using
 the Accord.Audio modules of the framework.
 
-[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sound-demixing-(ica).zip) 
+[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sound-demixing-(ica).rar) 
 
 <sub>Independent component analysis for blind source separation</sub>
 
 
 ## Partial Least Squares (PLS)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Analysis%20(PLS))
 
 Demonstrates how to use Partial Least Squares to fit a (multiple and multivariate)
 linear regression model from high-dimensionality data.
 
-[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).zip) 
+[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).rar) 
 
 <sub>Partial least squares analysis</sub>
 
 
 ## Linear and Logistic Regression Analysis
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Regression%20(Linear%20and%20Logistic))
  
 Sample application for creating and fitting Logistic Regression models. Also fits
 a multiple linear regression model for comparison purposes, and performs chi-square
 tests and computes Wald's statistics for the logistic regression coefficients.
 
-[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
+[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
 
 
 ## Eigenfaces (PCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Eigenfaces%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to perform image classification. The application implements the Eigenfaces technique to distinguish between depth images of human hands in different shapes.
 
-[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).zip) 
+[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).rar) 
 
 <sub>Principal component analysis</sub>
 
 
 ## Receiver Operating Characteristic (ROC) Curves
 
- * Download the [application](accord-statistics-performance-(roc).zip)
+ * Download the [application](accord-statistics-performance-(roc).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Performance%20(ROC))
  
 Sample application demonstrating how to create and visualize Receiver-Operating
 Characteristic Curves from a given set of results from a test or a classification
 process.
 
-[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](accord-statistics-performance-(roc).zip)
+[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](accord-statistics-performance-(roc).rar)
 
 
 ## Cox's Proportional Hazards
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-survival-(cox).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-survival-(cox).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Survival%20(Cox))
  
 How to perform survival analysis using Cox's Proportional Hazards model for both
 regression and prediction of time-censured data.
 
-[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).zip)
+[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
 
 
 ## Mouse Gesture Recognition
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-gestures-(hmms).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-gestures-(hmms).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Statistics/Gestures%20(HMMs))
  
 Learning and recognition of mouse gestures using hidden Markov model-based classifiers and Hidden Conditional Random Fields. Showcased in a series of CodeProject articles under the name *Sequence Classifiers in C#*.
@@ -538,31 +538,31 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 
 ## Face Detection (Haar object detector)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Face%20detection%20(Viola-Jones))
  
 Face detection using the Face detection based in Haar-like rectangular features method often known as the Viola-Jones method
 
-[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).zip)
+[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).rar)
 
 <sub>Haar cascade face detection.</sub>
 
 
 ## Face Tracking (Camshift)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Face%20tracking%20(Camshift))
  
 Face (or object) tracking using Viola-Jones for face detection and Camshift as the object tracker. Can be used in RGB and HSL color spaces (may require some tuning for HSL)
 
-[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).zip)
+[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).rar)
 
 <sub>Face tracking with the Camshift algorithm.</sub>
 
 
 ## Head-based Controller
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-controller-(interface-control).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-controller-(interface-control).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Controller%20(interface%20control))
 
 Sample application demonstrating how to use the Accord.Vision.Controls.Controller component to provide joystick-like controls for a Windows Form application. Its component design makes adding support for head-based controlling as easy as dragging and dropping a component into a Form.
@@ -574,12 +574,12 @@ Sample application demonstrating how to use the Accord.Vision.Controls.Controlle
 
 ## Color glove segmentation and tracking
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).zip)
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Gloves%20(Color%20tracking))
 
 How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
 
-[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).zip)
+[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
 
 <sub>Color-based video tracking.</sub>
 
