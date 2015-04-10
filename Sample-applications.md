@@ -287,6 +287,42 @@ This sample application shows how to use [Gaussian Mixture Models](http://accord
 
 [![Clustering data with GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-gmm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)<br /><sub>Clustering data with GMMs.</sub>
 
+## Liblinear (Linear SVMs)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
+
+This sample application shows how to recreate the liblinear.exe command line application using the SVM algorithms provided by the framework. The framework can perform almost _all liblinear algorithms in C#_, except for one. Those include:
+
+  0 — L2-regularized logistic regression (primal)
+  1 – L2-regularized L2-loss support vector classification (dual) 
+  2 — L2-regularized L2-loss support vector classification (primal) 
+  3 — L2-regularized L1-loss support vector classification (dual) 
+  4 –
+  5 — L1-regularized L2-loss support vector classification
+  6 — L1-regularized logistic regression 
+  7 — L2-regularized logistic regression (dual) for regression 
+  11 — L2-regularized L2-loss support vector regression (primal)
+  12 — L2-regularized L2-loss support vector regression (dual)
+  13 — L2-regularized L1-loss support vector regression (dual)
+
+The framework can perform  also load to and from files stored in LibSVM's sparse format. This means it should be straighforward to create or learn your models using one tool and run it on the other, if that would be necessary. For example, given that Accord.NET can run on mobile applications, it is possible to create and learn your models in a computing grid using liblinear and then integrate it in your Windows Phone application by loading it in Accord.NET.
+
+[![Liblinear in C#](http://accord-framework.net/images/samples/accord-machinelearning-liblinear.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-liblinear.rar)<br /><sub>Pure C# liblinear application.</sub>
+
+
+## Feature Selection (L1-regularized Logistic SVMs)
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-feature-selection-(svms).rar)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Feature%20Selection%20(SVMs))
+
+Feature selection using sparse L1-regularized logistic support vector machines. This sample application shows how to create special linear SVMs with logistic functions to perform feature selection.
+
+[![A problem that can be perfectly separated using only X.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection-(svms).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)<br /><sub>A problem that can be perfectly separated using only X.</sub>
+
+[![The machine accurately says that X is the most important feature.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection-(svms)-2.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)<br /><sub>The machine accurately says that X is the most important feature..</sub>
+
+
 
 # Mathematics
 
