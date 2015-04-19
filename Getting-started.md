@@ -53,7 +53,8 @@ using System;
 using Accord.Controls;
 using Accord.MachineLearning.VectorMachines;
 using Accord.MachineLearning.VectorMachines.Learning;
-using Accord.Math; using Accord.Statistics.Kernels;
+using Accord.Math;
+using Accord.Statistics.Kernels;
 
 namespace SampleApplication1 
 { 
