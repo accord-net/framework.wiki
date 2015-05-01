@@ -3,6 +3,7 @@ This page enlists the sample applications that come with the framework, includin
 Table of Contents
 =================
 
+  * [Table of Contents](#table-of-contents)
   * [Audio](#audio)
     * [Audio beat detector](#audio-beat-detector)
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
@@ -25,6 +26,8 @@ Table of Contents
     * [Regression (Kernel SVM)](#regression-kernel-svm)
     * [Clustering (K-Means and MeanShift)](#clustering-k-means-and-meanshift)
     * [Clustering (Gaussian Mixture Models)](#clustering-gaussian-mixture-models)
+    * [Liblinear (Linear SVMs)](#liblinear-linear-svms)
+    * [Feature Selection (L1-regularized Logistic SVMs)](#feature-selection-l1-regularized-logistic-svms)
   * [Mathematics](#mathematics)
     * [Quadratic Programming (QP) Solver](#quadratic-programming-qp-solver)
     * [Denavit-Hartenberg Kinematics](#denavit-hartenberg-kinematics)
@@ -43,6 +46,7 @@ Table of Contents
     * [Independent Component Analysis (ICA)](#independent-component-analysis-ica)
     * [Partial Least Squares (PLS)](#partial-least-squares-pls)
     * [Linear and Logistic Regression Analysis](#linear-and-logistic-regression-analysis)
+    * [Multinomial Logistic Regression Analysis](#multinomial-logistic-regression-analysis)
     * [Eigenfaces (PCA)](#eigenfaces-pca)
     * [Receiver Operating Characteristic (ROC) Curves](#receiver-operating-characteristic-roc-curves)
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
@@ -54,7 +58,6 @@ Table of Contents
     * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
   * [Video](#video)
     * [Screencast Capture Lite](#screencast-capture-lite)
-
 
 
 
