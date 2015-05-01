@@ -318,9 +318,9 @@ The framework can perform  also load to and from files stored in LibSVM's sparse
 
 Feature selection using sparse L1-regularized logistic support vector machines. This sample application shows how to create special linear SVMs with logistic functions to perform feature selection.
 
-[![A problem that can be perfectly separated using only X.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection-(svms).png)](accord-machinelearning-feature-selection-(svms))<br /><sub>A problem that can be perfectly separated using only X.</sub>
+[![A problem that can be perfectly separated using only X.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection.png)](accord-machinelearning-feature-selection-(svms))<br /><sub>A problem that can be perfectly separated using only X.</sub>
 
-[![The machine accurately says that X is the most important feature.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection-(svms)-2.png)](accord-machinelearning-feature-selection-(svms))<br /><sub>The machine accurately says that X is the most important feature..</sub>
+[![The machine accurately says that X is the most important feature.](http://accord-framework.net/images/samples/accord-machinelearning-feature-selection-2.png)](accord-machinelearning-feature-selection-(svms))<br /><sub>The machine accurately says that X is the most important feature..</sub>
 
 
 
