@@ -197,13 +197,13 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 ## RANdom SAmple Consensus (RANSAC)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/RANSAC)
+ * Download the [application](https://dl.dropboxusercontent.com/u/32601472/accord/samples/accord-machinelearning-fitting-%28ransac%29.rar)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Fitting%20(RANSAC))
 
-This sample application shows how to use the [Random Sample Consensus (RANSAC)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_RANSAC_1.htm) algorithm to fit [linear regression models](http://accord-framework.net/docs/html/N_Accord_Statistics_Models_Regression_Linear.htm). The algorithm works with any model or function, producing a robust version of the model which is less sensitive to outliers. Here is a [detailed explanation on how RANSAC works](http://crsouza.blogspot.com.br/2010/06/random-sample-consensus-ransac-in-c.html).
+This sample application shows how to use the [Random Sample Consensus (RANSAC)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_RANSAC_1.htm) algorithm to fit [linear regression models](http://accord-framework.net/docs/html/N_Accord_Statistics_Models_Regression_Linear.htm). The algorithm works with any model or function, producing a robust version of the model which is less sensitive to outliers. Here is a [detailed explanation on how RANSAC works](http://crsouza.com/2010/06/random-sample-consensus-ransac-in-c.html).
 
 
-[![Robust linear estimation with RANSAC](http://accord-framework.net/images/samples/accord-machinelearning-ransac.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-ransac.rar)<br /><sub>Robust linear estimation with RANSAC.</sub>
+[![Robust linear estimation with RANSAC](http://accord-framework.net/images/samples/accord-machinelearning-ransac.png)](https://dl.dropboxusercontent.com/u/32601472/accord/samples/accord-machinelearning-fitting-%28ransac%29.rar)<br /><sub>Robust linear estimation with RANSAC.</sub>
 
 
 ## Handwriting (Multi-class SVM)
