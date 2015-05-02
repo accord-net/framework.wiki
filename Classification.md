@@ -2,7 +2,7 @@
 
 In a classification problem, we would typically have some input vectors *x* and some desired output labels *y*. Let's consider then a simple classification problem called the yin-yang problem. In this problem, we have two classes of elements. Elements belonging to the positive class, shown in blue; and elements belonging to the negative class, shown in red.
 
-![](http://accord-framework.net/images/guides/tutorials/yin-yang.png)
+<img src="http://accord-framework.net/images/guides/tutorials/yin-yang.png" width="400" />
 
 This [data can be downloaded in Excel format here](https://github.com/accord-net/framework/raw/development/Samples/MachineLearning/Classification%20(SVMs)/Resources/examples.xls). In order to load this data into an application, let's use the ExcelReader class together with some extensions methods from the Accord.Math namespace. Add the following _using namespace_ clauses on top of your source file:
 
@@ -28,7 +28,7 @@ ScatterplotBox.Show("Yin-Yang", inputs, outputs).Hold();
 
 After we run and execute this code, we will get the following scatter plot shown on the screen:
 
-![](http://accord-framework.net/images/guides/tutorials/yin-yang.png)
+<img src="http://accord-framework.net/images/guides/tutorials/yin-yang.png" width="400" />
 
 # Models
 
@@ -58,7 +58,7 @@ ScatterplotBox.Show("Naive Bayes results", inputs, answers)
     .Hold();
 ```
 
-![](http://accord-framework.net/images/guides/tutorials/results-bayes.png)
+<img src="http://accord-framework.net/images/guides/tutorials/results-bayes.png" width="400" />
 
 ## Support Vector Machines
 
@@ -86,7 +86,7 @@ ScatterplotBox.Show("Expected results", inputs, outputs);
 ScatterplotBox.Show("LinearSVM results", inputs, answers);
 ```
 
-![](http://accord-framework.net/images/guides/tutorials/results-lsvm.png)
+<img src="http://accord-framework.net/images/guides/tutorials/results-lsvm.png" width="400" />
 
 ### Kernel
 
@@ -114,7 +114,7 @@ int[] answers = inputs.Apply(svm.Compute).Apply(System.Math.Sign);
 ScatterplotBox.Show("Expected results", inputs, outputs);
 ScatterplotBox.Show("GaussianSVM results", inputs, answers);
 ```
-![](http://accord-framework.net/images/guides/tutorials/results-ksvm.png)
+<img src="http://accord-framework.net/images/guides/tutorials/results-ksvm.png" width="400" />
 ```
 // Grab the index of multipliers higher than 0
 int[] idx = teacher.Lagrange.Find(x => x > 0);
@@ -125,7 +125,7 @@ double[][] sv = inputs.Submatrix(idx);
 // Plot the support vectors selected by the machine
 ScatterplotBox.Show("Support vectors", sv).Hold();
 ```
-![](http://accord-framework.net/images/guides/tutorials/results-ksvm-sv.png)
+<img src="http://accord-framework.net/images/guides/tutorials/results-ksvm-sv.png" width="400" />
 
 ## Decision Trees
 
@@ -156,7 +156,7 @@ ScatterplotBox.Show("Decision Tree results", inputs, answers)
     .Hold();
 ``` 
 
-![](http://accord-framework.net/images/guides/tutorials/results-tree.png)
+<img src="http://accord-framework.net/images/guides/tutorials/results-tree.png" width="400" />
 
 ## Neural Networks
 
