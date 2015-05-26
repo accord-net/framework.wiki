@@ -284,7 +284,7 @@ This sample application shows how to use the [K-Means clustering algorithm](http
 ## Clustering (Gaussian Mixture Models)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Regression%20(SVMs))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Clustering%20(GMM))
 
 This sample application shows how to use [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering and classification using soft-decision margins.
 
@@ -332,7 +332,7 @@ Feature selection using sparse L1-regularized logistic support vector machines. 
 ## Quadratic Programming (QP) Solver
 
 * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Solver%20(Goldfarb-Idnani))
+* Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Solver%20(Goldfarb-Idnani))
   
 Quadratic Programming (QP) problem solving using the dual method of Goldfarb and
 Idnani. Translated from the original Fortran code by Berwin A. Turlach.
