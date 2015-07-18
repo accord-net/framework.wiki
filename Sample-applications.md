@@ -415,7 +415,7 @@ This sample application shows how to perform handwritten digit recognition using
 ## Hidden Markov Models
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Handwriting%20(KDA))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Gestures%20(HMMs))
 
 Demonstrates how to use Hidden Markov Models (HMMs) and Accord.NET Markov Sequence
 Classifiers to recognize sequences of discrete observations.
