@@ -160,9 +160,13 @@ ScatterplotBox.Show("Decision Tree results", inputs, answers)
 
 ## Neural Networks
 
+<< pick example from the Tutorial's network method >>
+ 
 See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
 
 ## Logistic Regresssion
+
+<< pick example from the Tutorial's logistic method >>
 
 See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_LogisticRegression.htm).
 
