@@ -36,10 +36,9 @@ After we run and execute this code, we will get the following scatter plot shown
 Naive Bayes classifiers is a simple probabilistic classifiers based on Bayes' theorem with strong independence assumptions between the features. 
 
 p(A|B) = p(B|A) * p(A) / p(B)                                                                                          
-p = probability
-| = given that
-'*' = multiplied by
-B is a consequent of some antecedent A
+p = probability                                                                                                     | = given that                                                                                                               
+'*' = multiplied by                                                                                              
+B is a consequent of some antecedent A                                                                            
 
 ```csharp
 // In our problem, we have 2 classes (samples can be either
