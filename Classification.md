@@ -67,8 +67,10 @@ ScatterplotBox.Show("Naive Bayes results", inputs, answers)
 <img src="http://accord-framework.net/images/guides/tutorials/results-bayes.png" width="400" />
 
 ## Support Vector Machines
+SVMs are supervised learning models with associated learning algorithms that analyze data and recognize patterns, used for classification and regression analysis. 
 
 ### Linear
+In the Linear SVM the ideia is design a hyperplane that classifies the training vectors in 2 classes.
 
 ```csharp
 // Create a linear binary machine with 2 inputs
