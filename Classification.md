@@ -137,6 +137,7 @@ ScatterplotBox.Show("Support vectors", sv).Hold();
 <img src="http://accord-framework.net/images/guides/tutorials/results-ksvm-sv.png" width="400" />
 
 ## Decision Trees
+The goal is to create a model that predicts the value of a target variable by learning simple decision rules inferred from the data features.
 
 ```csharp
 // In our problem, we have 2 classes (samples can be either
