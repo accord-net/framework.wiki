@@ -179,6 +179,39 @@ See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_N
 Logistic regression measures the relationship between the categorical dependent variable
 and one or more independent variables by estimating probabilities using a logistic function
 
+```csharp
+// In our problem, we have 2 inputs (x, y pairs)
+var logistic = new LogisticRegression(inputs: 2);
+
+// Create a iterative re-weighted least squares algorithm
+var teacher = new IterativeReweightedLeastSquares(logistic);
+
+// Logistic Regression expects the output labels 
+// to range from 0 to k, so we convert -1 to be 0:
+//
+outputs = outputs.Apply(x => x < 0 ? 0 : x);
+
+// Iterate until stop criteria is met
+double error = double.PositiveInfinity;
+double previous;
+
+do
+{
+   previous = error;
+
+   // Compute one learning iteration
+   error = teacher.Run(inputs, outputs);
+
+} while (Math.Abs(previous - error) < 1e-10 * previous);
+
+// Classify the samples using the model
+int[] answers = inputs.Apply(logistic.Compute).Apply(Math.Round).ToInt32();
+
+// Plot the results
+ScatterplotBox.Show("Expected results", inputs, outputs);
+ScatterplotBox.Show("Logistic Regression results", inputs, answers)
+ .Hold();
+```
 See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_LogisticRegression.htm).
 
 # Variations
