@@ -176,7 +176,8 @@ See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_N
 
 ## Logistic Regresssion
 
-<< pick example from the Tutorial's logistic method >>
+Logistic regression measures the relationship between the categorical dependent variable
+and one or more independent variables by estimating probabilities using a logistic function
 
 See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_LogisticRegression.htm).
 
