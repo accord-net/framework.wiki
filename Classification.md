@@ -174,10 +174,10 @@ ScatterplotBox.Show("Decision Tree results", inputs, answers)
  
 See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
 
-## Logistic Regresssion
+## Logistic Regression
 
 Logistic regression measures the relationship between the categorical dependent variable
-and one or more independent variables by estimating probabilities using a logistic function
+and one or more independent variables by estimating probabilities using a logistic function.
 
 ```csharp
 // In our problem, we have 2 inputs (x, y pairs)
