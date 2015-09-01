@@ -216,7 +216,7 @@ ScatterplotBox.Show("Expected results", inputs, outputs);
 ScatterplotBox.Show("Network results", inputs, answers)
 .Hold();
 ```
-<img src="http://accord-framework.net/images/guides/tutorials/Network results.png" width="400" />
+<img src="https://github.com/accord-net/framework/raw/development/Samples/Tutorials/Classification/0. Introduction/Resources/Network results.png" width="400" />
 
 See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
 
@@ -258,7 +258,7 @@ ScatterplotBox.Show("Expected results", inputs, outputs);
 ScatterplotBox.Show("Logistic Regression results", inputs, answers)
  .Hold();
 ```
-<img src="http://accord-framework.net/images/guides/tutorials/LogisticRegression results.png" width="400" />
+<img src="https://github.com/accord-net/framework/raw/development/Samples/Tutorials/Classification/0. Introduction/Resources/LogisticRegression results.png" width="400" />
 
 See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_LogisticRegression.htm).
 
