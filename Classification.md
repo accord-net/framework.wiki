@@ -169,7 +169,53 @@ ScatterplotBox.Show("Decision Tree results", inputs, answers)
 <img src="http://accord-framework.net/images/guides/tutorials/results-tree.png" width="400" />
 
 ## Neural Networks
+The word network in the term 'artificial neural network' refers to the inter–connections 
+between the neurons in the different layers of each system. 
 
+```csharp
+// Since we would like to learn binary outputs in the form
+// [-1,+1], we can use a bipolar sigmoid activation function
+IActivationFunction function = new BipolarSigmoidFunction();
+
+// In our problem, we have 2 inputs (x, y pairs), and we will 
+// be creating a network with 5 hidden neurons and 1 output:
+//
+var network = new ActivationNetwork(function,
+inputsCount: 2, neuronsCount: new[] { 5, 1 });
+
+// Create a Levenberg-Marquardt algorithm
+var teacher = new LevenbergMarquardtLearning(network)
+{
+      UseRegularization = true
+};
+
+// Because the network is expecting multiple outputs,
+// we have to convert our single variable into arrays
+//
+var y = outputs.ToDouble().ToArray();
+
+// Iterate until stop criteria is met
+double error = double.PositiveInfinity;
+double previous;
+
+do
+{
+   previous = error;
+
+   // Compute one learning iteration
+   error = teacher.RunEpoch(inputs, y);
+
+} while (Math.Abs(previous - error) < 1e-10 * previous);
+
+
+// Classify the samples using the model
+int[] answers = inputs.Apply(network.Compute).GetColumn(0).Apply(System.Math.Sign);
+
+// Plot the results
+ScatterplotBox.Show("Expected results", inputs, outputs);
+ScatterplotBox.Show("Network results", inputs, answers)
+.Hold();
+```
 << pick example from the Tutorial's network method >>
  
 See [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
