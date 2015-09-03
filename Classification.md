@@ -268,6 +268,57 @@ See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statist
 
 In some problems, samples can belong to more than one single class at a time. Those problems are denoted *multiple label* classification problems and can be solved in different manners. One way to attack a multi-label problem is by using a 1-vs-all support vector machine.
 
+```csharp
+// Sample data
+// The following is simple auto association function
+// where each input correspond to its own class. This
+// problem should be easily solved by a Linear kernel.
+
+// Sample input data
+double[][] inputs =
+{
+	new double[] { 0 },
+	new double[] { 3 },
+	new double[] { 1 },
+	new double[] { 2 },
+};
+
+// Outputs for each of the inputs
+int[][] outputs =
+{
+	new[] { -1,  1, -1 },
+	new[] { -1, -1,  1 },
+	new[] {  1,  1, -1 },
+	new[] { -1, -1, -1 },
+};
+
+
+// Create a new Linear kernel
+IKernel kernel = new Linear();
+
+// Create a new Multi-class Support Vector Machine with one input,
+//  using the linear kernel and for four disjoint classes.
+var machine = new MultilabelSupportVectorMachine(1, kernel, 3);
+
+// Create the Multi-label learning algorithm for the machine
+var teacher = new MultilabelSupportVectorLearning(machine, inputs, outputs);
+
+// Configure the learning algorithm to use SMO to train the
+//  underlying SVMs in each of the binary class subproblems.
+teacher.Algorithm = (svm, classInputs, classOutputs, i, j) =>
+new SequentialMinimalOptimization(svm, classInputs, classOutputs)
+{
+	// Create a hard SVM
+	Complexity = 10000.0
+};
+
+// Run the learning algorithm
+double error = teacher.Run();
+
+int[][] answers = inputs.Apply(machine.Compute);
+
+```
+
 See [Multi-label SVM](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MultilabelSupportVectorMachine.htm).
 
 ## Sequence classification
