@@ -10,6 +10,8 @@ This [data can be downloaded in Excel format here](https://github.com/accord-net
 using Accord.Controls;
 using Accord.IO;
 using Accord.Math;
+using Accord.Statistics.Distributions.Univariate;
+using Accord.MachineLearning.Bayes;
 ```
 
 Then, let's write the following code:
@@ -33,7 +35,7 @@ After we run and execute this code, we will get the following scatter plot shown
 # Models
 
 ## Naive Bayes
-Naive Bayes classifiers is a simple probabilistic classifiers based on Bayes' theorem with strong independence assumptions between the features. 
+Naive Bayes classifiers are simple probabilistic classifiers based on Bayes' theorem with strong independence assumptions between the features. 
 
 p(A|B) = p(B|A) * p(A) / p(B)                                                                                          
 p = probability                                                                                                         | = given that
