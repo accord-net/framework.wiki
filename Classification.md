@@ -18,7 +18,7 @@ Then, let's write the following code:
 
 ```csharp
 // Read the Excel worksheet into a DataTable
-DataTable table = new ExcelReader("examples.xls").GetWorksheet("Sheet1");
+DataTable table = new ExcelReader("examples.xls").GetWorksheet("Classification - Yin Yang");
 
 // Convert the DataTable to input and output vectors
 double[][] inputs = table.ToArray<double>("X", "Y");
