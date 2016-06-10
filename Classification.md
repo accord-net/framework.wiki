@@ -144,11 +144,13 @@ The goal is to create a model that predicts the value of a target variable by le
 ```csharp
 // In our problem, we have 2 classes (samples can be either
 // positive or negative), and 2 continuous-valued inputs.
-DecisionTree tree = new DecisionTree(attributes: new[] 
-{
-    DecisionVariable.Continuous("X"),
-    DecisionVariable.Continuous("Y")
-}, outputClasses: 2);
+DecisionTree tree = new DecisionTree(
+                inputs: new List<DecisionVariable>
+                    {
+                        DecisionVariable.Continuous("X"),
+                        DecisionVariable.Continuous("Y")
+                    },  
+                classes: 2);
 
 C45Learning teacher = new C45Learning(tree);
 
