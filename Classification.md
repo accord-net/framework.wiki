@@ -37,28 +37,17 @@ After we run and execute this code, we will get the following scatter plot shown
 ## Naive Bayes
 Naive Bayes classifiers are simple probabilistic classifiers based on Bayes' theorem with strong independence assumptions between the features. 
 
-p(A|B) = p(B|A) * p(A) / p(B)                                                                                          
-p = probability                                                                                                         | = given that
-'*' = multiplied by                                                                                              
-B is a consequent of some antecedent A                                                                            
-
 ```csharp
 // In our problem, we have 2 classes (samples can be either
 // positive or negative), and 2 inputs (x and y coordinates).
 
-var nb = new NaiveBayes<NormalDistribution>(classes: 2,
-    inputs: 2, prior: new NormalDistribution());
-
-// The Naive Bayes expects the class labels to 
-// range from 0 to k, so we convert -1 to be 0:
-//
-outputs = outputs.Apply(x => x < 0 ? 0 : x);
+var learner = new NaiveBayesLearning<NormalDistribution>();
 
 // Estimate the Naive Bayes
-double error = nb.Estimate(inputs, outputs);
+var nb = learner.Learn(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = inputs.Apply(nb.Compute);
+int[] answers = np.Decide(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -75,21 +64,21 @@ SVMs are supervised learning models with associated learning algorithms that ana
 In the Linear SVM the ideia is design a hyperplane that classifies the training vectors in two classes.
 
 ```csharp
-// Create a linear binary machine with 2 inputs
-var svm = new SupportVectorMachine(inputs: 2);
-
 // Create a L2-regularized L2-loss optimization algorithm for
 // the dual form of the learning problem. This is *exactly* the
 // same method used by LIBLINEAR when specifying -s 1 in the 
 // command line (i.e. L2R_L2LOSS_SVC_DUAL).
 //
-var teacher = new LinearCoordinateDescent(svm, inputs, outputs);
+var teacher = new LinearCoordinateDescent();
 
 // Teach the vector machine
-double error = teacher.Run();
+SupportVectorMachine svm = teacher.Learn(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = inputs.Apply(svm.Compute).Apply(System.Math.Sign);
+int[] answers = svm.Decide(inputs);
+
+// Optional: Compute the distance from the decision hyperplane for each sample:
+double[] distances = svm.Score(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -102,24 +91,22 @@ ScatterplotBox.Show("LinearSVM results", inputs, answers);
 Kernel methods enable them to operate in high-dimensional, implicit feature space without ever computing the coordinates of the data in that space.
 
 ```csharp
-// Estimate the kernel from the data
-var gaussian = Gaussian.Estimate(inputs);
-
 // Create a Gaussian binary support machine with 2 inputs
-var svm = new KernelSupportVectorMachine(gaussian, inputs: 2);
+var svm = new KernelSupportVectorMachine<Gaussian>();
 
 // Create a new Sequential Minimal Optimization (SMO) learning 
 // algorithm and estimate the complexity parameter C from data
-var teacher = new SequentialMinimalOptimization(svm, inputs, outputs)
+var teacher = new SequentialMinimalOptimization<Gaussian>()
 {
-    UseComplexityHeuristic = true
+    UseComplexityHeuristic = true,
+    UseKernelEstimation = true // Estimate the kernel from the data
 };
 
 // Teach the vector machine
-double error = teacher.Run();
+SupportVectorMachine<Gaussian> svm = teacher.Learn(inputs, outputs);
 
-// Classify the samples using the model
-int[] answers = inputs.Apply(svm.Compute).Apply(System.Math.Sign);
+// Optional: Compute the distance from the decision hyperplane for each sample:
+double[] distances = svm.Score(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -154,15 +141,10 @@ DecisionTree tree = new DecisionTree(
 
 C45Learning teacher = new C45Learning(tree);
 
-// The C4.5 algorithm expects the class labels to
-// range from 0 to k, so we convert -1 to be zero:
-//
-outputs = outputs.Apply(x => x < 0 ? 0 : x);
-
-double error = teacher.Run(inputs, outputs);
+teacher.Learn(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = inputs.Apply(tree.Compute);
+int[] answers = tree.Decide(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -185,12 +167,12 @@ IActivationFunction function = new BipolarSigmoidFunction();
 // be creating a network with 5 hidden neurons and 1 output:
 //
 var network = new ActivationNetwork(function,
-inputsCount: 2, neuronsCount: new[] { 5, 1 });
+    inputsCount: 2, neuronsCount: new[] { 5, 1 });
 
 // Create a Levenberg-Marquardt algorithm
 var teacher = new LevenbergMarquardtLearning(network)
 {
-      UseRegularization = true
+    UseRegularization = true
 };
 
 // Because the network is expecting multiple outputs,
@@ -230,32 +212,14 @@ Logistic regression measures the relationship between the categorical dependent 
 and one or more independent variables by estimating probabilities using a logistic function.
 
 ```csharp
-// In our problem, we have 2 inputs (x, y pairs)
-var logistic = new LogisticRegression(inputs: 2);
-
 // Create a iterative re-weighted least squares algorithm
-var teacher = new IterativeReweightedLeastSquares(logistic);
+var teacher = new IterativeReweightedLeastSquares<LogisticRegression>(logistic);
 
-// Logistic Regression expects the output labels 
-// to range from 0 to k, so we convert -1 to be 0:
-//
-outputs = outputs.Apply(x => x < 0 ? 0 : x);
-
-// Iterate until stop criteria is met
-double error = double.PositiveInfinity;
-double previous;
-
-do
-{
-   previous = error;
-
-   // Compute one learning iteration
-   error = teacher.Run(inputs, outputs);
-
-} while (Math.Abs(previous - error) < 1e-10 * previous);
+// Learn a logistic reg. using the algorithm:
+var regression = teacher.Run(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = inputs.Apply(logistic.Compute).Apply(Math.Round).ToInt32();
+int[] answers = regression.Decide(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -273,11 +237,6 @@ See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statist
 In some problems, samples can belong to more than one single class at a time. Those problems are denoted *multiple label* classification problems and can be solved in different manners. One way to attack a multi-label problem is by using a 1-vs-all support vector machine.
 
 ```csharp
-// Sample data
-// The following is simple auto association function
-// where each input correspond to its own class. This
-// problem should be easily solved by a Linear kernel.
-
 // Sample input data
 double[][] inputs =
 {
