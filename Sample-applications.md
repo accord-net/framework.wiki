@@ -357,7 +357,7 @@ Demonstrates how to use Denavit-Hartenberg parameters and equations to model kin
 ## Classification (Levenberg-Marquardt)
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-classification-(ann).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Classification%20(Levenberg-Marquardt))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Levenberg-Marquardt)
 
 This sample application shows how to use the Levenberg-Marquardt learning algorithm together with Bayesian regularization to teach a feed-forward neural network.
 
