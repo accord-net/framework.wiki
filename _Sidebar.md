@@ -1,6 +1,7 @@
 
 1. [Accord.NET Framework](https://github.com/accord-net/framework/wiki)
 1. [Getting started](Getting-started)
+1. [Published books](Books)
 1. [How to use](How-to-use)
     - [Mathematics](Mathematics)
     - [Classification](Classification)
