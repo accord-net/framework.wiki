@@ -34,7 +34,7 @@ Yep, that is right. You don't need to create any fancy custom Matrix classes or 
     new double[] { 5, 6 },
 };
 ```
-Special purpose matrices can also be created through specialized methods. Those include indice vectors
+Special purpose matrices can also be created through specialized methods. Those include indices vectors
 
 ```csharp
 int[] idx = Matrix.Indices(0, 10);  // { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
