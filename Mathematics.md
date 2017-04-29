@@ -321,7 +321,71 @@ double[,] c = Matrix.Parse(str, CSharpMatrixFormatProvider.InvariantCulture);
 
 # Numeric optimization
 
-Another very common task in mathematics, machine learning and statistics is the need to optimize (i.e. find the maximum or minimum) of a function. The Accord.Math.Optimization namespace contains classes for constrained and unconstrained optimization, such as for example [(Conjugate Gradient) (CG)](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_ConjugateGradient.htm), [Broyden–Fletcher–Goldfarb–Shanno (BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BroydenFletcherGoldfarbShanno.htm) and the [Bounded Broyden–Fletcher–Goldfarb–Shanno (Bounded-BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BoundedBroydenFletcherGoldfarbShanno.htm) for unconstrained optimization; the [Goldfarb-Idnani](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_GoldfarbIdnaniQuadraticSolver.htm) solver for Quadratic Programming (QP) problems, the [Augmented Lagrangian](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_AugmentedLagrangianSolver.htm) method for nonlinear optimization and gradient-free methods such as [Cobyla](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_Cobyla.htm). It also provides methods for univariate search such as [Brent's method](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BrentSearch.htm) for finding function roots, maximum or minimum values of an univariate function. 
+Another very common task in mathematics, machine learning and statistics is the need to optimize (i.e. find the maximum or minimum) of a function. The Accord.Math.Optimization namespace contains classes for constrained and unconstrained optimization, such as for example [Levenberg-Marquardt](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_LevenbergMarquardt.htm), [(Conjugate Gradient) (CG)](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_ConjugateGradient.htm), [Broyden–Fletcher–Goldfarb–Shanno (BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BroydenFletcherGoldfarbShanno.htm) and the [Bounded Broyden–Fletcher–Goldfarb–Shanno (Bounded-BFGS)](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BoundedBroydenFletcherGoldfarbShanno.htm) for unconstrained optimization; the [Goldfarb-Idnani](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_GoldfarbIdnaniQuadraticSolver.htm) solver for Quadratic Programming (QP) problems, the [Augmented Lagrangian](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_AugmentedLagrangianSolver.htm) method for nonlinear optimization and gradient-free methods such as [Cobyla](http://accord-framework.net/docs/html/T_Accord_Math_Optimization_Cobyla.htm). It also provides methods for univariate search such as [Brent's method](http://accord.googlecode.com/svn/docs/html/T_Accord_Math_Optimization_BrentSearch.htm) for finding function roots, maximum or minimum values of an univariate function. 
+
+Use the Levenberg-Marquardt algorithm for solving Least-Squares problems.
+The following example is from [Least-Squares Fitting of Circles and Ellipses](https://www.emis.de/journals/BBMS/Bulletin/sup962/gander.pdf) by Walter Gander, Gene H. Golub, and Rolf Strebel.
+
+```csharp
+// Suppose we would like to fit a circle to the given points.
+double[][] inputs = new double[][]
+{
+    new []{1.0, 7.0},
+    new []{2.0, 6.0},
+    new []{5.0, 8.0},
+    new []{7.0, 7.0},
+    new []{9.0, 5.0},
+    new []{3.0, 7.0}
+};
+
+// In a least squares sense, we want the distance between a point and
+// the ideal circle center minus the radius to be zero.
+double[] outputs = Vector.Zeros(inputs.GetColumn(0).Length);
+
+// Setup the solver with the Regression and Gradient functions and an
+// initial solution guess. We'll solve for 3 parameters: the circle
+// center and the radius.
+LevenbergMarquardt lm = new LevenbergMarquardt(3)
+{
+    Function = (w, x) =>
+    {
+        double dx = w[0] - x[0];
+        double dy = w[1] - x[1];
+        double dr = Math.Sqrt(dx * dx + dy * dy) - w[2];
+        return dr;
+    },
+
+    Gradient = (w, x, r) =>
+    {
+        double dx = w[0] - x[0];
+        double dy = w[1] - x[1];
+        double di = Math.Sqrt(dx * dx + dy * dy);
+        r[0] = dx / di;
+        r[1] = dy / di;
+        r[2] = -1;
+    },
+
+    Solution = new double[] { 5.3794, 7.2532, 3.037 }
+};
+
+// Iteratively solve for the optimal solution according to some
+// convergence criteria
+double error = double.MaxValue;
+for (int i = 0; i < 50; i++)
+{
+    lm.Minimize(inputs, outputs);
+    if (lm.Value < error && error - lm.Value < 1.0e-12)
+    {
+        break;
+    }
+    error = lm.Value;
+}
+double x = lm.Solution[0]; // 4.7398
+double y = lm.Solution[1]; // 2.9835
+double r = lm.Solution[2]; // 4.7142
+
+```
+
 
 To find the root of an univariate function, you can use 
 ```csharp
