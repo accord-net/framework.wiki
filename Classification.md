@@ -143,7 +143,7 @@ ScatterplotBox.Show("Support vectors", sv).Hold();
 <img src="http://accord-framework.net/images/guides/tutorials/results-ksvm-sv.png" width="400" />
 
 ### Multi-class
-The standard SVMs are only binary classifiers, meaning they can only classify between two types of classes: 1 or 0, true or false, etc. However, they can be extended to work with multi-class or multi-label classification problems using special constructions. In the framework, those constructions are the OneVsOne and OneVsRest strategies for multiple classes classification, respectively.
+The standard SVMs are only binary classifiers, meaning they can only classify between two types of classes: 1 or 0, true or false, etc. However, they can be extended to work with multi-class or multi-label classification problems using special constructions. In the framework, those constructions are the [OneVsOne](http://accord-framework.net/docs/html/Properties_T_Accord_MachineLearning_OneVsOne_1.htm) and [OneVsRest](http://accord-framework.net/docs/html/Properties_T_Accord_MachineLearning_OneVsRest_1.htm) strategies for multiple classes classification, respectively. They can be used to learn multi-class SVMs through the [MulticlassSupportVectorLearning](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_MulticlassSupportVectorLearning.htm) or [MultilabelSupportVectorLearning](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_MultilabelSupportVectorLearning.htm) classes.
 
 ```csharp
 // The following is simple auto association function where each input correspond 
