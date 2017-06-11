@@ -21,7 +21,7 @@ Then, let's write the following code:
 DataTable table = new ExcelReader("examples.xls").GetWorksheet("Classification - Yin Yang");
 
 // Convert the DataTable to input and output vectors
-double[][] inputs = table.ToArray<double>("X", "Y");
+double[][] inputs = table.ToJagged<double>("X", "Y");
 int[] outputs = table.Columns["G"].ToArray<int>();
 
 // Plot the data
@@ -41,13 +41,19 @@ Naive Bayes classifiers are simple probabilistic classifiers based on Bayes' the
 // In our problem, we have 2 classes (samples can be either
 // positive or negative), and 2 inputs (x and y coordinates).
 
-var learner = new NaiveBayesLearning<NormalDistribution>();
+// Create a Naive Bayes learning algorithm
+var teacher = new NaiveBayesLearning<NormalDistribution>();
 
-// Estimate the Naive Bayes
-var nb = learner.Learn(inputs, outputs);
+// Use the learning algorithm to learn
+var nb = teacher.Learn(inputs, outputs);
+
+// At this point, the learning algorithm should have
+// figured important details about the problem itself:
+int numberOfClasses = nb.NumberOfClasses; // should be 2 (positive or negative)
+int nunmberOfInputs = nb.NumberOfInputs;  // should be 2 (x and y coordinates)
 
 // Classify the samples using the model
-int[] answers = np.Decide(inputs);
+int[] answers = nb.Decide(inputs);
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
@@ -72,17 +78,26 @@ In the Linear SVM the ideia is design a hyperplane that classifies the training 
 var teacher = new LinearCoordinateDescent();
 
 // Teach the vector machine
-SupportVectorMachine svm = teacher.Learn(inputs, outputs);
+var svm = teacher.Learn(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = svm.Decide(inputs);
+bool[] answers = svm.Decide(inputs);
 
-// Optional: Compute the distance from the decision hyperplane for each sample:
-double[] distances = svm.Score(inputs);
+// Convert to Int32 so we can plot:
+int[] zeroOneAnswers = answers.ToZeroOne();
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
-ScatterplotBox.Show("LinearSVM results", inputs, answers);
+ScatterplotBox.Show("LinearSVM results", inputs, zeroOneAnswers);
+
+// Grab the index of multipliers higher than 0
+int[] idx = teacher.Lagrange.Find(x => x > 0);
+
+// Select the input vectors for those
+double[][] sv = inputs.Get(idx);
+
+// Plot the support vectors selected by the machine
+ScatterplotBox.Show("Support vectors", sv).Hold();
 ```
 
 <img src="http://accord-framework.net/images/guides/tutorials/results-lsvm.png" width="400" />
@@ -91,39 +106,129 @@ ScatterplotBox.Show("LinearSVM results", inputs, answers);
 Kernel methods enable them to operate in high-dimensional, implicit feature space without ever computing the coordinates of the data in that space.
 
 ```csharp
-// Create a Gaussian binary support machine with 2 inputs
-var svm = new KernelSupportVectorMachine<Gaussian>();
-
 // Create a new Sequential Minimal Optimization (SMO) learning 
 // algorithm and estimate the complexity parameter C from data
 var teacher = new SequentialMinimalOptimization<Gaussian>()
 {
     UseComplexityHeuristic = true,
-    UseKernelEstimation = true // Estimate the kernel from the data
+    UseKernelEstimation = true // estimate the kernel from the data
 };
 
 // Teach the vector machine
-SupportVectorMachine<Gaussian> svm = teacher.Learn(inputs, outputs);
+var svm = teacher.Learn(inputs, outputs);
 
-// Optional: Compute the distance from the decision hyperplane for each sample:
-double[] distances = svm.Score(inputs);
+// Classify the samples using the model
+bool[] answers = svm.Decide(inputs);
+
+// Convert to Int32 so we can plot:
+int[] zeroOneAnswers = answers.ToZeroOne();
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
-ScatterplotBox.Show("GaussianSVM results", inputs, answers);
+ScatterplotBox.Show("GaussianSVM results", inputs, zeroOneAnswers);
 ```
+
 <img src="http://accord-framework.net/images/guides/tutorials/results-ksvm.png" width="400" />
-```
+
+```csharp
 // Grab the index of multipliers higher than 0
 int[] idx = teacher.Lagrange.Find(x => x > 0);
 
 // Select the input vectors for those
-double[][] sv = inputs.Submatrix(idx);
+double[][] sv = inputs.Get(idx);
 
 // Plot the support vectors selected by the machine
 ScatterplotBox.Show("Support vectors", sv).Hold();
 ```
 <img src="http://accord-framework.net/images/guides/tutorials/results-ksvm-sv.png" width="400" />
+
+### Multi-class
+The standard SVMs are only binary classifiers, meaning they can only classify between two types of classes: 1 or 0, true or false, etc. However, they can be extended to work with multi-class or multi-label classification problems using special constructions. In the framework, those constructions are the OneVsOne and OneVsRest strategies for multiple classes classification, respectively.
+
+```csharp
+// The following is simple auto association function where each input correspond 
+// to its own class. This problem should be easily solved by a Linear kernel.
+
+// Sample input data
+double[][] inputs =
+{
+    new double[] { 0 },
+    new double[] { 3 },
+    new double[] { 1 },
+    new double[] { 2 },
+};
+
+// Outputs for each of the inputs
+int[] outputs =
+{
+    0,
+    3,
+    1,
+    2,
+};
+
+// Create the Multi-label learning algorithm for the machine
+var teacher = new MulticlassSupportVectorLearning<Linear>()
+{
+    Learner = (p) => new SequentialMinimalOptimization<Linear>()
+    {
+        Complexity = 10000.0 // Create a hard SVM
+    }
+};
+
+// Learn a multi-label SVM using the teacher
+var svm = teacher.Learn(inputs, outputs);
+
+// Compute the machine answers for the inputs
+int[] answers = svm.Decide(inputs);
+```
+
+### Multi-label
+
+This is exactly the same example as above, but rather than having only one output class associated with each input vector, we can have as many classes as we want.
+
+```csharp
+// The following is simple auto association function where each input correspond 
+// to its own class. This problem should be easily solved by a Linear kernel.
+
+// Sample input data
+double[][] inputs =
+{
+    new double[] { 0 },
+    new double[] { 3 },
+    new double[] { 1 },
+    new double[] { 2 },
+};
+
+// Outputs for each of the inputs
+int[][] outputs =
+{
+    new[] { -1,  1, -1 },
+    new[] { -1, -1,  1 },
+    new[] {  1,  1, -1 },
+    new[] { -1, -1, -1 },
+};
+
+// Create the Multi-label learning algorithm for the machine
+var teacher = new MultilabelSupportVectorLearning<Linear>()
+{
+    Learner = (p) => new SequentialMinimalOptimization<Linear>()
+    {
+        Complexity = 10000.0 // Create a hard SVM
+    }
+};
+
+// Learn a multi-label SVM using the teacher
+var svm = teacher.Learn(inputs, outputs);
+
+// Compute the machine answers for the inputs
+bool[][] answers = svm.Decide(inputs);
+
+// Use the machine as if it were a multi-class machine
+// instead of a multi-label, identifying the strongest
+// class among the multi-label predictions:
+int[] maxAnswers = svm.ToMulticlass().Decide(inputs);
+```
 
 ## Decision Trees
 The goal is to create a model that predicts the value of a target variable by learning simple decision rules inferred from the data features.
@@ -131,17 +236,14 @@ The goal is to create a model that predicts the value of a target variable by le
 ```csharp
 // In our problem, we have 2 classes (samples can be either
 // positive or negative), and 2 continuous-valued inputs.
-DecisionTree tree = new DecisionTree(
-                inputs: new List<DecisionVariable>
-                    {
-                        DecisionVariable.Continuous("X"),
-                        DecisionVariable.Continuous("Y")
-                    },  
-                classes: 2);
 
-C45Learning teacher = new C45Learning(tree);
+C45Learning teacher = new C45Learning(new[] {
+    DecisionVariable.Continuous("X"),
+    DecisionVariable.Continuous("Y")
+});
 
-teacher.Learn(inputs, outputs);
+// Use the learning algorithm to induce the tree
+DecisionTree tree = teacher.Learn(inputs, outputs);
 
 // Classify the samples using the model
 int[] answers = tree.Decide(inputs);
@@ -212,19 +314,26 @@ Logistic regression measures the relationship between the categorical dependent 
 and one or more independent variables by estimating probabilities using a logistic function.
 
 ```csharp
-// Create a iterative re-weighted least squares algorithm
-var teacher = new IterativeReweightedLeastSquares<LogisticRegression>(logistic);
+// Create iterative re-weighted least squares for logistic regressions
+var teacher = new IterativeReweightedLeastSquares<LogisticRegression>()
+{
+    MaxIterations = 100,
+    Regularization = 1e-6
+};
 
-// Learn a logistic reg. using the algorithm:
-var regression = teacher.Run(inputs, outputs);
+// Use the teacher algorithm to learn the regression:
+LogisticRegression lr = teacher.Learn(inputs, outputs);
 
 // Classify the samples using the model
-int[] answers = regression.Decide(inputs);
+bool[] answers = lr.Decide(inputs);
+
+// Convert to Int32 so we can plot:
+int[] zeroOneAnswers = answers.ToZeroOne();
 
 // Plot the results
 ScatterplotBox.Show("Expected results", inputs, outputs);
-ScatterplotBox.Show("Logistic Regression results", inputs, answers)
- .Hold();
+ScatterplotBox.Show("Logistic Regression results", inputs, zeroOneAnswers)
+    .Hold();
 ```
 <img src="http://accord-framework.net/images/guides/tutorials/LogisticRegression-results.png" width="400" />
 
@@ -237,49 +346,46 @@ See [Logistic Regression](http://accord-framework.net/docs/html/T_Accord_Statist
 In some problems, samples can belong to more than one single class at a time. Those problems are denoted *multiple label* classification problems and can be solved in different manners. One way to attack a multi-label problem is by using a 1-vs-all support vector machine.
 
 ```csharp
+// The following is simple auto association function where each input correspond 
+// to its own class. This problem should be easily solved by a Linear kernel.
+
 // Sample input data
 double[][] inputs =
 {
-	new double[] { 0 },
-	new double[] { 3 },
-	new double[] { 1 },
-	new double[] { 2 },
+    new double[] { 0 },
+    new double[] { 3 },
+    new double[] { 1 },
+    new double[] { 2 },
 };
 
 // Outputs for each of the inputs
 int[][] outputs =
 {
-	new[] { -1,  1, -1 },
-	new[] { -1, -1,  1 },
-	new[] {  1,  1, -1 },
-	new[] { -1, -1, -1 },
+    new[] { -1,  1, -1 },
+    new[] { -1, -1,  1 },
+    new[] {  1,  1, -1 },
+    new[] { -1, -1, -1 },
 };
-
-
-// Create a new Linear kernel
-IKernel kernel = new Linear();
-
-// Create a new Multi-class Support Vector Machine with one input,
-//  using the linear kernel and for four disjoint classes.
-var machine = new MultilabelSupportVectorMachine(1, kernel, 3);
 
 // Create the Multi-label learning algorithm for the machine
-var teacher = new MultilabelSupportVectorLearning(machine, inputs, outputs);
-
-// Configure the learning algorithm to use SMO to train the
-//  underlying SVMs in each of the binary class subproblems.
-teacher.Algorithm = (svm, classInputs, classOutputs, i, j) =>
-new SequentialMinimalOptimization(svm, classInputs, classOutputs)
+var teacher = new MultilabelSupportVectorLearning<Linear>()
 {
-	// Create a hard SVM
-	Complexity = 10000.0
+    Learner = (p) => new SequentialMinimalOptimization<Linear>()
+    {
+        Complexity = 10000.0 // Create a hard SVM
+    }
 };
 
-// Run the learning algorithm
-double error = teacher.Run();
+// Learn a multi-label SVM using the teacher
+var svm = teacher.Learn(inputs, outputs);
 
-int[][] answers = inputs.Apply(machine.Compute);
+// Compute the machine answers for the inputs
+bool[][] answers = svm.Decide(inputs);
 
+// Use the machine as if it were a multi-class machine
+// instead of a multi-label, identifying the strongest
+// class among the multi-label predictions:
+int[] maxAnswers = svm.ToMulticlass().Decide(inputs);
 ```
 
 See [Multi-label SVM](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MultilabelSupportVectorMachine.htm).
@@ -291,8 +397,7 @@ A sequence classification problem is a classification problem where input vector
 For an example on how to transform sequences into fixed length vectors, see [Dynamic Time Warp Support Vector Machine](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_DynamicTimeWarping.htm).
 
 ```csharp
-
-// Declare some testing data
+// Declare some training data
 int[][] inputs = new int[][]
 {
     new int[] { 0,1,1,0 },   // Class 0
@@ -312,6 +417,7 @@ int[] outputs = new int[]
     1,1,1,1, // Last four sequences are of class 1
 };
 
+
 // We are trying to predict two different classes
 int classes = 2;
 
@@ -327,31 +433,32 @@ HiddenMarkovClassifier classifier = new HiddenMarkovClassifier(classes, states, 
 // Create a new learning algorithm to train the sequence classifier
 var teacher = new HiddenMarkovClassifierLearning(classifier,
 
-// Train each model until the log-likelihood changes less than 0.001
-modelIndex => new BaumWelchLearning(classifier.Models[modelIndex])
-{
-    Tolerance = 0.001,
-    Iterations = 0
-});
+    // Train each model until the log-likelihood changes less than 0.001
+    modelIndex => new BaumWelchLearning(classifier.Models[modelIndex])
+    {
+        Tolerance = 0.001,
+        MaxIterations = 0
+    }
+);
 
 // Train the sequence classifier using the algorithm
-double likelihood = teacher.Run(inputs, outputs);
+teacher.Learn(inputs, outputs);
 
-int[] answers = inputs.Apply(classifier.Compute);
-
+// Compute the classifier answers for the given inputs
+int[] answers = classifier.Decide(inputs);
 ```
 
 For examples of sequence classifiers, see [Hidden Markov Classifier Learning](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Markov_Learning_HiddenMarkovClassifierLearning.htm) and [Hidden Conditional Random Field Learning](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Fields_Learning_HiddenResilientGradientLearning_1.htm).
 
 ```csharp
- // Suppose we would like to learn how to classify the
+// Suppose we would like to learn how to classify the
 // following set of sequences among three class labels: 
-int[][] inputSequences =
+int[][] inputs =
 {
     // First class of sequences: starts and
     // ends with zeros, ones in the middle:
-    new[] { 0, 1, 1, 1, 0 },        
-    new[] { 0, 0, 1, 1, 0, 0 },     
+    new[] { 0, 1, 1, 1, 0 },
+    new[] { 0, 0, 1, 1, 0, 0 },
     new[] { 0, 1, 1, 1, 1, 0 },     
  
     // Second class of sequences: starts with
@@ -373,12 +480,13 @@ int[][] inputSequences =
 };
 
 // Now consider their respective class labels
-int[] outputLabels =
+int[] outputs =
 {
     /* Sequences  1-3 are from class 0: */ 0, 0, 0,
     /* Sequences  4-6 are from class 1: */ 1, 1, 1,
     /* Sequences 7-14 are from class 2: */ 2, 2, 2, 2, 2, 2, 2, 2
 };
+
 
 // Create the Hidden Conditional Random Field using a set of discrete features
 var function = new MarkovDiscreteFunction(states: 3, symbols: 4, outputClasses: 3);
@@ -387,12 +495,12 @@ var classifier = new HiddenConditionalRandomField<int>(function);
 // Create a learning algorithm
 var teacher = new HiddenResilientGradientLearning<int>(classifier)
 {
-    Iterations = 50
+    MaxIterations = 50
 };
 
 // Run the algorithm and learn the models
-teacher.Run(inputSequences, outputLabels);
+teacher.Learn(inputs, outputs);
 
-int[] answers = inputSequences.Apply(classifier.Compute);
-
+// Compute the classifier answers for the given inputs
+int[] answers = classifier.Decide(inputs);
 ```
