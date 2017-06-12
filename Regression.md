@@ -209,14 +209,134 @@ See [Multinomial Logistic Regression](http://accord-framework.net/docs/html/T_Ac
 
 ## Support Vector Machines
 
+```csharp
+// Declare a very simple regression problem 
+// with only 2 input variables (x and y):
+double[][] inputs =
+{
+    new[] { 3.0, 1.0 },
+    new[] { 7.0, 1.0 },
+    new[] { 3.0, 1.0 },
+    new[] { 3.0, 2.0 },
+    new[] { 6.0, 1.0 },
+};
+
+// The task is to output a weighted sum of those numbers 
+// plus an independent constant term: 7.4x + 1.1y + 42
+double[] outputs =
+{
+    7.4*3.0 + 1.1*1.0 + 42.0,
+    7.4*7.0 + 1.1*1.0 + 42.0,
+    7.4*3.0 + 1.1*1.0 + 42.0,
+    7.4*3.0 + 1.1*2.0 + 42.0,
+    7.4*6.0 + 1.1*1.0 + 42.0,
+};
+```
+
+In the next example, we will create a Kernel SVM machine with a Gaussian kernel to learn this regression function. Since this is a quite easy linear problem, we will set the machine [Complexity parameter](http://accord-framework.net/docs/html/P_Accord_MachineLearning_VectorMachines_Learning_BaseSupportVectorClassification_3_Complexity.htm) to a very high value, forcing the learning algorithm to find hard-margin solutions that would otherwise not generalize very well. When training in real-world problems, leave the properties [UseKernelEstimation](http://accord-framework.net/docs/html/P_Accord_MachineLearning_VectorMachines_Learning_BaseSupportVectorClassification_3_UseKernelEstimation.htm) and [UseComplexityHeuristic](http://accord-framework.net/docs/html/P_Accord_MachineLearning_VectorMachines_Learning_BaseSupportVectorClassification_3_UseComplexityHeuristic.htm) set to true or perform a [grid search](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GridSearch_1.htm) to find their optimal parameters.
+
+```csharp
+// Create a LibSVM-based support vector regression algorithm
+var teacher = new FanChenLinSupportVectorRegression<Gaussian>()
+{
+    Tolerance = 1e-5,
+    // UseKernelEstimation = true, 
+    // UseComplexityHeuristic = true
+    Complexity = 10000,
+    Kernel = new Gaussian(0.1)
+};
+
+// Use the algorithm to learn the machine
+var svm = teacher.Learn(inputs, outputs);
+
+// Get machine's predictions for inputs
+double[] prediction = svm.Score(inputs);
+
+// Compute the error in the prediction (should be 0.0)
+double error = new SquareLoss(outputs).Loss(prediction);
+```
+
+Since this is a linear problem, we can also take advantage of more specialized algorithms for learning with a linear kernel, as shown below:
+
+```csharp
+// Create Newton-based support vector regression 
+var teacher = new LinearRegressionNewtonMethod()
+{
+    Tolerance = 1e-5,
+    // UseComplexityHeuristic = true
+    Complexity = 10000
+};
+
+// Use the algorithm to learn the machine
+var svm = teacher.Learn(inputs, outputs);
+
+// Get machine's predictions for inputs
+double[] prediction = svm.Score(inputs);
+
+// Compute the error in the prediction (should be 0.0)
+double error = new SquareLoss(outputs).Loss(prediction);
+```
+
 See [Sequential Minimal Optimization for Regression](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimizationRegression.htm), [L1-regularized logistic regression](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_ProbabilisticCoordinateDescent.htm), [L2-regularized logistic regression in the dual](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_ProbabilisticDualCoordinateDescent.htm) and [L2-regularized L2-loss logistic regression](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_ProbabilisticNewtonMethod.htm).
 
 ## Neural Networks
+
+The framework's Neural Networks module is in phase of being deprecated in favor of a more modern, GPU-based solution.
 
 See [Levenberg-Marquardt with Bayesian Regularization](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_LevenbergMarquardtLearning.htm) and [Resilient Backpropagation](http://accord-framework.net/docs/html/T_Accord_Neuro_Learning_ParallelResilientBackpropagationLearning.htm).
 
 # Variations
 
 ## Regression models censored in time
+
+The framework also offers models for performing survival analysis, such as [Cox's Proportional Hazards models](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_ProportionalHazards.htm). In survival analysis we are not only interested in the outcome of an experiment or event, but also on how long it takes to reach this outcome.
+
+As an example, please consider the following survival problem depicted below. Each row in the table below represents a patient under care in a hospital. The first colum represents their age (a single feature, but there could have been many like age, height, weight, etc), the time until an event has happened (like, for example, unfortunatey death) and the event outcome (i.e. what has exactly happened after this amount of time, has the patient died or did he simply leave the hospital and we couldn't get more data about him?)
+
+```csharp
+object[,] data =
+{
+    //    input         time until           outcome 
+    // (features)     event happened     (what happened?)
+    {       50,              1,         SurvivalOutcome.Censored  },
+    {       70,              2,         SurvivalOutcome.Failed    },
+    {       45,              3,         SurvivalOutcome.Censored  },
+    {       35,              5,         SurvivalOutcome.Censored  },
+    {       62,              7,         SurvivalOutcome.Failed    },
+    {       50,             11,         SurvivalOutcome.Censored  },
+    {       45,              4,         SurvivalOutcome.Censored  },
+    {       57,              6,         SurvivalOutcome.Censored  },
+    {       32,              8,         SurvivalOutcome.Censored  },
+    {       57,              9,         SurvivalOutcome.Failed    },
+    {       60,             10,         SurvivalOutcome.Failed    },
+}; // Note: Censored means that we stopped recording data for that person,
+   // so we do not know what actually happened to them, except that things
+   // were going fine until the point in time appointed by "time to event"
+
+// Parse the data above
+double[][] inputs = data.GetColumn(0).ToDouble().ToJagged();
+double[] time = data.GetColumn(1).ToDouble();
+SurvivalOutcome[] output = data.GetColumn(2).To<SurvivalOutcome[]>();
+
+// Create a new PH Newton-Raphson learning algorithm
+var teacher = new ProportionalHazardsNewtonRaphson()
+{
+    ComputeBaselineFunction = true,
+    ComputeStandardErrors = true,
+    MaxIterations = 100
+};
+
+// Use the learning algorithm to infer a Proportional Hazards model
+ProportionalHazards regression = teacher.Learn(inputs, time, output);
+
+// Use the regression to make predictions (problematic)
+SurvivalOutcome[] prediction = regression.Decide(inputs);
+
+// Use the regression to make score estimates 
+double[] score = regression.Score(inputs);
+
+// Use the regression to make probability estimates 
+double[] probability = regression.Probability(inputs);
+```
 
 See [Cox's Proportional Hazards Model](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_ProportionalHazards.htm)
