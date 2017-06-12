@@ -75,7 +75,7 @@ A simple beat detector that listens to an input device and tries to detect peaks
 
 ## Spectrum analyzer (Fourier)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpvCox6wMbMEr74AQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Fourier%20(FFT))
 
 The Fourier sample application shows how to capture sounds from a capture device (such as a microphone jack) using the Accord.NET Framework. The signal can be analyzed, processed and transformed using the framework's Fourier and Hilbert transform functions.
@@ -85,7 +85,7 @@ The Fourier sample application shows how to capture sounds from a capture device
 
 ## Wave Recorder
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recording.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpuWyjcjxayuIR5jg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Recorder)
 
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
