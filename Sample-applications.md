@@ -65,7 +65,7 @@ Table of Contents
 
 ## Audio beat detector
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpwEGlc0iEYsruBdA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Beat%20detection)
 
 A simple beat detector that listens to an input device and tries to detect peaks in the audio signal. It is a statistics-based beat detector in the sense it searches local energy peaks which may contain a beat.
