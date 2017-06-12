@@ -6,15 +6,10 @@ In a regression problem, we would typically have some input vectors *x* and some
 
 ## Linear Regression
 
-Let's say we have some univariate, continuous sets of input data,
-and a corresponding univariate, continuous set of output data, such
-as a set of points in R². A simple linear regression is able to fit
-a line relating the input variables to the output variables in which
-the minimum-squared-error of the line and the actual output points
-is minimum.
+Let's say we have some univariate, continuous sets of input data, and a corresponding univariate, continuous set of output data, such as a set of points in R². A simple linear regression is able to fit a line relating the input variables to the output variables in which the minimum-squared-error of the line and the actual output points is minimum.
 
 
-```
+```csharp
 // Declare some sample test data.
 double[] inputs = { 80, 60, 10, 20, 30 };
 double[] outputs = { 20, 40, 30, 50, 60 };
@@ -44,7 +39,7 @@ regression, not only the input variables are multivariate, but also are the outp
 In the following example, we will perform a regression of a 2-dimensional output variable over a 3-dimensional input
 variable.
 
-```
+```csharp
 double[][] inputs = 
 {
     // variables:  x1  x2  x3
@@ -61,12 +56,9 @@ double[][] outputs =
     new double[] {  6,  9 }, // corresponding output to sample 3
 };
 ```
-With a quick eye inspection, it is possible to see that
-the first output variable y1 is always the double of the
-first input variable. The second output variable y2 is
-always the triple of the first input variable. The other
-input variables are unused. Nevertheless, we will fit a
-multivariate regression model and confirm the validity
+With a quick eye inspection, it is possible to see that the first output variable y1 is always the double of the
+first input variable. The second output variable y2 is always the triple of the first input variable. The other
+input variables are unused. Nevertheless, we will fit a multivariate regression model and confirm the validity
 of our impressions:
 ```
 // Use Ordinary Least Squares to create the regression
@@ -89,7 +81,7 @@ See [Multivariate Linear Regression](http://accord-framework.net/docs/html/T_Acc
 We will try to model a plane as an equation in the form "ax + by + c = z". We have two input variables (x and y)
 and we will be trying to find two parameters a and b and an intercept term c.
 
-```
+```csharp
 // We will use Ordinary Least Squares to create a
 // linear regression model with an intercept term
 var ols = new OrdinaryLeastSquares()
@@ -134,7 +126,7 @@ See [Multiple Linear Regression](http://accord-framework.net/docs/html/T_Accord_
 Suppose we have the following (fictional) data about some patients. The first variable is continuous and represent patient
 age. The second variable is dichotomic and give whether they smoke or not. We also know if they have had lung cancer or not, and we would like to know whether smoking has any connection with lung cancer.
 
-```
+```csharp
 double[][] input =
 {              // age, smokes?, had cancer?
     new double[] { 55,    0  }, // false - no cancer
@@ -174,7 +166,7 @@ In the model, the variable at 0 is always the intercept term,
 with the other following in the sequence. Index 1 is the age
 and index 2 is whether the patient smokes or not.
 
-```
+```csharp
 // For the age variable, we have that individuals with
 //   higher age have 1.021 greater odds of getting lung
 //   cancer controlling for cigarette smoking.
