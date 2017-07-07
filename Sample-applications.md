@@ -426,13 +426,13 @@ Feature selection using sparse L1-regularized logistic support vector machines. 
 
 ## Quadratic Programming (QP) Solver
 
-* Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)
+* Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpJDqeM4rlkh62sMw)
 * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Math/Solver%20(Goldfarb-Idnani))
   
 Quadratic Programming (QP) problem solving using the dual method of Goldfarb and
 Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 
-[![Quadratic Programming Solver](http://accord-framework.net/images/samples/accord-math-solver-(goldfarb-idnani).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)<br /><sub>Quadratic Programming Solver.</sub>  
+[![Quadratic Programming Solver](http://accord-framework.net/images/samples/accord-math-solver-(goldfarb-idnani).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpJDqeM4rlkh62sMw)<br /><sub>Quadratic Programming Solver.</sub>  
 
 
 
@@ -451,7 +451,7 @@ Demonstrates how to use Denavit-Hartenberg parameters and equations to model kin
 
 ## Classification (Levenberg-Marquardt)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-classification-(ann).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpJDqeM4rlkh62sMw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Levenberg-Marquardt)
 
 This sample application shows how to use the Levenberg-Marquardt learning algorithm together with Bayesian regularization to teach a feed-forward neural network.
