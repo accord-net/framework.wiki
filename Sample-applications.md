@@ -207,13 +207,28 @@ Demonstrates how to perform automatic image stitching by interest point matching
 [![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
 
 
+## Hough Transform
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpe-4w_YVPp04FteQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Hough%20Transform)
+
+
+## Image Viewer
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpfCcaY7_oW90Zfew)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Image%20Viewer)
+
+
+## Pose Estimation (POSIT)
+
+ * Download the [application](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Pose%20Estimation%20(POSIT))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
+
 
 ## Texture
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpdHpvzKXBPpHkppA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
-
-
 
 
 ## Wavelets
