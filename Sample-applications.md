@@ -11,6 +11,9 @@ Table of Contents
   * [Fuzzy](#fuzzy)
     * [Robot (inference)](#robot-inference)
     * [Sets (fuzzy, linguistic)](#sets-fuzzy-linguistic))
+  * [Genetics](#genetics)
+    * [Genetic Programming](#genetic-programming)
+    * [Traveling Salesman (GP)](#traveling-salesman-gp)
   * [Imaging](#imaging)
     * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
     * [Corners detection (FAST)](#corners-detection-fast)
@@ -46,9 +49,12 @@ Table of Contents
     * [Denavit-Hartenberg Kinematics](#denavit-hartenberg-kinematics)
   * [Neuro](#neuro)
     * [Classification (Levenberg-Marquardt)](#classification-levenberg-marquardt)
-    * [Deep Belief Networks and Boltzmann Machines](#deep-belief-networks-and-boltzmann-machines)
+    * [Deep Belief Networks and Boltzmann Machines](#deep-belief-networks-and-boltzmann-machines)    
+    * [Perceptron](#perceptron)
     * [Levenberg-Marquardt](#levenberg-marquardt)
     * [Resilient Backpropagation (RProp)](#resilient-backpropagation-rprop)
+    * [Self-Organizing Maps (SOM)](#self-organizing-maps-som)
+    * [Traveling Salesman (SOM)](#traveling-salesman-som)
   * [Statistics](#statistics)
     * [Handwriting recognition (KDA)](#handwriting-recognition-kda)
     * [Hidden Markov Models](#hidden-markov-models)
@@ -121,7 +127,15 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
 
 
+# Genetics
 
+## Genetic Programming
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIprxvzALH92Dej8Wg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Genetic%20Programming)
+
+## Traveling Salesman (GP)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpqpSLWgcM1hbPQiQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Travelling%20Salesman%20(GP))
 
 
 # Imaging
@@ -148,7 +162,7 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework-net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
 
-[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).rar)<br /><sub>Corner point detection with the FAST algorithm.</sub>
+[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
 The current code is based on the excellent [Edward Rosten's implementation](http://www.edwardrosten.com/work/fast.html), and is dual licensed under the [permissive BSD license](http://en.wikipedia.org/wiki/BSD_licenses).
 
@@ -160,7 +174,7 @@ The current code is based on the excellent [Edward Rosten's implementation](http
 
 The Harris sample application demonstrates how to perform corners detection using the [Harris algorithm](http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html).
 
-[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).rar)<br /><sub>Corner point detection with the Harris algorithm.</sub>
+[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpmkbeIyRlSbCQzUQ)<br /><sub>Corner point detection with the Harris algorithm.</sub>
 
 The current implementation supports both [Harris and Nobel corner measures](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm). Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
 
@@ -174,7 +188,7 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
-[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).rar)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
+[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
 
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
@@ -260,7 +274,7 @@ Demonstrates how to perform automatic image stitching by interest point matching
 
 The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
 
-[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.rar)<br /><sub>Wavelets sample application.</sub>
+[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpcQd2KsU_kEHvBCw)<br /><sub>Wavelets sample application.</sub>
 
 
 
@@ -461,7 +475,7 @@ This sample application shows how to use the Levenberg-Marquardt learning algori
 
 ## Deep Belief Networks and Boltzmann Machines
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-deep-learning.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpZoz56fpb97UqfsA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Deep%20Learning)
 
 This sample application shows how to learn Deep Neural Networks using Restricted Boltzmann Machines and the Contrastive-Divergence algorithm.
@@ -470,7 +484,7 @@ This sample application shows how to learn Deep Neural Networks using Restricted
 
 ## Levenberg-Marquardt
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpHqB55pyeUZH_OHA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Levenberg-Marquardt)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
@@ -478,18 +492,34 @@ Levenberg-Marquardt instead of Backpropagation. Includes solutions for approxima
 time-series prediction and the exclusive-or (XOR) problem using neural networks
 trained by Levenberg-Marquardt. For more information regarding the method of Levenberg-Marquardt, please take a look on [Neural Network Learning by the Leveberg-Marquardt Algorithm with Bayesian Regularization](http://crsouza.blogspot.com.br/2009/11/neural-network-learning-by-levenberg_18.html).
 
-[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpHqB55pyeUZH_OHA)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
+
+
+## Perceptron
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpGUyp8pqQKazlU6A)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Perceptron)
 
 
 ## Resilient Backpropagation (RProp)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-resilient-backpropagation.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpFF7261l5FUMBWcA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Resilient-Backpropagation)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
 Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Levenberg-Marquardt.
 
-[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-neuro-levenberg-marquardt.rar)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpFF7261l5FUMBWcA)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
+
+## Self-Organizing Maps (SOM)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpC2XPRCIl3QYBuDw)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Self-Organizing%20Maps%20(SOM))
+
+## Traveling Salesman (SOM)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpETnI8_iuqbXMJXA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Travelling%20Salesman%20(SOM))
 
 
 
