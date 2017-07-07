@@ -101,7 +101,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 
 ## Classification (Bag-of-Words and SVM)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Clustering%20(K-Means))
 
 Shows how to perform image classification using the [Bag-of-Visual-Words (BoW)](http://accord-framework.net/docs/html/T_Accord_Imaging_BagOfVisualWords.htm) model
@@ -116,7 +116,7 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 ## Corners detection (FAST)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(fast).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(FAST))
 
 The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework-net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
@@ -128,7 +128,7 @@ The current code is based on the excellent [Edward Rosten's implementation](http
 
 ## Corners detection (Harris)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(harris).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpmkbeIyRlSbCQzUQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(Harris))
 
 The Harris sample application demonstrates how to perform corners detection using the [Harris algorithm](http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html).
@@ -142,7 +142,7 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 
 ## Corners detection (SURF)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-corners-(surf).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(SURF))
 
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
@@ -152,9 +152,15 @@ The SURF sample application shows how to use the [Speeded-Up Robust Features (SU
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
 
+## Corners detection (SURF)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(SURF))
+
+
 ## Image stitching (FREAK)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIplmqlQschSgTrxvA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(FREAK))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
@@ -164,7 +170,7 @@ Demonstrates how to perform automatic image stitching by interest point matching
 
 ## Image stitching (Harris)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpkYdCcH7Zclw9fZQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(Harris))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [Harris corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornersDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [correlation window matching](http://accord-framework.net/docs/html/T_Accord_Imaging_CorrelationMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
