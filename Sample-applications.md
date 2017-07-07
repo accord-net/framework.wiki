@@ -100,7 +100,7 @@ Table of Contents
 
 A simple beat detector that listens to an input device and tries to detect peaks in the audio signal. It is a statistics-based beat detector in the sense it searches local energy peaks which may contain a beat.
 
-[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)<br /><sub>Audio beat detector and metronome.</sub>
+[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpwEGlc0iEYsruBdA)<br /><sub>Audio beat detector and metronome.</sub>
 
 
 ## Spectrum analyzer (Fourier)
@@ -110,7 +110,7 @@ A simple beat detector that listens to an input device and tries to detect peaks
 
 The Fourier sample application shows how to capture sounds from a capture device (such as a microphone jack) using the Accord.NET Framework. The signal can be analyzed, processed and transformed using the framework's Fourier and Hilbert transform functions.
 
-[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-fourier-(fft).rar)<br /><sub>Fourier spectrum analyzer sample application</sub>
+[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpvCox6wMbMEr74AQ)<br /><sub>Fourier spectrum analyzer sample application</sub>
 
 
 ## Wave Recorder
@@ -120,7 +120,7 @@ The Fourier sample application shows how to capture sounds from a capture device
 
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
 
-[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.rar)<br /><sub>Wave recorder sample application.</sub>
+[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpuWyjcjxayuIR5jg)<br /><sub>Wave recorder sample application.</sub>
 
 
 
@@ -188,9 +188,9 @@ with [SURF features](http://accord-framework.net/docs/html/T_Accord_Imaging_Spee
 
 The BoW model is used to transform the many SURF feature points in a image in a single, fixed-length feature vector. The feature vector is then used to train [Support Vector Machines (SVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using a [variety of kernels](http://accord-framework.net/docs/html/N_Accord_Statistics_Kernels.htm).
 
-[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)<br /><sub>Image classification sample application.</sub>
+[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)<br /><sub>Image classification sample application.</sub>
 
-[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-classification-(bow).rar)<br /><sub>SURF features extracted from one of the images.</sub>
+[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)<br /><sub>SURF features extracted from one of the images.</sub>
 
 
 ## Corners detection (FAST)
@@ -256,7 +256,7 @@ The current implementation is based on the excellent [OpenSURF library](http://w
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(freak).rar)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
+[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIplmqlQschSgTrxvA)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
 
 
 ## Image stitching (Harris)
@@ -266,7 +266,7 @@ Demonstrates how to perform automatic image stitching by interest point matching
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [Harris corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornersDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [correlation window matching](http://accord-framework.net/docs/html/T_Accord_Imaging_CorrelationMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(harris).rar)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
+[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpkYdCcH7Zclw9fZQ)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
 
 For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
 
@@ -278,7 +278,7 @@ For more details about the method, please be sure to read the accompanying artic
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
+[![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpozWUHmUDHoYCnAg)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
 
 
 ## Hough Transform
@@ -505,8 +505,8 @@ Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 
 ## Denavit-Hartenberg Kinematics
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.rar)
- * Browse the [source code](https://1drv.ms/u/s!AoiTwBxoR4OAoIpNjXuBTIL3rJ7k0w)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpNjXuBTIL3rJ7k0w)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Kinematics)
 
 Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
     
@@ -837,12 +837,12 @@ Sample application demonstrating how to use the Accord.Vision.Controls.Controlle
 
 ## Color glove segmentation and tracking
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIom0d56xnlF563Tyw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Gloves%20(Color%20tracking))
 
 How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
 
-[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
+[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIom0d56xnlF563Tyw)
 
 <sub>Color-based video tracking.</sub>
 
