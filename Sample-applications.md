@@ -8,6 +8,9 @@ Table of Contents
     * [Audio beat detector](#audio-beat-detector)
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
     * [Wave Recorder](#wave-recorder)
+  * [Fuzzy](#fuzzy)
+    * [Robot (inference)](#fuzzy-robot)
+    * [Sets (fuzzy, linguistic)](#fuzzy-sets)
   * [Imaging](#imaging)
     * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
     * [Corners detection (FAST)](#corners-detection-fast)
@@ -92,6 +95,20 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 
 [![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-audio-recorder.rar)<br /><sub>Wave recorder sample application.</sub>
 
+
+
+
+# Fuzzy
+
+## Robot (Inference)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpsl3fKxgkcOCRJGQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Robot%20(Inference))
+
+## Sets(Fuzzy, Linguistic)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
 
 
 
@@ -182,7 +199,7 @@ For more details about the method, please be sure to read the accompanying artic
 
 ## Image stitching (SURF)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpozWUHmUDHoYCnAg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(SURF))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
@@ -190,9 +207,18 @@ Demonstrates how to perform automatic image stitching by interest point matching
 [![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-panorama-(surf).rar)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
 
 
+
+## Texture
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpdHpvzKXBPpHkppA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Texture)
+
+
+
+
 ## Wavelets
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-imaging-wavelets.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpcQd2KsU_kEHvBCw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Wavelets)
 
 The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
