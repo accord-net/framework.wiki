@@ -71,7 +71,7 @@ Table of Contents
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
     * [Filters](#filters)
-  * Video
+  * [Video](#video)
     * [Kinect Capture](#kinect-capture)
     * [Snapshot Maker](#snapshot-maker)
     * [Two Cameras](#two-cameras)
