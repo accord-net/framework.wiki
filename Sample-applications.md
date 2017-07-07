@@ -527,32 +527,39 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
 ## Handwriting recognition (KDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Handwriting%20(KDA))
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-handwriting-(kda).rar)
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
 
 <sub>Handwritten digits with KDA sample application</sub>
 
 
+## Filters
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo7nVCiTTRitjQSJg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Filters)
+
+
+
 ## Hidden Markov Models
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo2dvu0C1eMDbE1ew)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Gestures%20(HMMs))
 
 Demonstrates how to use Hidden Markov Models (HMMs) and Accord.NET Markov Sequence
 Classifiers to recognize sequences of discrete observations.
 
-[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sequences-(hmm).rar) 
+[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo2dvu0C1eMDbE1ew) 
 
 <sub>Hidden Markov Model sample application</sub>
 
 
 ## Kernel Discriminant Analysis (KDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(KDA))
 
 Sample application demonstrating how to use Kernel Discriminant Analysis (also known
@@ -561,14 +568,14 @@ non-linear transformation and classification. The sample datasets which can be u
 in the application are available under the Resources folder in the main directory
 of the application.
 
-[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kda).rar) 
+[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA) 
 
 <sub>Kernel discriminant analysis</sub>
 
 
 ## Kernel Principal Component Analysis (KPCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(kpca).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpBD59akIefE9QWKQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(KPCA))
 
 Sample application demonstrating how to use Kernel Principal Component Analysis
@@ -576,14 +583,14 @@ Sample application demonstrating how to use Kernel Principal Component Analysis
 datasets which can be used in the application are available under the Resources
 folder in the main directory of the application.
 
-[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar) 
+[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpBD59akIefE9QWKQ) 
 
 <sub>Kernel principal component analysis</sub>
 
 
 ## Linear Discriminant Analysis (LDA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(LDA))
 
 Sample application demonstrating how to use Linear Discriminant Analysis (also known
@@ -592,14 +599,14 @@ transformations and classification. The sample datasets which can be used in the
 application are available under the Resources folder in the main directory of the
 application
 
-[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(lda).rar) 
+[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA) 
 
 <sub>Linear discriminant analysis</sub>
 
 
 ## Principal Component Analysis (PCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpAqFuxMn9E680Q1w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to
@@ -607,7 +614,7 @@ perform linear transformations and dimensionality reduction. The sample datasets
 which can be used in the application are available under the Resources folder in
 the main directory of the application
 
-[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pca).rar) 
+[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpAqFuxMn9E680Q1w) 
 
 <sub>Principal component analysis</sub>
 
@@ -628,48 +635,48 @@ the Accord.Audio modules of the framework.
 
 ## Partial Least Squares (PLS)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo9B_g0WnmM1Dy-Ow)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(PLS))
 
 Demonstrates how to use Partial Least Squares to fit a (multiple and multivariate)
 linear regression model from high-dimensionality data.
 
-[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-analysis-(pls).rar) 
+[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo9B_g0WnmM1Dy-Ow) 
 
 <sub>Partial least squares analysis</sub>
 
 
 ## Linear and Logistic Regression Analysis
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo3Zr7CTgBZxMeOew)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Regression%20(Linear%20and%20Logistic))
  
 Sample application for creating and fitting Logistic Regression models. Also fits
 a multiple linear regression model for comparison purposes, and performs chi-square
 tests and computes Wald's statistics for the logistic regression coefficients.
 
-[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
+[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo3Zr7CTgBZxMeOew)
 
 
 ## Multinomial Logistic Regression Analysis
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-classification-(mlr).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo-k_dyKreKfitnBA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Classification%20(MLR))
  
 Sample application demonstrating how to classify objects into different classes using Multinomial Logistic Regression Analsysis. Performs chi-square
 tests and computes Wald's statistics for the logistic regression coefficients.
 
-[![Multinomial Logistic Regression Analysis](http://accord-framework.net/images/samples/accord-statistics-classification-(mlr).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-classification-(mlr).rar)
+[![Multinomial Logistic Regression Analysis](http://accord-framework.net/images/samples/accord-statistics-classification-(mlr).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo-k_dyKreKfitnBA)
 
 
 ## Eigenfaces (PCA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo8QeIcV_yKVz50lg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Eigenfaces%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to perform image classification. The application implements the Eigenfaces technique to distinguish between depth images of human hands in different shapes.
 
-[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-eigenfaces-(pca).rar) 
+[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo8QeIcV_yKVz50lg) 
 
 <sub>Principal component analysis</sub>
 
@@ -699,7 +706,7 @@ regression and prediction of time-censured data.
 
 ## Mouse Gesture Recognition
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-gestures-(hmms).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo57dNz5eQzeM4AGQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Gestures%20(HMMs))
  
 Learning and recognition of mouse gestures using hidden Markov model-based classifiers and Hidden Conditional Random Fields. Showcased in a series of CodeProject articles under the name *Sequence Classifiers in C#*.
