@@ -211,7 +211,7 @@ Demonstrates how to perform automatic image stitching by interest point matching
 ## Texture
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpdHpvzKXBPpHkppA)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Texture)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
 
 
 
