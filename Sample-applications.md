@@ -21,6 +21,7 @@ Table of Contents
     * [Image stitching (SURF)](#image-stitching-surf)
     * [Hough transform](#hough-transform)
     * [Image viewer](#image-viewer)
+    * [Image filters](#image-filters)
     * [Pose estimation (POSIT)](#pose-estimation-posit)
     * [Texture](#texture)
     * [Shape detection](#shape-detection)
@@ -39,6 +40,8 @@ Table of Contents
     * [Liblinear (Linear SVMs)](#liblinear-linear-svms)
     * [Feature Selection (L1-regularized Logistic SVMs)](#feature-selection-l1-regularized-logistic-svms)
   * [Mathematics](#mathematics)
+    * [Matrices](#Matrices)
+    * [Pose Coordinates](#pose-coordinates-posit)
     * [Quadratic Programming (QP) Solver](#quadratic-programming-qp-solver)
     * [Denavit-Hartenberg Kinematics](#denavit-hartenberg-kinematics)
   * [Neuro](#neuro)
@@ -408,6 +411,19 @@ Feature selection using sparse L1-regularized logistic support vector machines. 
 
 # Mathematics
 
+## Matrices
+
+* Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpMQbNR7Sb6r7dCuw)
+* Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Matrices)
+
+  
+## Pose Coordinates (POSIT)
+
+* Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpKfCulKPC49kLXqA)
+* Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Pose%20Coordinates%20(POSIT))
+  
+
+
 ## Quadratic Programming (QP) Solver
 
 * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-solver-(goldfarb-idnani).rar)
@@ -423,11 +439,11 @@ Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 ## Denavit-Hartenberg Kinematics
 
  * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Math/Kinematics)
+ * Browse the [source code](https://1drv.ms/u/s!AoiTwBxoR4OAoIpNjXuBTIL3rJ7k0w)
 
 Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
     
-[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-math-kinematics.rar)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
+[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpNjXuBTIL3rJ7k0w)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
 
 
 
