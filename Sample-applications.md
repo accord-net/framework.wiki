@@ -1,4 +1,4 @@
-This page enlists the sample applications that come with the framework, including their download links and source code locations.
+This page enlists the sample applications that come with the framework, including their download links and source code locations. To see a version of this page with a better interface, please see [http://accord-framework.net/samples.html](http://accord-framework.net/samples.html).
 
 Table of Contents
 =================
@@ -71,18 +71,17 @@ Table of Contents
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
     * [Filters](#filters)
-  * [Video](#video)
-    * [Kinect Capture](#kinect-capture)
-    * [Snapshot Maker](#snapshot-maker)
-    * [Two Cameras](#two-cameras)
-    * [Video Player](#video-player)
-    * [Ximea Sample](#ximea-sample)
   * [Vision](#vision)
     * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
     * [Face Tracking (Camshift)](#face-tracking-camshift)
     * [Head-based Controller](#head-based-controller)
     * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
   * [Video](#video)
+    * [Kinect Capture](#kinect-capture)
+    * [Snapshot Maker](#snapshot-maker)
+    * [Two Cameras](#two-cameras)
+    * [Video Player](#video-player)
+    * [Ximea Sample](#ximea-sample)
     * [Screencast Capture Lite](#screencast-capture-lite)
 
 
@@ -794,6 +793,70 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 
 
 
+
+
+
+
+# Vision
+
+## Face Detection (Haar object detector)
+
+ * Download the [application](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20detection%20(Viola-Jones))
+ 
+Face detection using the Face detection based in Haar-like rectangular features method often known as the Viola-Jones method
+
+[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+
+<sub>Haar cascade face detection.</sub>
+
+
+## Face Tracking (Camshift)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20tracking%20(Camshift))
+ 
+Face (or object) tracking using Viola-Jones for face detection and Camshift as the object tracker. Can be used in RGB and HSL color spaces (may require some tuning for HSL)
+
+[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+
+<sub>Face tracking with the Camshift algorithm.</sub>
+
+
+## Head-based Controller
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIoqE25MoYMdZoVaVQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Controller%20(interface%20control))
+
+Sample application demonstrating how to use the Accord.Vision.Controls.Controller component to provide joystick-like controls for a Windows Form application. Its component design makes adding support for head-based controlling as easy as dragging and dropping a component into a Form.
+
+[![Controlling a computer interface using computer vision](http://img.youtube.com/vi/tqAfqJsW2Wo/0.jpg)](http://www.youtube.com/watch?v=tqAfqJsW2Wo)
+
+<sub>Controlling a computer interface using computer vision.</sub>
+
+
+## Color glove segmentation and tracking
+
+ * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Gloves%20(Color%20tracking))
+
+How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
+
+[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
+
+<sub>Color-based video tracking.</sub>
+
+## Dynamic Virtual Wall
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIopJatle45yZX1rXg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
+
+
+
+
+
+
+
 # Video
 
 ## Kinect Capture (v1)
@@ -820,65 +883,6 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIoszsBAgy0QMAI_JQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Ximea%20Sample)
-
-
-
-
-
-
-
-# Vision
-
-## Face Detection (Haar object detector)
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20detection%20(Viola-Jones))
- 
-Face detection using the Face detection based in Haar-like rectangular features method often known as the Viola-Jones method
-
-[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-detection-(viola-jones).rar)
-
-<sub>Haar cascade face detection.</sub>
-
-
-## Face Tracking (Camshift)
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20tracking%20(Camshift))
- 
-Face (or object) tracking using Viola-Jones for face detection and Camshift as the object tracker. Can be used in RGB and HSL color spaces (may require some tuning for HSL)
-
-[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-face-tracking-(camshift).rar)
-
-<sub>Face tracking with the Camshift algorithm.</sub>
-
-
-## Head-based Controller
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-controller-(interface-control).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Controller%20(interface%20control))
-
-Sample application demonstrating how to use the Accord.Vision.Controls.Controller component to provide joystick-like controls for a Windows Form application. Its component design makes adding support for head-based controlling as easy as dragging and dropping a component into a Form.
-
-[![Controlling a computer interface using computer vision](http://img.youtube.com/vi/tqAfqJsW2Wo/0.jpg)](http://www.youtube.com/watch?v=tqAfqJsW2Wo)
-
-<sub>Controlling a computer interface using computer vision.</sub>
-
-
-## Color glove segmentation and tracking
-
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Gloves%20(Color%20tracking))
-
-How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
-
-[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-vision-gloves-(color-tracking).rar)
-
-<sub>Color-based video tracking.</sub>
-
-
-
-# Video
 
 ## Screencast Capture Lite
 
