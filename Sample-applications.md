@@ -9,7 +9,7 @@ Table of Contents
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
     * [Wave Recorder](#wave-recorder)
   * [Fuzzy](#fuzzy)
-    * [Robot (inference)](#sets-robot)
+    * [Robot (inference)](#robot-inference)
     * [Sets (fuzzy, linguistic)](#sets-fuzzy-linguistic))
   * [Imaging](#imaging)
     * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
