@@ -23,6 +23,8 @@ Table of Contents
     * [Image viewer](#image-viewer)
     * [Pose estimation (POSIT)](#pose-estimation-posit)
     * [Texture](#texture)
+    * [Shape detection](#shape-detection)
+    * [Blobs detection](#blobs-detection)
     * [Wavelets](#wavelets)
   * [Machine Learning](#machine-learning)
     * [RANdom SAmple Consensus (RANSAC)](#random-sample-consensus-ransac)
@@ -174,10 +176,16 @@ The SURF sample application shows how to use the [Speeded-Up Robust Features (SU
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
 
-## Corners detection (SURF)
+## Blobs detection
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(SURF))
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpix-CIP0_Hhm4-1Q)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Blobs))
+
+
+## Shape detection
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIphckzMo771itfytg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Shape))
 
 
 ## Image stitching (FREAK)
