@@ -70,6 +70,7 @@ Table of Contents
     * [Receiver Operating Characteristic (ROC) Curves](#receiver-operating-characteristic-roc-curves)
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
+    * [Filters](#filters)
   * [Vision](#vision)
     * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
     * [Face Tracking (Camshift)](#face-tracking-camshift)
@@ -621,14 +622,14 @@ the main directory of the application
 
 ## Independent Component Analysis (ICA)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/samples/accord-statistics-sound-demixing-(ica).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo0zen0OS52t6VZRg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(ICA))
 
 Sample application demonstrating how to use Independent Component Analysis (ICA)
 to perform blind source separation of audio signals. The audio is processed using
 the Accord.Audio modules of the framework.
 
-[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-sound-demixing-(ica).rar) 
+[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo0zen0OS52t6VZRg) 
 
 <sub>Independent component analysis for blind source separation</sub>
 
@@ -683,25 +684,25 @@ Sample application demonstrating how to use Principal Component Analysis (PCA) t
 
 ## Receiver Operating Characteristic (ROC) Curves
 
- * Download the [application](accord-statistics-performance-(roc).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo4w7LWgGFuWLFXtQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Performance%20(ROC))
  
 Sample application demonstrating how to create and visualize Receiver-Operating
 Characteristic Curves from a given set of results from a test or a classification
 process.
 
-[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](accord-statistics-performance-(roc).rar)
+[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo4w7LWgGFuWLFXtQ)
 
 
 ## Cox's Proportional Hazards
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-survival-(cox).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo1EOIUhF0_uCRc-g)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Survival%20(Cox))
  
 How to perform survival analysis using Cox's Proportional Hazards model for both
 regression and prediction of time-censured data.
 
-[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-statistics-regression-(linear-and-logistic).rar)
+[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo1EOIUhF0_uCRc-g)
 
 
 ## Mouse Gesture Recognition
@@ -714,6 +715,7 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 [![Mouse gesture recognition with hidden Markov models](http://img.youtube.com/vi/jn6rjAf3HeQ/0.jpg)](http://www.youtube.com/watch?v=jn6rjAf3HeQ)
 
 <sub>Mouse gesture recognition with hidden Markov models.</sub>
+
 
 
 # Vision
