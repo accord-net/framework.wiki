@@ -9,8 +9,8 @@ Table of Contents
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
     * [Wave Recorder](#wave-recorder)
   * [Fuzzy](#fuzzy)
-    * [Robot (inference)](#sets-(robots))
-    * [Sets (fuzzy, linguistic)](#sets-(fuzzy,-linguistic))
+    * [Robot (inference)](#sets-robots)
+    * [Sets (fuzzy, linguistic)](#sets-fuzzy-linguistic))
   * [Imaging](#imaging)
     * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
     * [Corners detection (FAST)](#corners-detection-fast)
@@ -19,6 +19,10 @@ Table of Contents
     * [Image stitching (FREAK)](#image-stitching-freak)
     * [Image stitching (Harris)](#image-stitching-harris)
     * [Image stitching (SURF)](#image-stitching-surf)
+    * [Hough transform](#hough-transform)
+    * [Image viewer](#image-viewer)
+    * [Pose estimation (POSIT)](#pose-estimation-posit)
+    * [Texture](#texture)
     * [Wavelets](#wavelets)
   * [Machine Learning](#machine-learning)
     * [RANdom SAmple Consensus (RANSAC)](#random-sample-consensus-ransac)
@@ -245,9 +249,16 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 # Machine Learning
 
+## Animat
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpbSe_qoOpLIc5pOA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Animat)
+
+
+
 ## RANdom SAmple Consensus (RANSAC)
 
- * Download the [application](https://dl.dropboxusercontent.com/u/32601472/accord/samples/accord-machinelearning-fitting-%28ransac%29.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpTGkFmNYDm8X5FSQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Fitting%20(RANSAC))
 
 This sample application shows how to use the [Random Sample Consensus (RANSAC)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_RANSAC_1.htm) algorithm to fit [linear regression models](http://accord-framework.net/docs/html/N_Accord_Statistics_Models_Regression_Linear.htm). The algorithm works with any model or function, producing a robust version of the model which is less sensitive to outliers. Here is a [detailed explanation on how RANSAC works](http://crsouza.com/2010/06/random-sample-consensus-ransac-in-c.html).
@@ -268,7 +279,7 @@ This sample application shows how to teach [Multi-class Support Vector Machines]
 
 ## Classification (Kernel SVMs)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-classification-(svms).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpahJLkeximK3CxNg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Classification%20(SVMs))
 
 This sample application shows how to use [Kernel Support Vector Machines (kSVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_KernelSupportVectorMachine.htm) to solve a classification problem. The sample application comes with default sample data with can be loaded in the File -> Open menu.
@@ -287,7 +298,7 @@ After a sample data has been loaded, one can configure the settings and create a
 
 ## Classification (Naive Bayes)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-naive-bayes.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpPpub6vYleVggD_w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Naive%20Bayes)
 
 This application shows how to use [Naive Bayes](http://accord-framework.net/docs/html/T_Accord_MachineLearning_Bayes_NaiveBayes.htm) for binary classification tasks.
@@ -298,7 +309,7 @@ This application shows how to use [Naive Bayes](http://accord-framework.net/docs
 
 ## Classification (Decision Trees)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-decision-trees.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpVAKyIrSl89VE5Yw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Decision%20Trees)
 
 The Decision Trees sample application demonstrates how to create and use Decision Trees in C#. Decision trees are simple predictive models which map input attributes to a target value using simple conditional rules. Trees are commonly used in problems whose solutions must be readily understandable or explainable by humans, such as in computer-aided diagnostics and credit analysis. 
@@ -310,17 +321,17 @@ Here is a [detailed explanation on Decision Trees](http://crsouza.blogspot.com.b
 
 ## Regression (Kernel SVM)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpOfvi6kGuPS_rO7g)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Regression%20(SVMs))
 
 Function regression using (Kernel) Support Vector Machines.
 
-[![Function regression with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-regression-svm.png)](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-regression-(svms).rar)<br /><sub>Function regression with SVMs.</sub>
+[![Function regression with SVMs](http://accord-framework.net/images/samples/accord-machinelearning-regression-svm.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpOfvi6kGuPS_rO7g)<br /><sub>Function regression with SVMs.</sub>
 
 
 ## Clustering (K-Means and MeanShift)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-(k-means).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpYo9tlExotQhYVHA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Regression%20(SVMs))
 
 This sample application shows how to use the [K-Means clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm) and the [mean shift clustering algorithm](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm) to perform [color clustering](http://crsouza.blogspot.com.br/2010/10/k-means-clustering.html), reducing the number of distinct colors in a given image.
@@ -330,7 +341,7 @@ This sample application shows how to use the [K-Means clustering algorithm](http
 
 ## Clustering (Gaussian Mixture Models)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-clustering-gmm.rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpXlBevLvH-jUzk6A)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Clustering%20(GMM))
 
 This sample application shows how to use [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering and classification using soft-decision margins.
@@ -339,7 +350,7 @@ This sample application shows how to use [Gaussian Mixture Models](http://accord
 
 ## Liblinear (Linear SVMs)
 
- * Download the [application](http://dl.dropbox.com/u/32601472/accord/samples/accord-machinelearning-liblinear-(svms).rar)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpRgn3whecngPyK3Q)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Liblinear%20(SVMs))
 
 This sample application shows how to recreate the liblinear.exe command line application using the SVM algorithms provided by the framework. The framework can perform almost _all liblinear algorithms in C#_, except for one. Those include:
