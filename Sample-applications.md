@@ -9,8 +9,8 @@ Table of Contents
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
     * [Wave Recorder](#wave-recorder)
   * [Fuzzy](#fuzzy)
-    * [Robot (inference)](#fuzzy-robot)
-    * [Sets (fuzzy, linguistic)](#fuzzy-sets)
+    * [Robot (inference)](#sets-(robots))
+    * [Sets (fuzzy, linguistic)](#sets-(fuzzy,-linguistic))
   * [Imaging](#imaging)
     * [Classification (Bag-of-Words and SVM)](#classification-bag-of-words-and-svm)
     * [Corners detection (FAST)](#corners-detection-fast)
@@ -105,7 +105,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpsl3fKxgkcOCRJGQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Robot%20(Inference))
 
-## Sets(Fuzzy, Linguistic)
+## Sets (Fuzzy, Linguistic)
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
