@@ -71,6 +71,12 @@ Table of Contents
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
     * [Filters](#filters)
+  * Video
+    * [Kinect Capture](#kinect-capture)
+    * [Snapshot Maker](#snapshot-maker)
+    * [Two Cameras](#two-cameras)
+    * [Video Player](#video-player)
+    * [Ximea Sample](#ximea-sample)
   * [Vision](#vision)
     * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
     * [Face Tracking (Camshift)](#face-tracking-camshift)
@@ -78,6 +84,11 @@ Table of Contents
     * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
   * [Video](#video)
     * [Screencast Capture Lite](#screencast-capture-lite)
+
+
+
+
+
 
 
 
@@ -115,6 +126,13 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 
 
 
+
+
+
+
+
+
+
 # Fuzzy
 
 ## Robot (Inference)
@@ -128,6 +146,16 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
 
 
+
+
+
+
+
+
+
+
+
+
 # Genetics
 
 ## Genetic Programming
@@ -137,6 +165,16 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 ## Traveling Salesman (GP)
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpqpSLWgcM1hbPQiQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Travelling%20Salesman%20(GP))
+
+
+
+
+
+
+
+
+
+
 
 
 # Imaging
@@ -276,6 +314,15 @@ Demonstrates how to perform automatic image stitching by interest point matching
 The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
 
 [![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpcQd2KsU_kEHvBCw)<br /><sub>Wavelets sample application.</sub>
+
+
+
+
+
+
+
+
+
 
 
 
@@ -424,6 +471,12 @@ Feature selection using sparse L1-regularized logistic support vector machines. 
 
 
 
+
+
+
+
+
+
 # Mathematics
 
 ## Matrices
@@ -459,6 +512,16 @@ Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
     
 [![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpNjXuBTIL3rJ7k0w)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -521,6 +584,14 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpETnI8_iuqbXMJXA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Travelling%20Salesman%20(SOM))
+
+
+
+
+
+
+
+
 
 
 
@@ -715,6 +786,44 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 [![Mouse gesture recognition with hidden Markov models](http://img.youtube.com/vi/jn6rjAf3HeQ/0.jpg)](http://www.youtube.com/watch?v=jn6rjAf3HeQ)
 
 <sub>Mouse gesture recognition with hidden Markov models.</sub>
+
+
+
+
+
+
+
+
+# Video
+
+## Kinect Capture (v1)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIowSHkZd68MyK7rxA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
+
+## Snapshot Maker
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIovayvZ4NYWfgreig)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Snapshot%20Maker)
+
+## Two Cameras
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIot6x35OAX1f3o6-A)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Two%20Cameras)
+
+## Video Player
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIou7AJmc4MEX4lUDA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Video%20Player)
+
+## Ximea Sample
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIoszsBAgy0QMAI_JQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Ximea%20Sample)
+
+
+
+
 
 
 
