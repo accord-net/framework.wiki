@@ -198,7 +198,7 @@ The BoW model is used to transform the many SURF feature points in a image in a 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(FAST))
 
-The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework-net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
+The FAST sample application demonstrates how to perform corners detection using the [http://accord-framework.net/docs/html/T_Accord_Imaging_FastCornersDetector.htm FAST corners detector]. As the name implies, the FAST  detector is one of the fastest corners detectors available.
 
 [![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
