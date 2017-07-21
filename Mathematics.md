@@ -392,15 +392,32 @@ double r = lm.Solution[2]; // 4.7142
 
 To find the root of an univariate function, you can use 
 ```csharp
-Func<double, double> function = x => x * x * x + 2 * x * x - 10 * x;
+Func<double, double> function = x => x * x * x + 2 * x * x - 10 * x + 1;
 
 // And now we can create the search algorithm:
-BrentSearch search = new BrentSearch(function, -4, 3);
+var search = new BrentSearch(function, -4, 2)
+{
+	Tolerance = 1e-12 // we can set the tolerance
+};
 
 // Finally, we can query the information we need
-double max = search.Maximize();  // occurs at -2.61
-double min = search.Minimize();  // occurs at  1.27
-double root = search.FindRoot(); // occurs at  0.50
+if (search.Maximize())
+{
+	double x = search.Solution;     // occurs at -2.61
+	double value = search.Value;    // value is  22.94
+}
+
+if (search.Minimize())
+{
+	double x = search.Solution;     // occurs at 1.28
+	double value = search.Value;    // value is -6.43
+}
+
+if (search.FindRoot())
+{
+	double x = search.Solution;     // occurs at 0.10
+	double value = search.Value;    // value is  0.00
+}
 ```
 
 For multivariate functions, you use
