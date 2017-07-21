@@ -397,26 +397,26 @@ Func<double, double> function = x => x * x * x + 2 * x * x - 10 * x + 1;
 // And now we can create the search algorithm:
 var search = new BrentSearch(function, -4, 2)
 {
-	Tolerance = 1e-12 // we can set the tolerance
+    Tolerance = 1e-12 // we can set the tolerance
 };
 
 // Finally, we can query the information we need
 if (search.Maximize())
 {
-	double x = search.Solution;     // occurs at -2.61
-	double value = search.Value;    // value is  22.94
+    double x = search.Solution;     // occurs at -2.61
+    double value = search.Value;    // value is  22.94
 }
 
 if (search.Minimize())
 {
-	double x = search.Solution;     // occurs at 1.28
-	double value = search.Value;    // value is -6.43
+    double x = search.Solution;     // occurs at 1.28
+    double value = search.Value;    // value is -6.43
 }
 
 if (search.FindRoot())
 {
-	double x = search.Solution;     // occurs at 0.10
-	double value = search.Value;    // value is  0.00
+    double x = search.Solution;     // occurs at 0.10
+    double value = search.Value;    // value is  0.00
 }
 ```
 
