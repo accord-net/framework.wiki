@@ -1,13 +1,13 @@
 # Matrices and vectors
 
-Declaring and using matrices in the Accord.NET Framework does not requires much. In fact, it does not require anything else that is not already present at the .NET Framework. If you already have working code that uses another library, you don't have to convert your matrices to a different format. This is because Accord.NET is built to interoperate with other libraries and existing solutions, relying solely on default .NET structures to work.
+Declaring and using matrices in the Accord.NET Framework does not require much. In fact, it does not require anything else that is not already present at the .NET Framework. If you already have working code that uses another library, you don't have to convert your matrices to a different format. This is because Accord.NET is built to interoperate with other libraries and existing solutions, relying solely on default .NET structures to work.
 
 To begin, please add the following using directive on top of your .cs (or equivalent) source code file:
 ```csharp
 using Accord.Math;
 ```
 
-After this, all .NET numeric types will be extended with mathematics methods.
+After this, all .NET numeric types will be extended with mathematical methods.
 
 ![Matrix operations in the Accord.NET Framework through extension methods.](http://accord-framework.net/images/samples/accord-math-matrixoperations-img.png)
 
@@ -24,7 +24,7 @@ The most straightforward way to declare a matrix in Accord.NET is simply using:
 };
 ```
 
-Yep, that is right. You don't need to create any fancy custom Matrix classes or vectors to make Accord.NET work, which is a plus if your code uses other libraries. You are also free to use both the multidimensional matrix syntax above or the jagged matrix syntax below:
+Yep, that's right. You don't need to create any fancy custom Matrix classes or vectors to make Accord.NET work, which is a plus if your code uses other libraries. You are also free to use both the multidimensional matrix syntax above or the jagged matrix syntax below:
 
 ```csharp
  double[][] matrix = 
@@ -34,15 +34,16 @@ Yep, that is right. You don't need to create any fancy custom Matrix classes or 
     new double[] { 5, 6 },
 };
 ```
-Special purpose matrices can also be created through specialized methods. Those include indices vectors
+Special purpose vectors can also be created through specialized methods. Those include vector indices
 
 ```csharp
-int[] idx = Matrix.Indices(0, 10);  // { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
+int[] indices1 = Vector.Range(5);      // { 0, 1, 2, 3, 4 }
+int[] indices2 = Vector.Range(2, 10);  // { 2, 3, 4, 5, 6, 7, 8, 9 }
 ```
 and interval vectors
 
 ```csharp
-double[] interval = Matrix.Interval(from: -2, to: 4); // { -2, -1, 0, 1, 2, 3, 4 };
+double[] interval = Vector.Interval(-2.0, 4.0); // { -2, -1, 0, 1, 2, 3, 4 };
 ```
 
 and some notable matrices like
@@ -65,12 +66,12 @@ Albeit being simple double[] matrices, the framework leverages .NET extension me
 ```csharp
 double[] v = { 4, 5, 6 };
 
-double[] a = v.ElementwiseMultiply(2); // v .* 2: { 8,  10,  12 }
-double[] b = v.ElementwiseDivide(2);   // v ./ 2: { 2,  2.5,  3 }
-double[] c = v.ElementwisePower(2);    // v .^ 2: { 16,  25, 36 }
+double[] a = v.Multiply(2);     // v .* 2: { 8,  10,  12 }
+double[] b = v.Divide(2);       // v ./ 2: { 2,  2.5,  3 }
+double[] c = v.Pow(2);          // v .^ 2: { 16,  25, 36 }
 ```
 
-Operations include common products such as the [inner](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_InnerProduct.htm), the [outer](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_OuterProduct.htm), the [Kronecker](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_KroneckerProduct.htm) and the [Cartesian](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_CartesianProduct__1_2.htm).
+Operations include common products such as the dot, the [outer](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_Outer.htm), the [Kronecker](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_Kronecker.htm) and the [Cartesian](http://accord-framework.net/docs/html/M_Accord_Math_Matrix_Cartesian__1_2.htm) products.
 
 ```csharp
   // Declare two vectors
@@ -78,44 +79,46 @@ Operations include common products such as the [inner](http://accord-framework.n
   double[] v = { 9, 4, 2 };
 
   // Products between vectors
-  double     inner     = u.InnerProduct(v);      // 39.0
-  double[,]  outer     = u.OuterProduct(v);      // 
-  double[]   kronecker = u.KroneckerProduct(v);  // { 9, 4, 2, 54, 24, 12, 27, 12, 6 }
-  double[][] cartesian = u.CartesianProduct(v);  // all possible pair-wise combinations
+  double inner = u.Dot(v);                // 39.0
+  double[,] outer = u.Outer(v);           // 
+  double[] kronecker = u.Kronecker(v);    // { 9, 4, 2, 54, 24, 12, 27, 12, 6 }
+  double[][] cartesian = u.Cartesian(v);  // all possible pair-wise combinations
 
   // Addition
-  double[] addv = u.Add(v); // { 10, 10, 5 }
-  double[] add5 = u.Add(5); // {  6, 11, 8 }
+  double[] addv = u.Add(v);               // { 10, 10, 5 }
+  double[] add5 = u.Add(5);               // {  6, 11, 8 }
 
   // Elementwise operations
-  double[] abs = u.Abs();   // { 1, 6, 3 }
-  double[] log = u.Log();   // { 0, 1.79, 1.09 }
+  double[] abs = u.Abs();                 // { 1, 6, 3 }
+  double[] log = u.Log();                 // { 0, 1.79, 1.09 }
 
   // Apply *any* function to all elements in a vector
-  double[] cos = u.Apply(Math.Cos); // { 0.54, 0.96, -0.989 }
-  u.ApplyInPlace(Math.Cos); // can also do optionally in-place
+  double[] cos = u.Apply(Math.Cos);       // { 0.54, 0.96, -0.989 }
+  u.Apply(Math.Cos, u);                   // can also do optionally in-place
 ```
 
 You can also perform operations between vectors and matrices:
 
 ```csharp
+  double[] v = { 9, 4, 2 };
+
   // Declare a matrix
-  double[,] M = 
+  double[,] m =
   {
-     { 0, 5, 2 },
-     { 2, 1, 5 }
+      { 0, 5, 2 },
+      { 2, 1, 5 }
   };
 
   // Extract a subvector from v:
-  double[] vcut = v.Submatrix(0, 1); // { 9, 4 }
+  double[] vcut = v.Get(startRow: 0, endRow: 2);  // { 9, 4 }
 
   // Some operations between vectors and matrices
-  double[] Mv = m.Multiply(v);    //  { 24, 32 }
-  double[] vM = vcut.Multiply(m); // { 8, 49, 38 }
+  double[] Mv = m.Dot(v);                         // { 24, 32 }
+  double[] vM = vcut.Dot(m);                      // { 8, 49, 38 }
 
   // Some operations between matrices
-  double[,] Md = m.MultiplyByDiagonal(v);   //   { { 0, 20, 4 }, { 18, 4, 10 } }
-  double[,] MMt = m.MultiplyByTranspose(m); //   { { 29, 15 },   { 15, 30 }    }
+  double[,] Md = m.DotWithDiagonal(v);            // { { 0, 20, 4 }, { 18, 4, 10 } }
+  double[,] MMt = m.DotWithTransposed(m);         // { { 29, 15 },   { 15, 30 }    }
 ```
 
 Please note this is by no means an extensive list; please take a look on all members available on this class or (preferably) use IntelliSense to navigate through all possible options when trying to perform an operation.
@@ -134,13 +137,13 @@ double tr = A.Trace();
 
 // 3.3 Computing the sum vector
 {
-    double[] sumVector = A.Sum();
+    double[] u = { 1, 6, 3 };
 
     // 3.3.1 Computing the total sum of elements
-    double sum = sumVector.Sum();
+    double sum = u.Sum();
 
     // 3.3.2 Computing the sum along the rows
-    sumVector = A.Sum(0); // Equivalent to Octave's sum(A, 1)
+    double[] sumVector = A.Sum(0); // Equivalent to Octave's sum(A, 1)
 
     // 3.3.2 Computing the sum along the columns
     sumVector = A.Sum(1); // Equivalent to Octave's sum(A, 2)
@@ -163,13 +166,13 @@ and also perform a number of matrix operations:
         var halfM = A.Multiply(0.5);
 
         // 2.3.2 By a vector
-        double[] m = A.Multiply(new double[] { 1, 2, 3 });
+        double[] m = A.Dot(new double[] { 1, 2, 3 });
 
         // 2.3.3 By a matrix
-        var M = A.Multiply(B);
+        double[,] M = A.Dot(B);
 
         // 2.4 Transposing
-        var At = A.Transpose();
+        double[,] At = A.Transpose();
     }
 }
 
@@ -177,10 +180,10 @@ and also perform a number of matrix operations:
 // 2.5 Elementwise operations
 
 // 2.5.1 Elementwise multiplication
-A.ElementwiseMultiply(B); // A.*B
+double[,] E = Elementwise.Multiply(A, B); // A.*B
 
 // 2.5.1 Elementwise division
-A.ElementwiseDivide(B); // A./B
+double[,] D = Elementwise.Divide(A, B); // A./B
 ```
 
 ## Linear Algebra
@@ -682,31 +685,30 @@ double t = OwensT.Function(h: 2, a: 42); // 0.011375065974089608
 # Matrix manipulation example
 
 ```csharp
-
 #region 1. Declaring matrices
 
 // 1.1 Using standard .NET declaration
-double[,] A = 
+double[,] A =
 {
-    {1, 2, 3},
-    {6, 2, 0},
-    {0, 0, 1}
+	{1, 2, 3},
+	{6, 2, 0},
+	{0, 0, 1}
 };
 
-double[,] B = 
+double[,] B =
 {
-    {2, 0, 0},
-    {0, 2, 0},
-    {0, 0, 2}
+	{2, 0, 0},
+	{0, 2, 0},
+	{0, 0, 2}
 };
 
 {
-    // 1.2 Using Accord extension methods
-    double[,] Bi = Matrix.Identity(3).Multiply(2);
-    double[,] Bj = Matrix.Diagonal(3, 2.0); // both are equal to B
+	// 1.2 Using Accord extension methods
+	double[,] Bi = Matrix.Identity(3).Multiply(2);
+	double[,] Bj = Matrix.Diagonal(3, 2.0); // both are equal to B
 
-    // 1.2 Using Accord extension methods with implicit typing
-    var I = Matrix.Identity(3);
+	// 1.2 Using Accord extension methods with implicit typing
+	var I = Matrix.Identity(3);
 }
 #endregion
 
@@ -714,62 +716,61 @@ double[,] B =
 
 #region 2. Matrix Operations
 {
-    // 2.1 Addition
-    var C = A.Add(B);
+	// 2.1 Addition
+	var C = A.Add(B);
 
-    // 2.2 Subtraction
-    var D = A.Subtract(B);
+	// 2.2 Subtraction
+	var D = A.Subtract(B);
 
-    // 2.3 Multiplication
-    {
-        // 2.3.1 By a scalar
-        var halfM = A.Multiply(0.5);
+	// 2.3 Multiplication
+	{
+		// 2.3.1 By a scalar
+		var halfM = A.Multiply(0.5);
 
-        // 2.3.2 By a vector
-        double[] m = A.Multiply(new double[] { 1, 2, 3 });
+		// 2.3.2 By a vector
+		double[] m = A.Dot(new double[] { 1, 2, 3 });
 
-        // 2.3.3 By a matrix
-        var M = A.Multiply(B);
+		// 2.3.3 By a matrix
+		var M = A.Dot(B);
 
-        // 2.4 Transposing
-        var At = A.Transpose();
-    }
+		// 2.4 Transposing
+		var At = A.Transpose();
+	}
 }
 
 
 // 2.5 Elementwise operations
 
 // 2.5.1 Elementwise multiplication
-A.ElementwiseMultiply(B); // A.*B
+Elementwise.Multiply(A, B); // A.*B
 
 // 2.5.1 Elementwise division
-A.ElementwiseDivide(B); // A./B
-
+Elementwise.Divide(A, B);
 #endregion
 
 
 
 #region 3. Matrix characteristics
 {
-    // 3.1 Calculating the determinant
-    double det = A.Determinant();
+	// 3.1 Calculating the determinant
+	double det = A.Determinant();
 
-    // 3.2 Calculating the trace
-    double tr = A.Trace();
+	// 3.2 Calculating the trace
+	double tr = A.Trace();
 
-    // 3.3 Computing the sum vector
-    {
-        double[] sumVector = A.Sum();
+	// 3.3 Computing the sum vector
+	{
+		double[] sumVector = A.Sum(0);
 
-        // 3.3.1 Computing the total sum of elements
-        double sum = sumVector.Sum();
+		// 3.3.1 Computing the total sum of elements
+		double sum = sumVector.Sum();
 
-        // 3.3.2 Computing the sum along the rows
-        sumVector = A.Sum(0); // Equivalent to Octave's sum(A, 1)
+		// 3.3.2 Computing the sum along the rows
+		sumVector = A.Sum(0); // Equivalent to Octave's sum(A, 1)
 
-        // 3.3.2 Computing the sum along the columns
-        sumVector = A.Sum(1); // Equivalent to Octave's sum(A, 2)
-    }
+		// 3.3.2 Computing the sum along the columns
+		sumVector = A.Sum(1); // Equivalent to Octave's sum(A, 2)
+	}
 }
 #endregion
 
@@ -777,14 +778,14 @@ A.ElementwiseDivide(B); // A./B
 
 #region 4. Linear Algebra
 {
-    // 4.1 Computing the inverse
-    var invA = A.Inverse();
+	// 4.1 Computing the inverse
+	var invA = A.Inverse();
 
-    // 4.2 Computing the pseudo-inverse
-    var pinvA = A.PseudoInverse();
+	// 4.2 Computing the pseudo-inverse
+	var pinvA = A.PseudoInverse();
 
-    // 4.3 Solving a linear system (Ax = B)
-    var x = A.Solve(B);
+	// 4.3 Solving a linear system (Ax = B)
+	var x = A.Solve(B);
 }
 #endregion
 
@@ -792,89 +793,89 @@ A.ElementwiseDivide(B); // A./B
 
 #region 5. Special operators
 {
-    // 5.1 Finding the indices of elements
-    double[] v = { 5, 2, 2, 7, 1, 0 };
-    int[] idx = v.Find(e => e > 2); // finding the index of every element in v higher than 2.
+	// 5.1 Finding the indices of elements
+	double[] v = { 5, 2, 2, 7, 1, 0 };
+	int[] idx = v.Find(e => e > 2); // finding the index of every element in v higher than 2.
 
-    // 5.2 Selecting elements by index
-    double[] u = v.Submatrix(idx); // u is { 5, 7 }
+	// 5.2 Selecting elements by index
+	double[] u = v.Get(idx); // u is { 5, 7 }
 
-    // 5.3 Converting between different matrix representations
-    double[][] jaggedA = A.ToArray(); // from multidimensional to jagged array
+	// 5.3 Converting between different matrix representations
+	double[][] jaggedA = A.ToJagged(); // from multidimensional to jagged array
 
-    // 5.4 Extracting a column or row from the matrix
-    double[] a = A.GetColumn(0); // retrieves the first column
-    double[] b = B.GetRow(1); // retrieves the second row
+	// 5.4 Extracting a column or row from the matrix
+	double[] a = A.GetColumn(0); // retrieves the first column
+	double[] b = B.GetRow(1); // retrieves the second row
 
-    // 5.5 Taking the absolute of a matrix
-    var absA = A.Abs();
+	// 5.5 Taking the absolute of a matrix
+	var absA = A.Abs();
 
-    // 5.6 Applying some function to every element
-    var newv = v.Apply(e => e + 1);
+	// 5.6 Applying some function to every element
+	var newv = v.Apply(e => e + 1);
 }
 #endregion
 
 
 
-#region 7. Vector operations
+#region 6. Vector operations
 {
-    double[] u = { 1, 2, 3 };
-    double[] v = { 4, 5, 6 };
+	double[] u = { 1, 2, 3 };
+	double[] v = { 4, 5, 6 };
 
-    var w1 = u.InnerProduct(v);
-    var w2 = u.OuterProduct(v);
-    var w3 = u.CartesianProduct(v);
+	var w1 = u.Dot(v);
+	var w2 = u.Outer(v);
+	var w3 = u.Cartesian(v);
 
 
-    double[] m = { 1, 2, 3, 4 };
-    double[,] M = Matrix.Reshape(m, 2, 2);
+	double[] m = { 1, 2, 3, 4 };
+	double[,] M = Matrix.Reshape(m, 2, 2);
 }
 #endregion
 
 
-#region Decompositions
+#region 7. Decompositions
 {
-    // Singular value decomposition
-    {
-        SingularValueDecomposition svd = new SingularValueDecomposition(A);
-        var U = svd.LeftSingularVectors;
-        var S = svd.Diagonal;
-        var V = svd.RightSingularVectors;
-    }
-    // or (please see documentation for details)
-    {
-        SingularValueDecomposition svd = new SingularValueDecomposition(A.Transpose());
-        var U = svd.RightSingularVectors;
-        var S = svd.Diagonal;
-        var V = svd.LeftSingularVectors;
-    }
+	// Singular value decomposition
+	{
+		var svd = new SingularValueDecomposition(A);
+		var U = svd.LeftSingularVectors;
+		var S = svd.Diagonal;
+		var V = svd.RightSingularVectors;
+	}
+	// or (please see documentation for details)
+	{
+		var svd = new SingularValueDecomposition(A.Transpose());
+		var U = svd.RightSingularVectors;
+		var S = svd.Diagonal;
+		var V = svd.LeftSingularVectors;
+	}
 
-    // Eigenvalue decomposition
-    {
-        EigenvalueDecomposition eig = new EigenvalueDecomposition(A);
-        var V = eig.Eigenvectors;
-        var D = eig.DiagonalMatrix;
-    }
+	// Eigenvalue decomposition
+	{
+		var eig = new EigenvalueDecomposition(A);
+		var V = eig.Eigenvectors;
+		var D = eig.DiagonalMatrix;
+	}
 
-    // QR decomposition
-    {
-        QrDecomposition qr = new QrDecomposition(A);
-        var Q = qr.OrthogonalFactor;
-        var R = qr.UpperTriangularFactor;
-    }
+	// QR decomposition
+	{
+		var qr = new QrDecomposition(A);
+		var Q = qr.OrthogonalFactor;
+		var R = qr.UpperTriangularFactor;
+	}
 
-    // Cholesky decomposition
-    {
-        CholeskyDecomposition chol = new CholeskyDecomposition(A);
-        var R = chol.LeftTriangularFactor;
-    }
+	// Cholesky decomposition
+	{
+		var chol = new CholeskyDecomposition(A);
+		var R = chol.LeftTriangularFactor;
+	}
 
-    // LU decomposition
-    {
-        LuDecomposition lu = new LuDecomposition(A);
-        var L = lu.LowerTriangularFactor;
-        var U = lu.UpperTriangularFactor;
-    }
+	// LU decomposition
+	{
+		var lu = new LuDecomposition(A);
+		var L = lu.LowerTriangularFactor;
+		var U = lu.UpperTriangularFactor;
+	}
 
 }
 #endregion
