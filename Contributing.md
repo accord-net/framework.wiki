@@ -18,9 +18,9 @@ Right now, the list of open documentation issues can be found at [this link](htt
 ### To contribute a unit test example:
  
  - Navigate to the project's issue tracker, and use the following filter:
- 
+```
       is:issue is:open label:"doc request" -label:"pending-release" 
-
+```
    or click the following link to open the filtered issue list directly: [https://github.com/accord-net/framework/issues?utf8=✓&q=is%3Aissue%20is%3Aopen%20label%3A"doc%20request"%20-label%3A"pending-release"%20](https://github.com/accord-net/framework/issues?utf8=✓&q=is%3Aissue%20is%3Aopen%20label%3A"doc%20request"%20-label%3A"pending-release"%20);
  - Choose an open issue, for example https://github.com/accord-net/framework/issues/455
  - Find examples of how this method can be used in the project's unit tests. If such example already exists in the unit tests, adapt it into a code example as will be explained below. If you cannot find this unit test, you can either write one and then proceed as described below, or look for a new documentation request issue to be solved.
