@@ -29,10 +29,17 @@ Firstly, find the Distance.Euclidean method in the framework. This can be done b
 
 According to the issue description, this is the method we would need to be documenting:
 
-<< image >>
+[[images/contrib-docs/euclidean-2.png]]
 
-Now, let's search for places where this method has actually been called by right-clicking "Find all references" as shown below. You will arrive at the following method:
+Now, let's search for places where this method has actually been called by right-clicking "Find all references" as shown below. 
 
+[[images/contrib-docs/euclidean-8.png]]
+
+You will arrive at the following method:
+
+[[images/contrib-docs/euclidean-5.png]]
+
+which is also reproduced below:
 
 ```csharp
         /// <summary>
@@ -59,9 +66,9 @@ Now, let's search for places where this method has actually been called by right
 
 Ok, this method is still not under the unit tests of the framework. But note the comment: this method is just a forward pass from an auto-generated class. Let's do the same operation and right click the method name and select "Find all references":
 
-<< image >>
-
 This time, we have been able to reach an unit test where this feature has actually been used:
+
+[[images/contrib-docs/euclidean-3.png]]
 
 The source code for the unit test is reproduced below:
  
@@ -108,7 +115,7 @@ Now, in order to convert this test into a documentation example, all we have to 
 
 This should become:
 
-<< image >>
+[[images/contrib-docs/euclidean-4.png]]
 
 As you can see, be sure to:
   - Put the Assert lines outside of the example region;
@@ -116,7 +123,7 @@ As you can see, be sure to:
 
 Now, let's go back to the original method implementation we were trying to document. This will send us here:
 
-<< image >>
+[[images/contrib-docs/euclidean-5.png]]
 
 Now, notice that the method where we arrived was actually an auto-generated method. In this case, right click on the actual implementation of the method and select again "Go to implementation". This time, we will arrive here:
 
@@ -187,6 +194,6 @@ The final XML documentation should then look like
 
 The final version of the method should be:
 
-<< image >>
+[[images/contrib-docs/euclidean-3.png]]
 
 After that, the code example should be able to be automatically picked by the documentation project and will be included in the next time the documentation is rebuilt.
