@@ -59,7 +59,7 @@ Now, let's search for places where this method has actually been called by right
             // to the actual implementation, indicated in the next line below:
             return cacheEuclidean.Distance(vector1x, vector1y, vector2x, vector2y);
         }
-`` 
+```
 
 Ok, this method is still not under the unit tests of the framework. But note the comment: this method is just a forward pass from an auto-generated class. Let's do the same operation and right click the method name and select "Find all references":
 
