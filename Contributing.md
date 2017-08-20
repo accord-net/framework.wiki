@@ -33,11 +33,11 @@ According to the issue description, this is the method we would need to be docum
 
 Now, let's search for places where this method has actually been called by right-clicking "Find all references" as shown below. 
 
-[[images/contrib-docs/euclidean-8.png]]
+[[images/contrib-docs/euclidean-3.png]]
 
 You will arrive at the following method:
 
-[[images/contrib-docs/euclidean-5.png]]
+[[images/contrib-docs/euclidean-8.png]]
 
 which is also reproduced below:
 
@@ -68,7 +68,7 @@ Ok, this method is still not under the unit tests of the framework. But note the
 
 This time, we have been able to reach an unit test where this feature has actually been used:
 
-[[images/contrib-docs/euclidean-3.png]]
+[[images/contrib-docs/euclidean-5.png]]
 
 The source code for the unit test is reproduced below:
  
@@ -115,7 +115,7 @@ Now, in order to convert this test into a documentation example, all we have to 
 
 This should become:
 
-[[images/contrib-docs/euclidean-4.png]]
+[[images/contrib-docs/euclidean-6.png]]
 
 As you can see, be sure to:
   - Put the Assert lines outside of the example region;
@@ -123,9 +123,9 @@ As you can see, be sure to:
 
 Now, let's go back to the original method implementation we were trying to document. This will send us here:
 
-[[images/contrib-docs/euclidean-5.png]]
+[[images/contrib-docs/euclidean-2.png]]
 
-Now, notice that the method where we arrived was actually an auto-generated method. In this case, right click on the actual implementation of the method and select again "Go to implementation". This time, we will arrive here:
+Reproduced again below:
 
 ```csharp
         /// <summary>
@@ -194,6 +194,6 @@ The final XML documentation should then look like
 
 The final version of the method should be:
 
-[[images/contrib-docs/euclidean-3.png]]
+[[images/contrib-docs/euclidean-7.png]]
 
 After that, the code example should be able to be automatically picked by the documentation project and will be included in the next time the documentation is rebuilt.
