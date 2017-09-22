@@ -1,6 +1,6 @@
+# Installing the framework trough NuGet in Unity
+
 You can either follow the instructions below or download a pre-configured sample application.
-
-
 
 1. Create a new Unity application
 1. Click Edit -> Project Settings -> Player
