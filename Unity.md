@@ -77,70 +77,83 @@ Now, open your C# project in Visual Studio, and you will see that the project wi
 <img src="images/unity/manual/unity-8.png">
 
 
+
+
 # Installing the framework through NuGet
 
 To download the framework through NuGet, you can follow the steps below:
  
-## Open Unity 
-   <img src="images/unity/manual/unity-1.png">
+### Open
+Open Unity
 
-## Create
+<img src="images/unity/manual/unity-1.png">
+
+### Create
 Create or open an existing Unity project
+
 <img src="images/unity/manual/unity-2.png">
 
-## Adjust
+### Adjust
 Make sure that your project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ by navigating to Edit -> Project Settings -> Player and changing the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
+
 <img src="images/unity/manual/unity-3.png">
 <img src="images/unity/manual/unity-4.png">
 
-## Open
+### Open
 Click Assets -> Open C# Project
+
 <img src="images/unity/manual/vs-1.png">
 
-## Configure
+### Configure
 Create a new file named "nuget.config" in your project's solution with the following contents:
-   ```xml
-   <?xml version="1.0" encoding="utf-8"?>
-   <configuration>
-     <config>
-       <add key="repositoryPath" value="Assets\Packages" />
-     </config>
-   </configuration>
-   ```
-   <img src="images/unity/nuget/vs-2.png">
-   <img src="images/unity/nuget/vs-3.png">
-   <img src="images/unity/nuget/vs-4.png">
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <config>
+    <add key="repositoryPath" value="Assets\Packages" />
+  </config>
+</configuration>
+```
+
+<img src="images/unity/nuget/vs-2.png">
+<img src="images/unity/nuget/vs-3.png">
+<img src="images/unity/nuget/vs-4.png">
  
 ## Close
 Close Visual Studio (the nuget.config file we have just created will not be parsed unless we close and re-open it)
  
-## Re-open
+### Re-open
 Click Assets -> Open C# Project again to re-open Visual Studio
-   <img src="images/unity/nuget/vs-5.png">
 
-## NuGet
+<img src="images/unity/nuget/vs-5.png">
+
+### NuGet
 Right click your solution, then click "Manage NuGet Packages for Solution..."
-   <img src="images/unity/nuget/vs-6.png">
 
-## Browse
+<img src="images/unity/nuget/vs-6.png">
+
+### Browse
 Click "Browse" in the top left corner
 
-## Search
+### Search
 Search for the Accord.NET packages you would like to add (i.e. "Accord.MachineLearning")
 
-## Check-it
+### Check-it
 Click on your application name on the right to mark its checkbox
-   <img src="images/unity/nuget/vs-7.png">
 
-## Install
+<img src="images/unity/nuget/vs-7.png">
+
+### Install
 Click "Install"
 
-## Accept
+### Accept
 Accept the license terms
-   <img src="images/unity/nuget/vs-8.png">
 
-## Voilà
+<img src="images/unity/nuget/vs-8.png">
+
+### Voilà
 The framework libraries should have been installed under the Assets folder and can now be used from within Unity
+
 <img src="images/unity/nuget/vs-9.png">
 
 Note: In case one of the libraries you selected has installed SharpZipLib, you might want to delete the net11, SL3 and SL4 versions of this library and leave only the net20 version. Otherwise, Unity will complain saying that multiple versions of a library are being referenced in the project.
