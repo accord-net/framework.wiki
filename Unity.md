@@ -1,6 +1,4 @@
-# Unity (Unity3d)
-
-[Unity is a cross-platform game engine developed by Unity Technologies](https://en.wikipedia.org/wiki/Unity_(game_engine)). Since it's scripting engine is partially based on Mono, it can execute and import .NET code targeting a subset of the .NET 3.5 framework, which includes most of the Accord.NET Framework.
+[Unity (Unity3D) is a cross-platform game engine developed by Unity Technologies](https://en.wikipedia.org/wiki/Unity_(game_engine)). Since it's scripting engine is partially based on Mono, it can execute and import .NET code targeting a subset of the .NET 3.5 framework, which includes most of the Accord.NET Framework.
 
 # Installing the Accord.NET Framework in Unity
 
