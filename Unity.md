@@ -1,4 +1,4 @@
-# Installing the framework trough NuGet in Unity
+# Installing the framework with NuGet in Unity
 
 You can either follow the instructions below or download a pre-configured sample application.
 
