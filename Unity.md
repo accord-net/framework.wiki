@@ -44,14 +44,16 @@ To install the framework manually, perform the following steps:
    <img src="images/unity/manual/unity-7.png">
    <img src="images/unity/manual/unity-8.png">
 
+
 # Installing the framework through NuGet
 
-You can either follow the instructions below or download a pre-configured sample application.
+To download the framework through NuGet, you can follow the steps below:
 
 1. Create a new Unity application
 1. Click Edit -> Project Settings -> Player
 1. Change "Api Compatibility Level" from ".NET 2.0 Subset" to ".NET 2.0"
 1. Click Assets -> Open C# Project
+   <img src="images/unity/manual/vs-1.png">
 1. Create a new file named "nuget.config" in your project's solution with the following contents:
    ```xml
    <?xml version="1.0" encoding="utf-8"?>
@@ -61,15 +63,22 @@ You can either follow the instructions below or download a pre-configured sample
      </config>
    </configuration>
    ```
+   <img src="images/unity/manual/vs-2.png">
+   <img src="images/unity/manual/vs-3.png">
+   <img src="images/unity/manual/vs-4.png">
 1. Close Visual Studio
 1. Click Assets -> Open C# Project again to re-open Visual Studio
+   <img src="images/unity/manual/vs-5.png">
 1. Right click your solution, then click "Manage NuGet Packages for Solution..."
+   <img src="images/unity/manual/vs-6.png">
 1. Click "Browse" in the top left corner
 1. Search for the Accord.NET packages you would like to add (i.e. "Accord.MachineLearning")
 1. Click on your application name on the right to mark its checkbox
+   <img src="images/unity/manual/vs-7.png">
 1. Click "Install"
 1. Accept the license terms
+   <img src="images/unity/manual/vs-8.png">
+1. The framework libraries should have been installed under the Assets folder and can now be used from within Unity
+   <img src="images/unity/manual/vs-9.png">
 
 Note: In case one of the libraries you selected has installed SharpZipLib, you might want to delete the net11, SL3 and SL4 versions of this library and leave only the net20 version. Otherwise, Unity will complain saying that multiple versions of a library are being referenced in the project.
-
-
