@@ -2,7 +2,7 @@ You would like to contribute to the project, amazing! Thanks a lot in complete a
 
 ## Contributing code
 
-Please open an issue in the project's issue tracker documenting the feature you would like to contribute and why you think it would be useful to the framework. When submitting your contribution, please be sure to agree to license it under the MIT, BSD or LGPL licenses. 
+Please open an issue in the project's issue tracker documenting the feature you would like to contribute and why you think it would be useful to the framework. When submitting your contribution, please be sure to agree to license it under the [MIT](https://en.wikipedia.org/wiki/MIT_License), [BSD](https://en.wikipedia.org/wiki/BSD_licenses) or [LGPLv2.1](https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License) licenses, in this order of preference. 
 
 ## Contributing documentation
 
