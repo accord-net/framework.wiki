@@ -136,8 +136,12 @@ Right click your solution, then click "Manage NuGet Packages for Solution..."
 ### Browse
 Click "Browse" in the top left corner
 
+<img src="images/unity/nuget/vs-7.png">
+
 ### Search
 Search for the Accord.NET packages you would like to add (i.e. "Accord.MachineLearning")
+
+<img src="images/unity/nuget/vs-7.png">
 
 ### Check-it
 Click on your application name on the right to mark its checkbox
