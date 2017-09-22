@@ -55,7 +55,11 @@ Create a new or open an existing project
 <img src="images/unity/manual/unity-2.png">
 
 ### Adjust
-Make sure that your project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ by navigating to Edit -> Project Settings -> Player and changing the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
+Make sure that your Unity project project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ in the project's settings. For this, navigate to 
+
+- Edit -> Project Settings -> Player 
+
+and change the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
 
 <img src="images/unity/manual/unity-3.png">
 <img src="images/unity/manual/unity-4.png">
@@ -94,7 +98,11 @@ Create or open an existing Unity project
 <img src="images/unity/manual/unity-2.png">
 
 ### Adjust
-Make sure that your project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ by navigating to Edit -> Project Settings -> Player and changing the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
+Make sure that your Unity project project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ in the project's settings. For this, navigate to 
+
+- Edit -> Project Settings -> Player 
+
+and change the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
 
 <img src="images/unity/manual/unity-3.png">
 <img src="images/unity/manual/unity-4.png">
