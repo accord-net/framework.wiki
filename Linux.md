@@ -1,4 +1,4 @@
-# Running NuGet on Linux
+# Running a sample application using NuGet on Linux
 
 cesar@cesar-VirtualBox:~/projects/accord/framework/Samples$ mono "/home/cesar/projects/accord/framework/Samples/.nuget/NuGet.exe" install "/home/cesar/projects/accord/framework/Samples/Statistics/Analysis (PCA)/packages.config" -source ""   -RequireConsent -solutionDir "/home/cesar/projects/accord/framework/Samples/"
 
