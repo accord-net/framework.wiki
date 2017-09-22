@@ -102,7 +102,7 @@ Make sure that your project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset
 ### Open
 Click Assets -> Open C# Project
 
-<img src="images/unity/manual/unity-2.png">
+<img src="images/unity/manual/unity-7.png">
 <img src="images/unity/nuget/vs-1.png">
 
 ### Configure
