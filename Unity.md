@@ -15,7 +15,7 @@ Alternatively, you can also download a pre-existing Unity sample application tha
 To install the framework manually, perform the following steps:
 
 ### Navigate
-Navigate to the [framework's releases page at https://github.com/accord-net/framework/releases](https://github.com/accord-net/framework/releases);
+Navigate to the [framework's releases page at https://github.com/accord-net/framework/releases](https://github.com/accord-net/framework/releases)
 
 <img src="images/unity/manual/releases.png">
 
