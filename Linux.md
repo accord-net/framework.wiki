@@ -1,4 +1,4 @@
-# Running a sample application using NuGet on Linux
+# Sample application with NuGet on Linux
 
 Before attempting to run a sample application, run:
 ```bash
