@@ -129,7 +129,7 @@ Create a new file named "nuget.config" in your project's solution with the follo
 <img src="images/unity/nuget/vs-4.png">
  
 ## Close
-Close Visual Studio (the nuget.config file we have just created will not be parsed unless we close and re-open it)
+Close Visual Studio. This is really necessary because the nuget.config file that we have just created will not be parsed/re-interpreted unless we close Visual Studio and re-open it again.
  
 ### Re-open
 Click Assets -> Open C# Project again to re-open Visual Studio
