@@ -14,24 +14,29 @@ Alternatively, you can also download a pre-existing Unity sample application tha
 
 To install the framework manually, perform the following steps:
 
-## Navigate
+### Navigate
 Navigate to the [framework's releases page at https://github.com/accord-net/framework/releases](https://github.com/accord-net/framework/releases);
-   <img src="images/unity/manual/releases.png">
 
-## Download
+<img src="images/unity/manual/releases.png">
+
+### Download
 Click to download the "libsonly" .rar release to your computer;
-   <img src="images/unity/manual/download.png">
 
-## Open
+<img src="images/unity/manual/download.png">
+
+### Open
 Click to open the file. You will see the binaries are contained inside the "Release" folder.
-   <img src="images/unity/manual/winrar-1.png">
 
-## Find
+<img src="images/unity/manual/winrar-1.png">
+
+### Find
 Navigate to the Release\net35 folder
-   <img src="images/unity/manual/winrar-2.png">
 
-## Extract
+<img src="images/unity/manual/winrar-2.png">
+
+### Extract
 Extract the libraries that you think you might need in your application. More likely you will need: 
+
    - Accord.dll
    - Accord.Math.dll
    - Accord.Math.Core.dll
@@ -39,31 +44,37 @@ Extract the libraries that you think you might need in your application. More li
    - Accord.MachineLearning.dl
    - Accord.Imaging.dll
 
-## Open
+### Open
 Open Unity 
-   <img src="images/unity/manual/unity-1.png">
 
-## Create
+<img src="images/unity/manual/unity-1.png">
+
+### Create
 Create a new or open an existing project
-   <img src="images/unity/manual/unity-2.png">
 
-## Adjust
+<img src="images/unity/manual/unity-2.png">
+
+### Adjust
 Make sure that your project is set to use _.NET 2.0_ instead of _.NET 2.0 Subset_ by navigating to Edit -> Project Settings -> Player and changing the property _Api Compatibility Level_ to _.NET 2.0_ if necessary:
-   <img src="images/unity/manual/unity-3.png">
-   <img src="images/unity/manual/unity-4.png">
 
-## Create
+<img src="images/unity/manual/unity-3.png">
+<img src="images/unity/manual/unity-4.png">
+
+### Create
 Now, create a folder inside your project to hold the Accord.NET libraries
-   <img src="images/unity/manual/unity-5.png">
 
-## Copy
+<img src="images/unity/manual/unity-5.png">
+
+### Copy
 Copy them manually to your project
-   <img src="images/unity/manual/unity-6.png">
 
-## Voilà
+<img src="images/unity/manual/unity-6.png">
+
+### Voilà
 Now, open your C# project in Visual Studio, and you will see that the project will have been automatically added to your project references:
-   <img src="images/unity/manual/unity-7.png">
-   <img src="images/unity/manual/unity-8.png">
+
+<img src="images/unity/manual/unity-7.png">
+<img src="images/unity/manual/unity-8.png">
 
 
 # Installing the framework through NuGet
