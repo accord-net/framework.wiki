@@ -4,7 +4,7 @@ Unity is a cross-platform game engine developed by Unity Technologies. Since it'
 
 # Installing the Accord.NET Framework in Unity
 
-There are two main ways to install and use the Accord.NET Framework from Unity. The first one is to download the framework's libsonly packages from the latest releases page (e.g. Accord.NET-x.x.0-libsonly.rar from [https://github.com/accord-net/framework/releases](https://github.com/accord-net/framework/releases)), or install it through NuGet.
+There are two main ways to install and use the Accord.NET Framework from Unity. The first one is to download the framework's libsonly packages from the latest releases page (e.g. _Accord.NET-x.x.0-libsonly.rar_ from [https://github.com/accord-net/framework/releases](https://github.com/accord-net/framework/releases)), or install it through NuGet.
 
 While the first approach is guaranteed to work, you might need to take care to also add all framework dependencies manually to your Unity project. If you opt to use NuGet instead, most of the dependencies should be figured out automatically by NuGet itself. However, NuGet support for Unity is experimental at the current time of writing, and your mileage may vary. 
 
@@ -63,22 +63,22 @@ To download the framework through NuGet, you can follow the steps below:
      </config>
    </configuration>
    ```
-   <img src="images/unity/manual/vs-2.png">
-   <img src="images/unity/manual/vs-3.png">
-   <img src="images/unity/manual/vs-4.png">
+   <img src="images/unity/nuget/vs-2.png">
+   <img src="images/unity/nuget/vs-3.png">
+   <img src="images/unity/nuget/vs-4.png">
 1. Close Visual Studio
 1. Click Assets -> Open C# Project again to re-open Visual Studio
-   <img src="images/unity/manual/vs-5.png">
+   <img src="images/unity/nuget/vs-5.png">
 1. Right click your solution, then click "Manage NuGet Packages for Solution..."
-   <img src="images/unity/manual/vs-6.png">
+   <img src="images/unity/nuget/vs-6.png">
 1. Click "Browse" in the top left corner
 1. Search for the Accord.NET packages you would like to add (i.e. "Accord.MachineLearning")
 1. Click on your application name on the right to mark its checkbox
-   <img src="images/unity/manual/vs-7.png">
+   <img src="images/unity/nuget/vs-7.png">
 1. Click "Install"
 1. Accept the license terms
-   <img src="images/unity/manual/vs-8.png">
+   <img src="images/unity/nuget/vs-8.png">
 1. The framework libraries should have been installed under the Assets folder and can now be used from within Unity
-   <img src="images/unity/manual/vs-9.png">
+   <img src="images/unity/nuget/vs-9.png">
 
 Note: In case one of the libraries you selected has installed SharpZipLib, you might want to delete the net11, SL3 and SL4 versions of this library and leave only the net20 version. Otherwise, Unity will complain saying that multiple versions of a library are being referenced in the project.
