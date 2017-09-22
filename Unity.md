@@ -157,10 +157,7 @@ Click on your application name on the right to mark its checkbox
 <img src="images/unity/nuget/vs-7.png">
 
 ### Install
-Click "Install"
-
-### Accept
-Accept the license terms
+Click "Install" and accept the license terms
 
 <img src="images/unity/nuget/vs-8.png">
 
