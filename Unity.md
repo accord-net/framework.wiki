@@ -165,6 +165,6 @@ The framework libraries should have been installed under the Assets folder and c
 Note: In case one of the libraries you selected has installed SharpZipLib, you might want to delete the net11, SL3 and SL4 versions of this library and leave only the net20 version. Otherwise, Unity will complain saying that multiple versions of a library are being referenced in the project.
 
 
-# Install the framework by downloading a sample application
+# Download a sample application
 
 A [sample application with an example Unity project can be downloaded from here]().
