@@ -2,7 +2,6 @@
 1. [Accord.NET Framework](https://github.com/accord-net/framework/wiki)
 1. [Getting started](Getting-started)
     - [Unity](Unity)
-    - [Linux](Linux)
 1. [Published books](Published-books)
 1. [How to use](How-to-use)
     - [Mathematics](Mathematics)
@@ -16,6 +15,7 @@
     - [Audio](Audio)
     - [Vision](Vision)
 1. [Sample applications](Sample-applications)
+    - [Linux](Linux)
 
 Help improve this wiki! Those pages can be edited by anyone that would like to contribute examples and documentation to the framework.
 
