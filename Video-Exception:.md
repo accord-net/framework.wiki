@@ -3,8 +3,9 @@ i am using `VideoFileWrite `in my code and produce an avi file by it and write v
 ![VideoException: Error wile encoding video frame](https://pasteboard.co/GOLHEYT.png)
 
 i am using a backgroundWorker. this is my code
-`
-private void Bkw_DoWork(object sender, DoWorkEventArgs e)
+
+
+`private void Bkw_DoWork(object sender, DoWorkEventArgs e)
         {    try
                 {
                 vfile.Open("test.avi", (int)SystemParameters.PrimaryScreenWidth, (int)SystemParameters.PrimaryScreenHeight, 15, VideoCodec.MPEG4, 3000000);
