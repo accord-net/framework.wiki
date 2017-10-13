@@ -1,6 +1,6 @@
 i am using `VideoFileWrite `in my code and produce an avi file by it and write video frames with `WriteVideoFrame `method. when i use WriteVideoFrame(Bitmap,RimeSpan) overload it raise this exception
 
-![VideoException: Error wile encoding video frame](https://pasteboard.co/GOLHEYT.png)
+![VideoException: Error wile encoding video frame](http://i68.tinypic.com/s2cdxg.png)
 
 i am using a backgroundWorker. this is my code
 
