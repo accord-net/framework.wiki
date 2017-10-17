@@ -1,6 +1,6 @@
 # Probability distributions
 
-> Note: For a cool example of the probability distributions in action, please see [The Statistics Workbench article](http://www.codeproject.com/Articles/835786/Statistics-Workbench) at CodeProject.
+> Note: For a cool example showing the probability distributions in action, please see [The Statistics Workbench article](http://www.codeproject.com/Articles/835786/Statistics-Workbench) at CodeProject.
 
 ## Basic usage
 
