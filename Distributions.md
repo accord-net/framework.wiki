@@ -375,7 +375,7 @@ class RademacherDistribution : UnivariateDiscreteDistribution
         throw new NotImplementedException();
     }
 }
-```csharp
+```
 
 Now, all we have to do is to fill those missing fields:
 
