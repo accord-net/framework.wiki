@@ -4,13 +4,13 @@ The framework [offers **about 171 different image filters**](http://accord-frame
 
 To use those filters in your application, start by importing the Accord.Imaging.Filters namespace at the top of your source code:
 
-```
+```csharp
 using Accord.Imaging.Filters;
 ```
 
 Then, you can also start by experimenting them on one of the basic test images that come with the framework
 
-```
+```csharp
 using System;
 using System.Drawing;
 
@@ -20,22 +20,21 @@ using Accord.DataSets;
 					
 public class Program
 {
-	public static void Main()
-	{
-		TestImages t = new TestImages();
-		Bitmap baboon = t.GetImage("baboon.bmp");
+    public static void Main()
+    {
+        TestImages t = new TestImages();
+        Bitmap baboon = t.GetImage("baboon.bmp");
 		
-		// We can create a new Gaussian Blur:
-		GaussianBlur blur = new GaussianBlur();
-		
-		// Now we can either apply it to the image, creating a
-		// new resulting image to hold the output of the filter:
-		Bitmap result = blur.Apply(baboon);
-		
-		// Or we can apply the operation in place,
-		// overwriting the original image:
-		blur.ApplyInPlace(baboon);
-		
-	}
+        // We can create a new Gaussian Blur:
+        GaussianBlur blur = new GaussianBlur();
+        
+        // Now we can either apply it to the image, creating a
+        // new resulting image to hold the output of the filter:
+        Bitmap result = blur.Apply(baboon);
+        
+        // Or we can apply the operation in place,
+        // overwriting the original image:
+        blur.ApplyInPlace(baboon);
+    }
 }
 ```
