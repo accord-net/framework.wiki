@@ -4,7 +4,7 @@
 
 If you plan to load data into your application (which is most likely the case), then you should consider adding a reference to the Accord.IO library into your project. This library provides data readers for formats like Excel, comma-separated values, matlab matrix files, LibSVM and LibLinear's data formats, and others. If you are interested in loading sounds into your application, consider adding a reference to the [Accord.Audio.Formats library](http://accord-framework.net/docs/html/N_Accord_Audio_Formats.htm).
 
-Alternatively, if you would like to test your algorithms against some well known datasets or data collections, you can also include a reference to the Accord.DataSets library into your project. This library provides classes that can automatically download popular data collections from the web and convert them into formats used across the framework. For example, using dataset classes, you can effortlessly obtain the Free Spoken Digits Dataset, the Iris dataset, the Pendigits dataset, [MNIST](http://accord-framework.net/docs/html/T_Accord_DataSets_MNIST.htm), and [many others](DataSets).
+Alternatively, if you would like to test your algorithms against some well known datasets or data collections, you can also include a reference to the Accord.DataSets library into your project. This library provides classes that can automatically download popular data collections from the web and convert them into formats used across the framework. For example, using dataset classes, you can effortlessly obtain the Free Spoken Digits Dataset, the [Iris dataset](https://accord-framework.net/docs/html/T_Accord_DataSets_Iris.htm), the [Pendigits dataset](http://accord-framework.net/docs/html/T_Accord_DataSets_Pendigits.htm), [MNIST](http://accord-framework.net/docs/html/T_Accord_DataSets_MNIST.htm), and [many others](DataSets).
 
 ### Tables
 
@@ -57,9 +57,15 @@ double[,] c = Matrix.Parse(str, CSharpMatrixFormatProvider.InvariantCulture);
 
 Images can be loaded in the standard .NET Framework way. However, one might be interested into converting images from matrices and vice-versa; in this case, the classes in the [Accord.Imaging.Converters namespace](http://accord-framework.net/docs/html/N_Accord_Imaging_Converters.htm). 
 
+Otherwise, if you would like to apply image processing filters to standard images such as [Lena Söderberg's picture](https://en.wikipedia.org/wiki/Lenna), you can use the [TestImages dataset](http://accord-framework.net/docs/html/T_Accord_DataSets_TestImages.htm).
+
 ### Sounds
 
-Sounds can be loaded from files or recorded on-the-fly using a capture device.
+Sounds can be loaded from files or recorded on-the-fly using a capture device. For examples on how to record audio on-the-fly, please refer to the [audio recording](https://github.com/accord-net/framework/wiki/Sample-applications#wave-recorder), [beat detection](https://github.com/accord-net/framework/wiki/Sample-applications#audio-beat-detector) and [FFT sample applications](https://github.com/accord-net/framework/wiki/Sample-applications#spectrum-analyzer-fourier). 
+
+If you are looking into a quick way to load audio samples into your application, please refer to the Signal.FromFile method.
+
+If you would like to use an audio database in your machine learning applications, please see the FreeSpokenDigitsDataset documentation page.
 
 ### Video
 
