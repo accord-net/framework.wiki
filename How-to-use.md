@@ -16,9 +16,13 @@ DataTable table = new ExcelReader("worksheet.xlsx").GetWorksheet("Sheet1");
 ```
 
 In order to convert a DataTable to a framework matrix, we can use
-
 ```csharp
 double[,] matrix = table.ToMatrix();
+```
+
+If you would like to convert a DataTable to a jagged array, we can use
+```csharp
+double[][] jagged = table.ToJagged();
 ```
 
 <sub>**Note:** If you plan to read files from the latest versions of Microsoft Excel in .xls or .xlsx formats, please be sure to have the [Microsoft Access Database Engine 2010 Redistributable, available here](http://www.microsoft.com/en-us/download/details.aspx?id=13255). In order to use ACE in both 32-bit and 64-bit applications, you need to install both redistributables from the Microsoft website. To install them both, you need to use the /passive command line switch to prevent the installation from failing once it detects another component version already installed. After downloading the executables, run the following two commands:
@@ -147,6 +151,52 @@ double[][] standard = Accord.Statistics.Tools.Standardize(inputs);
 ```
 
 ## Learning from input and output pairs
+
+The framework adopts an interface similar to Python's Scikit-learn package. If you would like to learn a new classifier or regression model that is able to map a set of given inputs to a set of corresponding outputs, you can first identify the algorithm that you would like to use ([SVMs are a good initial choice](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm)), create it:
+
+```csharp
+// As an example, we will try to learn a decision machine 
+// that can replicate the "exclusive-or" logical function:
+
+double[][] inputs =
+{
+    new double[] { 0, 0 }, // the XOR function takes two booleans
+    new double[] { 0, 1 }, // and computes their exclusive or: the
+    new double[] { 1, 0 }, // output is true only if the two booleans
+    new double[] { 1, 1 }  // are different
+};
+
+int[] xor = // this is the output of the xor function
+{
+    0, // 0 xor 0 = 0 (inputs are equal)
+    1, // 0 xor 1 = 1 (inputs are different)
+    1, // 1 xor 0 = 1 (inputs are different)
+    0, // 1 xor 1 = 0 (inputs are equal)
+};
+
+// Now, we can create the sequential minimal optimization teacher
+var learn = new SequentialMinimalOptimization<Gaussian>()
+{
+    UseComplexityHeuristic = true,
+    UseKernelEstimation = true
+};
+```
+
+And then you will be able to call the universal .Learn() method which is common for all learning algorithms:
+```csharp
+// And then we can obtain a trained SVM by calling its Learn method
+SupportVectorMachine<Gaussian> svm = learn.Learn(inputs, xor);
+```
+
+The .Learn() method will use the learning algorithm you have chosen to create a new machine learning model. In the case of [SequentialMinimalOptimization<Gaussian>](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_Learning_SequentialMinimalOptimization.htm), this will end up creating a new [SupportVectorMachine<Gaussian>](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_SupportVectorMachine_1.htm) object. The nice thing about the framework is that you do not even need to know about how a SVM works to be able to use it (although this would be highly advisable in case you would like to use it for something other than a toy example). All classification models in the framework implement the .Decide() method, which can be used to obtain class predictions for any new data you would like to present the model to:
+```
+// Finally, we can obtain the decisions predicted by the machine:
+bool[] prediction = svm.Decide(inputs);
+```
+
+Different models can predict different kinds of data. If you need to predict ```bool[]``` vectors, then Support Vector Machines should be your first choice. If you need to predict ```int[]``` class labels, then you are invited to take a look at [multi-class](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) and [multi-label Support Vector Machines](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MultilabelSupportVectorMachine.htm).
+
+If you would like easier examples that you could just download to your computer, press F5 and see some classification problems being solved in action, please refer to the [Classsification (SVMs)](https://github.com/accord-net/framework/wiki/Sample-applications#classification-kernel-svms), [Classification (Naive Bayes)](https://github.com/accord-net/framework/wiki/Sample-applications#classification-naive-bayes), Classification (Decision Trees)[https://github.com/accord-net/framework/wiki/Sample-applications#classification-decision-trees], or [Handwriting Recognition with SVMs](https://github.com/accord-net/framework/wiki/Sample-applications#handwriting-multi-class-svm) sample applications to get up and running in no time.
 
 ## Finding similarity groups in data
 
