@@ -198,11 +198,35 @@ Different models can predict different kinds of data. If you need to predict ```
 
 If you would like easier examples that you could just download to your computer, press F5 and see some classification problems being solved in action, please refer to the [Classsification (SVMs)](https://github.com/accord-net/framework/wiki/Sample-applications#classification-kernel-svms), [Classification (Naive Bayes)](https://github.com/accord-net/framework/wiki/Sample-applications#classification-naive-bayes), Classification (Decision Trees)[https://github.com/accord-net/framework/wiki/Sample-applications#classification-decision-trees], or [Handwriting Recognition with SVMs](https://github.com/accord-net/framework/wiki/Sample-applications#handwriting-multi-class-svm) sample applications to get up and running in no time.
 
+More examples for classification problems are also given in the [Classification page here in the wiki](https://github.com/accord-net/framework/wiki/Classification).
+
 ## Finding similarity groups in data
 
-## Visualizing your results
+Let's say that you would like to separate your data into different groups. It looks like you are trying to build a classifier for your data, except that you do not really know in advance the real class labels for each of the data groups you are trying to identify. In those cases, we need to use a machine learning algorithm that is able to learn the different classes for the data in an unsupervised manner, i.e. without being told which classes or features it should look for.
+
+Unsupervised classification algorithms are also known as [clustering algorithms](https://github.com/accord-net/framework/wiki/Clustering). Clustering algorithms receive input data from your classification problem, but try to make as few as possible assumptions about its expected output. If you know in advance how many data groups should be present in your data, you might want to take a look at clustering algorithms such as [K-Means](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm), K-Medoids or [Binary-Split](http://accord-framework.net/docs/html/T_Accord_MachineLearning_BinarySplit.htm) clustering algorithms:
+
+```csharp
+```
+
+In situations where you do not know in advance how many classes should be expected from your data, but you have some idea about how spread your data clusters should be, then you might want to take a look at the [MeanShift class](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm):
+
+```csharp
+```
+
+For more details and examples for clustering algorithms, please see the [Clustering page at this wiki](Clustering).
+
+## Measuring performance and visualizing your results
+
+Once you have learned your model using the .Learn() method and obtained its predictions for your input data using the .Decide() method, you might want to be able to check how far those predictions were from the values you were expecting. For supervised classification algorithms such as SVMs, NaiveBayes or DecisionTrees, you can use 
+
+```csharp
+```
+
+
 
 ### Chart controls
+
 ### Data-binding
 
 Some framework objects can be data-bound to WPF or Windows Forms controls. Examples are all the statistical analysis classes ([PCA](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_PrincipalComponentAnalysis.htm), [LDA](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm), [PLS](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_PartialLeastSquaresAnalysis.htm), [KPCA](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelPrincipalComponentAnalysis.htm), ...), statistical distributions and hypothesis tests.
