@@ -4,6 +4,8 @@
 
 If you plan to load data into your application (which is most likely the case), then you should consider adding a reference to the Accord.IO library into your project. This library provides data readers for formats like Excel, comma-separated values, matlab matrix files, LibSVM and LibLinear's data formats, and others. If you are interested in loading sounds into your application, consider adding a reference to the [Accord.Audio.Formats library](http://accord-framework.net/docs/html/N_Accord_Audio_Formats.htm).
 
+Alternatively, if you would like to test your algorithms against some well known datasets or data collections, you can also include a reference to the Accord.DataSets library into your project. This library provides classes that can automatically download popular data collections from the web and convert them into formats used across the framework. For example, using dataset classes, you can effortlessly obtain the Free Spoken Digits Dataset, the Iris dataset, the Pendigits dataset, [MNIST](http://accord-framework.net/docs/html/T_Accord_DataSets_MNIST.htm), and [many others](DataSets).
+
 ### Tables
 
 #### Excel and Excel compatible files (such as .csv)
