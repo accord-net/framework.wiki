@@ -31,6 +31,7 @@ Table of Contents
     * [Blobs detection](#blobs-detection)
     * [Wavelets](#wavelets)
   * [Machine Learning](#machine-learning)
+    * [Animat (QLearning and Sarsa)](#animat-qlearning-and-sarsa)
     * [RANdom SAmple Consensus (RANSAC)](#random-sample-consensus-ransac)
     * [Gestures (Dynamic Time Warping SVMs](#gestures-dynamic-time-warping-svms)
     * [Handwriting (Multi-class SVM)](#handwriting-multi-class-svm)
@@ -328,7 +329,7 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 # Machine Learning
 
-## Animat
+## Animat (QLearning and Sarsa)
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpbSe_qoOpLIc5pOA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Animat)
