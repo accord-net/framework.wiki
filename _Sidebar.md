@@ -14,6 +14,7 @@
     - [Kernel Methods](Kernel-Methods)
     - [Imaging](Imaging)
     - [Audio](Audio)
+    - [Video](Video)
     - [Vision](Vision)
 1. [Sample applications](Sample-applications)
     - [Linux](Linux)
