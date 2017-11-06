@@ -7,7 +7,7 @@
     - [DataSets](DataSets)
     - [Mathematics](Mathematics)
     - [Classification](Classification)
-      - [Linear Support Vector Machines](Linear-Support-Vector-Machines)
+      - [Linear SVMs](Linear-Support-Vector-Machines)
     - [Regression](Regression)
     - [Clustering](Clustering)
     - [Distributions](Distributions)
