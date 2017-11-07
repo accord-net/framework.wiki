@@ -335,7 +335,7 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Animat)
 
 
-## Gestures (Dynamic Time Warp SVMs)
+## Gestures (Dynamic Time Warping SVMs)
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpUUjqMWq_kisGHDQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Gestures%20(SVMs))
