@@ -33,7 +33,7 @@ Table of Contents
   * [Machine Learning](#machine-learning)
     * [Animat (QLearning and Sarsa)](#animat-qlearning-and-sarsa)
     * [RANdom SAmple Consensus (RANSAC)](#random-sample-consensus-ransac)
-    * [Gestures (Dynamic Time Warping SVMs](#gestures-dynamic-time-warping-svms)
+    * [Gestures (Dynamic Time Warping SVMs)](#gestures-dynamic-time-warping-svms)
     * [Handwriting (Multi-class SVM)](#handwriting-multi-class-svm)
     * [Classification (Kernel SVMs)](#classification-kernel-svms)
     * [Classification (Naive Bayes)](#classification-naive-bayes)
