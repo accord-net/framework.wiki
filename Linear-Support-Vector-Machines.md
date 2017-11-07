@@ -2,7 +2,7 @@
 
 Besides the name, linear machines can be learned with or without the use of kernels. If the problem is known to be non-linearly separable, you can still use any kernel that implements the [ITransform interface](http://accord-framework.net/docs/html/T_Accord_Statistics_Kernels_ITransform.htm) to explictly transform input points into a kernel space and perform linear classification in this extended space.
 
- - Download a [sample project](https://1drv.ms/u/s!AoiTwBxoR4OAoLJ_L2gLDBH69bX25w) containing most of the source code below.
+ - Download a [sample project](https://1drv.ms/u/s!AoiTwBxoR4OAoJorH9CqfLrsVK-xiw) containing most of the source code below.
 
 ## Learning without kernels
 
