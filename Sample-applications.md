@@ -208,24 +208,24 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 ## Corners detection (FAST)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYPZ_SZwtthvUuWJQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(FAST))
 
 The FAST sample application demonstrates how to perform corners detection using the [FAST corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastCornersDetector.htm). As the name implies, the FAST  detector is one of the fastest corners detectors available.
 
-[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpp_11UjzJ3EgA1cw)<br /><sub>Corner point detection with the FAST algorithm.</sub>
+[![Corner point detection with the FAST algorithm](http://accord-framework.net/images/samples/accord-imaging-fast.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYPZ_SZwtthvUuWJQ)<br /><sub>Corner point detection with the FAST algorithm.</sub>
 
 The current code is based on the excellent [Edward Rosten's implementation](http://www.edwardrosten.com/work/fast.html), and is dual licensed under the [permissive BSD license](http://en.wikipedia.org/wiki/BSD_licenses).
 
 
 ## Corners detection (Harris)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpmkbeIyRlSbCQzUQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYRL8WyStfgPHKCYA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(Harris))
 
 The Harris sample application demonstrates how to perform corners detection using the [Harris algorithm](http://crsouza.blogspot.com/2010/05/harris-corners-detector-in-c.html).
 
-[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpmkbeIyRlSbCQzUQ)<br /><sub>Corner point detection with the Harris algorithm.</sub>
+[![Corner point detection with the Harris algorithm](http://accord-framework.net/images/samples/accord-imaging-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYRL8WyStfgPHKCYA)<br /><sub>Corner point detection with the Harris algorithm.</sub>
 
 The current implementation supports both [Harris and Nobel corner measures](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornerMeasure.htm). Harris can be enabled by checking the checkbox next to the ''k'' parameter, which is only needed for Harris. The Nobel measure does not require setting any parameters.
 
@@ -234,14 +234,26 @@ A suitable choice for the threshold parameter when using Harris measure may rang
 
 ## Corners detection (SURF)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYS8yRj1iR09cKiMg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Corners%20(SURF))
 
 The SURF sample application shows how to use the [Speeded-Up Robust Features (SURF) Detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm).
 
-[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpnyjkiwdoHQiZorw)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
+[![Interest point detection with the SURF algorithm](http://accord-framework.net/images/samples/accord-imaging-surf.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYS8yRj1iR09cKiMg)<br /><sub>Interest point detection and description with the SURF algorithm.</sub>
 
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
+
+
+## Blobs
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Detection%20(Blobs))
+
+The Detection (blobs) sample application shows how to use the [BlobCounter](http://accord-framework.net/docs/html/T_Accord_Imaging_BlobCounter.htm), [Blob](http://accord-framework.net/docs/html/T_Accord_Imaging_Blob.htm) and [GrahamConvexHull classes](http://accord-framework.net/docs/html/T_Accord_Math_Geometry_GrahamConvexHull.htm) to obtain the shapes of different objects in an input image.
+
+[![Blobs identification with the BlobCounter class](http://accord-framework.net/images/samples/accord-imaging-blobs.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA)<br /><sub>Object shape detection through blob identification.</sub>
+
+
 
 
 ## Image filters
