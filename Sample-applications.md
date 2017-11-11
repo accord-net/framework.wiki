@@ -140,7 +140,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Robot%20(Inference))
 
-[![Robot navigation - inference](http://accord-framework.net/images/samples/robot-inference.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw)<br /><sub>Robot navigation using Fuzzy logic sample application.</sub>
+[![Robot navigation - inference](http://accord-framework.net/images/samples/accord-fuzzy-inference.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw)<br /><sub>Robot navigation using Fuzzy logic sample application.</sub>
 
 
 ## Sets (Fuzzy, Linguistic)
@@ -148,7 +148,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
 
-[![Fuzzy sets sample application](http://accord-framework.net/images/samples/sets-fuzzy.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)<br /><sub>Fuzzy logic sample application.</sub>
+[![Fuzzy sets sample application](http://accord-framework.net/images/samples/accord-fuzzy-sets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)<br /><sub>Fuzzy logic sample application.</sub>
 
 
 
