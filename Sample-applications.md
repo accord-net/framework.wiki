@@ -244,34 +244,30 @@ The SURF sample application shows how to use the [Speeded-Up Robust Features (SU
 The current implementation is based on the excellent [OpenSURF library](http://www.chrisevansdev.com/computer-vision-opensurf.html) by Christopher Evans. The framework version, however, comes with further performance optimizations.
 
 
-## Blobs
+## Blobs detection
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA)
- * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Detection%20(Blobs))
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Blobs))
+
 
 The Detection (blobs) sample application shows how to use the [BlobCounter](http://accord-framework.net/docs/html/T_Accord_Imaging_BlobCounter.htm), [Blob](http://accord-framework.net/docs/html/T_Accord_Imaging_Blob.htm) and [GrahamConvexHull classes](http://accord-framework.net/docs/html/T_Accord_Math_Geometry_GrahamConvexHull.htm) to obtain the shapes of different objects in an input image.
 
 [![Blobs identification with the BlobCounter class](http://accord-framework.net/images/samples/accord-imaging-blobs.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA)<br /><sub>Object shape detection through blob identification.</sub>
 
 
+## Shape detection
 
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Shape))
+
+The Detection (shapes) sample application shows how to use the [SimpleShapeChecker](http://accord-framework.net/docs/html/T_Accord_Math_Geometry_SimpleShapeChecker.htm) to obtain the shapes of different objects in an input image.
+
+[![Shape identification with the SimpleShapeChecker class](http://accord-framework.net/images/samples/accord-imaging-shapes.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw)<br /><sub>Object shape detection through blob identification.</sub>
 
 ## Image filters
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpjar2w9mIqMWuPLQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Filters%20(Images))
-
-
-## Blobs detection
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpix-CIP0_Hhm4-1Q)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Blobs))
-
-
-## Shape detection
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIphckzMo771itfytg)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Detection%20(Shape))
 
 
 ## Image stitching (FREAK)
