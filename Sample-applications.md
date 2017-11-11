@@ -165,12 +165,18 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 # Genetics
 
 ## Genetic Programming
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIprxvzALH92Dej8Wg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYJ2jSXDKvzvxcMgQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Genetic%20Programming)
 
+[![Genetic programming sample application](http://accord-framework.net/images/samples/accord-genetic-programming.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYJ2jSXDKvzvxcMgQ)<br /><sub>Genetic programming sample application.</sub>
+
+
+
 ## Traveling Salesman (GP)
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpqpSLWgcM1hbPQiQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYOGK89tt0lBJn55g)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Travelling%20Salesman%20(GP))
+
+[![Genetic programming sample application](http://accord-framework.net/images/samples/accord-genetic-traveling-salesman.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYOGK89tt0lBJn55g)<br /><sub>Genetic programming sample application.</sub>
 
 
 
@@ -187,7 +193,7 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
 
 ## Classification (Bag-of-Words and SVM)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/MachineLearning/Clustering%20(K-Means))
 
 Shows how to perform image classification using the [Bag-of-Visual-Words (BoW)](http://accord-framework.net/docs/html/T_Accord_Imaging_BagOfVisualWords.htm) model
@@ -195,9 +201,9 @@ with [SURF features](http://accord-framework.net/docs/html/T_Accord_Imaging_Spee
 
 The BoW model is used to transform the many SURF feature points in a image in a single, fixed-length feature vector. The feature vector is then used to train [Support Vector Machines (SVMs)](http://accord-framework.net/docs/html/T_Accord_MachineLearning_VectorMachines_MulticlassSupportVectorMachine.htm) using a [variety of kernels](http://accord-framework.net/docs/html/N_Accord_Statistics_Kernels.htm).
 
-[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)<br /><sub>Image classification sample application.</sub>
+[![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)<br /><sub>Image classification sample application.</sub>
 
-[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpxnFxH1cgchVzlLw)<br /><sub>SURF features extracted from one of the images.</sub>
+[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)]https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)<br /><sub>SURF features extracted from one of the images.</sub>
 
 
 ## Corners detection (FAST)
