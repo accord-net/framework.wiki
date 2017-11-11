@@ -269,6 +269,10 @@ The Detection (shapes) sample application shows how to use the [SimpleShapeCheck
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpjar2w9mIqMWuPLQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Filters%20(Images))
 
+The image filters sample application shows how to use the [more than 80 image filters currently available at Accord.Imaging.Fitlers](http://accord-framework.net/docs/html/N_Accord_Imaging_Filters.htm).
+
+[![Image filtering with the Accord.Imaging.Filters namespace](http://accord-framework.net/images/samples/accord-imaging-filters.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYWzQs0dNEq1OOgiA)<br /><sub>Image filter applications.</sub>
+
 
 ## Image stitching (FREAK)
 
