@@ -96,32 +96,32 @@ Table of Contents
 
 ## Audio beat detector
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpwEGlc0iEYsruBdA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYKFq5bbVUucFUBiQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Beat%20detection)
 
 A simple beat detector that listens to an input device and tries to detect peaks in the audio signal. It is a statistics-based beat detector in the sense it searches local energy peaks which may contain a beat.
 
-[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpwEGlc0iEYsruBdA)<br /><sub>Audio beat detector and metronome.</sub>
+[![Audio beat detector and metronome sample application](http://accord-framework.net/images/samples/accord-audio-tempodetector.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYKFq5bbVUucFUBiQ)<br /><sub>Audio beat detector and metronome.</sub>
 
 
 ## Spectrum analyzer (Fourier)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpvCox6wMbMEr74AQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYMo_t0DVpY-1tOHw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Fourier%20(FFT))
 
 The Fourier sample application shows how to capture sounds from a capture device (such as a microphone jack) using the Accord.NET Framework. The signal can be analyzed, processed and transformed using the framework's Fourier and Hilbert transform functions.
 
-[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpvCox6wMbMEr74AQ)<br /><sub>Fourier spectrum analyzer sample application</sub>
+[![Fourier spectrum analyzer sample application](http://accord-framework.net/images/samples/accord-audio-fourier.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYMo_t0DVpY-1tOHw)<br /><sub>Fourier spectrum analyzer sample application</sub>
 
 
 ## Wave Recorder
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpuWyjcjxayuIR5jg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYNxBPIMWUIoi2NoA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Audio/Recorder)
 
 The Wave Recorder sample application demonstrates how to use the [IAudioOutput](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioOutput.htm) and [IAudioSource](http://accord-framework.net/docs/html/T_Accord_Audio_IAudioSource.htm) interfaces to capture and output sound. This is just a sample application, however. The intent of the framework is not to allow building of audio players, but to support the use of audio signals in machine learning and statistics experiments.
 
-[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpuWyjcjxayuIR5jg)<br /><sub>Wave recorder sample application.</sub>
+[![Wave recorder sample application](http://accord-framework.net/images/samples/accord-audio-recording.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYNxBPIMWUIoi2NoA)<br /><sub>Wave recorder sample application.</sub>
 
 
 
