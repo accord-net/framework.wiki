@@ -60,7 +60,7 @@ With a quick eye inspection, it is possible to see that the first output variabl
 first input variable. The second output variable y2 is always the triple of the first input variable. The other
 input variables are unused. Nevertheless, we will fit a multivariate regression model and confirm the validity
 of our impressions:
-```
+```csharp
 // Use Ordinary Least Squares to create the regression
 OrdinaryLeastSquares ols = new OrdinaryLeastSquares();
 
@@ -148,7 +148,7 @@ bool[] output = // Whether each patient had lung cancer or not
 ```
 
 To verify this hypothesis, we are going to create a logistic regression model for those two inputs (age and smoking), learned using a method called "Iteratively Reweighted Least Squares":
-```
+```csharp
 // Create a new Iterative Reweighted Least Squares algorithm
 var learner = new IterativeReweightedLeastSquares<LogisticRegression>()
 {
