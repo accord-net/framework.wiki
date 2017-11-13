@@ -264,9 +264,10 @@ The Detection (shapes) sample application shows how to use the [SimpleShapeCheck
 
 [![Shape identification with the SimpleShapeChecker class](http://accord-framework.net/images/samples/accord-imaging-shapes.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw)<br /><sub>Object shape detection through blob identification.</sub>
 
+
 ## Image filters
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpjar2w9mIqMWuPLQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYWzQs0dNEq1OOgiA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Filters%20(Images))
 
 The image filters sample application shows how to use the [more than 80 image filters currently available at Accord.Imaging.Fitlers](http://accord-framework.net/docs/html/N_Accord_Imaging_Filters.htm).
@@ -274,31 +275,43 @@ The image filters sample application shows how to use the [more than 80 image fi
 [![Image filtering with the Accord.Imaging.Filters namespace](http://accord-framework.net/images/samples/accord-imaging-filters.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYWzQs0dNEq1OOgiA)<br /><sub>Image filter applications.</sub>
 
 
+## Hough Transform
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYUZRXpxMoLzoYaDQ)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Hough%20Transform)
+
+
+## Image Viewer
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYV-_drfQWUgjJjcA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Image%20Viewer)
+
+
 ## Image stitching (FREAK)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIplmqlQschSgTrxvA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(FREAK))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [FREAK feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_FastRetinaKeypointDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIplmqlQschSgTrxvA)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
+[![Image stitching using the FREAK feature detection and extraction algorithm.](http://accord-framework.net/images/samples/accord-imaging-panorama-freak.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)<br /><sub>Image stitching using the FREAK feature detection and extraction algorithm.</sub>
 
 
 ## Image stitching (Harris)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpkYdCcH7Zclw9fZQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYaZiAQJhWuOWPDqw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(Harris))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [Harris corners detector](http://accord-framework.net/docs/html/T_Accord_Imaging_HarrisCornersDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [correlation window matching](http://accord-framework.net/docs/html/T_Accord_Imaging_CorrelationMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
 
-[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpkYdCcH7Zclw9fZQ)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
+[![Image stitching using Harris corners detection and correlation matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-harris.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYaZiAQJhWuOWPDqw)<br /><sub>Image stitching using Harris corners detection and correlation matching.</sub>
 
 For more details about the method, please be sure to read the accompanying article on how to perform [automatic image stitching by interest point matching in C#](http://www.codeproject.com/Articles/95453/Automatic-Image-Stitching-with-Accord-NET).
 
 
 ## Image stitching (SURF)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpozWUHmUDHoYCnAg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYeOA4wERsoD_TJDA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Panorama%20(SURF))
 
 Demonstrates how to perform automatic image stitching by interest point matching. The actual stitching uses many parts of the framework, such as the [SURF feature detector](http://accord-framework.net/docs/html/T_Accord_Imaging_SpeededUpRobustFeaturesDetector.htm), [RANSAC](http://accord-framework.net/docs/html/T_Accord_Imaging_RansacHomographyEstimator.htm), [k-nearest neighbor matching](http://accord-framework.net/docs/html/T_Accord_Imaging_KNearestNeighborMatching.htm), homography estimation and [linear gradient image blending](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_Blend.htm).
@@ -306,41 +319,31 @@ Demonstrates how to perform automatic image stitching by interest point matching
 [![Image stitching using SURF features and k-nearest neighbor matching.](http://accord-framework.net/images/samples/accord-imaging-panorama-surf.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpozWUHmUDHoYCnAg)<br /><sub>Image stitching using SURF features and k-nearest neighbor matching.</sub>
 
 
-## Hough Transform
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpe-4w_YVPp04FteQ)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Hough%20Transform)
-
-
-## Image Viewer
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpfCcaY7_oW90Zfew)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Image%20Viewer)
 
 
 ## Pose Estimation (POSIT)
 
- * Download the [application](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Pose%20Estimation%20(POSIT))
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYZrgyLbdkUICMCiA)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Pose%20Estimation%20(POSIT))
 
 
 ## Texture
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpdHpvzKXBPpHkppA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYXyZHJgICUyXtxxA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
 
 
 ## Wavelets
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpcQd2KsU_kEHvBCw)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYcGucTvgABcA_tOQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Imaging/Wavelets)
 
 The Wavelet sample application shows how to use the [Wavelet transform filter](http://accord-framework.net/docs/html/T_Accord_Imaging_Filters_WaveletTransform.htm) to process images using [wavelet transforms](http://accord-framework.net/docs/html/N_Accord_Math_Wavelets.htm) such as the [Haar](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_Haar.htm) and [CDF9/7](http://accord-framework.net/docs/html/T_Accord_Math_Wavelets_CDF97.htm).
 
-[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpcQd2KsU_kEHvBCw)<br /><sub>Wavelets sample application.</sub>
+[![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYcGucTvgABcA_tOQ)<br /><sub>Wavelets sample application.</sub>
 
 
-
+[//]: #  stopped updating applications here
 
 
 
