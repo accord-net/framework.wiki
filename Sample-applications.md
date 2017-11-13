@@ -342,8 +342,9 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
 
 [![Wavelets sample application.](http://accord-framework.net/images/samples/accord-imaging-wavelets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYcGucTvgABcA_tOQ)<br /><sub>Wavelets sample application.</sub>
 
-
-[//]: #  stopped updating applications here
+<!---
+stopped updating applications here
+--->
 
 
 
