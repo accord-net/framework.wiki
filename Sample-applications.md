@@ -71,7 +71,8 @@ Table of Contents
     * [Receiver Operating Characteristic (ROC) Curves](#receiver-operating-characteristic-roc-curves)
     * [Cox's Proportional Hazards](#coxs-proportional-hazards)
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
-    * [Filters](#filters)
+    * [Filters](#filters-tables)
+    * [Statistics Workbench](#statistics-workbench-distributions)
   * [Vision](#vision)
     * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
     * [Face Tracking (Camshift)](#face-tracking-camshift)
@@ -607,51 +608,45 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
 
 
-<!---
-stopped updating applications here
---->
-
-
-
 
 
 # Statistics
 
 ## Handwriting recognition (KDA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Handwriting%20(KDA))
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
 
 <sub>Handwritten digits with KDA sample application</sub>
 
 
-## Filters
+## Filters (Tables)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo7nVCiTTRitjQSJg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY8AnTDcVBnLnLHag)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Filters)
 
 
 
 ## Hidden Markov Models
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo2dvu0C1eMDbE1ew)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZC3Mdrt-8qhaJPjw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Gestures%20(HMMs))
 
 Demonstrates how to use Hidden Markov Models (HMMs) and Accord.NET Markov Sequence
 Classifiers to recognize sequences of discrete observations.
 
-[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo2dvu0C1eMDbE1ew) 
+[![Hidden Markov Model sample application](http://accord-framework.net/images/samples/accord-statistics-sequences-(hmm).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZC3Mdrt-8qhaJPjw) 
 
 <sub>Hidden Markov Model sample application</sub>
 
 
 ## Kernel Discriminant Analysis (KDA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY2JM9JSWcFWbKSuQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(KDA))
 
 Sample application demonstrating how to use Kernel Discriminant Analysis (also known
@@ -660,14 +655,14 @@ non-linear transformation and classification. The sample datasets which can be u
 in the application are available under the Resources folder in the main directory
 of the application.
 
-[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA) 
+[![Kernel discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(kda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY2JM9JSWcFWbKSuQ) 
 
 <sub>Kernel discriminant analysis</sub>
 
 
 ## Kernel Principal Component Analysis (KPCA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpBD59akIefE9QWKQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY3QxDZK75Ar1pyyw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(KPCA))
 
 Sample application demonstrating how to use Kernel Principal Component Analysis
@@ -675,14 +670,14 @@ Sample application demonstrating how to use Kernel Principal Component Analysis
 datasets which can be used in the application are available under the Resources
 folder in the main directory of the application.
 
-[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpBD59akIefE9QWKQ) 
+[![Kernel principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY3QxDZK75Ar1pyyw) 
 
 <sub>Kernel principal component analysis</sub>
 
 
 ## Linear Discriminant Analysis (LDA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY4bHwbCFZtBgqr8w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(LDA))
 
 Sample application demonstrating how to use Linear Discriminant Analysis (also known
@@ -691,14 +686,14 @@ transformations and classification. The sample datasets which can be used in the
 application are available under the Resources folder in the main directory of the
 application
 
-[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpD1MIvPa4YXXxYjA) 
+[![Linear discriminant analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(lda).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY4bHwbCFZtBgqr8w) 
 
 <sub>Linear discriminant analysis</sub>
 
 
 ## Principal Component Analysis (PCA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpAqFuxMn9E680Q1w)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY5RUcwwxBk9HHPIA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to
@@ -706,99 +701,99 @@ perform linear transformations and dimensionality reduction. The sample datasets
 which can be used in the application are available under the Resources folder in
 the main directory of the application
 
-[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpAqFuxMn9E680Q1w) 
+[![Principal component analysis](http://accord-framework.net/images/samples/accord-statistics-analysis-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY5RUcwwxBk9HHPIA) 
 
 <sub>Principal component analysis</sub>
 
 
 ## Independent Component Analysis (ICA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo0zen0OS52t6VZRg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZFdMDabBvqidaOWA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(ICA))
 
 Sample application demonstrating how to use Independent Component Analysis (ICA)
 to perform blind source separation of audio signals. The audio is processed using
 the Accord.Audio modules of the framework.
 
-[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo0zen0OS52t6VZRg) 
+[![Independent component analysis for blind source separation](http://accord-framework.net/images/samples/accord-statistics-sound-demixing-(ica).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZFdMDabBvqidaOWA) 
 
 <sub>Independent component analysis for blind source separation</sub>
 
 
 ## Partial Least Squares (PLS)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo9B_g0WnmM1Dy-Ow)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY6rt-8QENIBU6KCw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Analysis%20(PLS))
 
 Demonstrates how to use Partial Least Squares to fit a (multiple and multivariate)
 linear regression model from high-dimensionality data.
 
-[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo9B_g0WnmM1Dy-Ow) 
+[![Partial Least Squares](http://accord-framework.net/images/samples/accord-statistics-analysis-(pls).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY6rt-8QENIBU6KCw) 
 
 <sub>Partial least squares analysis</sub>
 
 
 ## Linear and Logistic Regression Analysis
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo3Zr7CTgBZxMeOew)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZBWlEVmZcg_P2m4w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Regression%20(Linear%20and%20Logistic))
  
 Sample application for creating and fitting Logistic Regression models. Also fits
 a multiple linear regression model for comparison purposes, and performs chi-square
 tests and computes Wald's statistics for the logistic regression coefficients.
 
-[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo3Zr7CTgBZxMeOew)
+[![Linear and logistic regression](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZBWlEVmZcg_P2m4w)
 
 
 ## Multinomial Logistic Regression Analysis
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo-k_dyKreKfitnBA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY7BDojROGrVjk1Hg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Classification%20(MLR))
  
 Sample application demonstrating how to classify objects into different classes using Multinomial Logistic Regression Analsysis. Performs chi-square
 tests and computes Wald's statistics for the logistic regression coefficients.
 
-[![Multinomial Logistic Regression Analysis](http://accord-framework.net/images/samples/accord-statistics-classification-(mlr).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo-k_dyKreKfitnBA)
+[![Multinomial Logistic Regression Analysis](http://accord-framework.net/images/samples/accord-statistics-classification-(mlr).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY7BDojROGrVjk1Hg)
 
 
 ## Eigenfaces (PCA)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo8QeIcV_yKVz50lg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY-usYVLQU7pmVfPw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Eigenfaces%20(PCA))
 
 Sample application demonstrating how to use Principal Component Analysis (PCA) to perform image classification. The application implements the Eigenfaces technique to distinguish between depth images of human hands in different shapes.
 
-[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo8QeIcV_yKVz50lg) 
+[![Eigenfaces](http://accord-framework.net/images/samples/accord-statistics-eigenfaces-(pca).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY-usYVLQU7pmVfPw) 
 
 <sub>Principal component analysis</sub>
 
 
 ## Receiver Operating Characteristic (ROC) Curves
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo4w7LWgGFuWLFXtQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZA6LPMYBGyRFEUzQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Performance%20(ROC))
  
 Sample application demonstrating how to create and visualize Receiver-Operating
 Characteristic Curves from a given set of results from a test or a classification
 process.
 
-[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo4w7LWgGFuWLFXtQ)
+[![ROC curve](http://accord-framework.net/images/samples/accord-statistics-regression-(linear-and-logistic).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZA6LPMYBGyRFEUzQ)
 
 
 ## Cox's Proportional Hazards
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo1EOIUhF0_uCRc-g)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZHTVD5MBupWZTOJQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Survival%20(Cox))
  
 How to perform survival analysis using Cox's Proportional Hazards model for both
 regression and prediction of time-censured data.
 
-[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIo1EOIUhF0_uCRc-g)
+[![Cox Proportional Hazards](http://accord-framework.net/images/samples/accord-statistics-survival-(cox).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZHTVD5MBupWZTOJQ)
 
 
 ## Mouse Gesture Recognition
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIo57dNz5eQzeM4AGQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY9WJeA1E3rQt2ZyQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Gestures%20(HMMs))
  
 Learning and recognition of mouse gestures using hidden Markov model-based classifiers and Hidden Conditional Random Fields. Showcased in a series of CodeProject articles under the name *Sequence Classifiers in C#*.
@@ -808,9 +803,20 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 <sub>Mouse gesture recognition with hidden Markov models.</sub>
 
 
+## Statistics Workbench (distributions)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZGEYOPJNzLJ__7Kg)
+ * Browse the [source code](https://github.com/cesarsouza/statistics-workbench)
+ 
 
 
 
+
+
+
+<!---
+stopped updating applications here
+--->
 
 
 
