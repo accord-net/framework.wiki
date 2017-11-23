@@ -536,18 +536,6 @@ Demonstrates how to use Denavit-Hartenberg parameters and equations to model kin
 
 
 
-<!---
-stopped updating applications here
---->
-
-
-
-
-
-
-
-
-
 # Neuro
 
 ## Classification (Levenberg-Marquardt)
@@ -562,16 +550,17 @@ This sample application shows how to use the Levenberg-Marquardt learning algori
 
 ## Deep Belief Networks and Boltzmann Machines
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpZoz56fpb97UqfsA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYuaRhhbISY31Z6Og)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Deep%20Learning)
 
-This sample application shows how to learn Deep Neural Networks using Restricted Boltzmann Machines and the Contrastive-Divergence algorithm.
+This sample application shows how to learn Deep Belief Networks using Restricted Boltzmann Machines and the Contrastive-Divergence algorithm. However, please note that this approach has been deprecated in favor of learning Deep Neural Networks with ReLU and BatchNorm directly using SGD.
 
 [![Deep neural network learning](http://img.youtube.com/vi/m7dA86oyJvU/0.jpg)](http://www.youtube.com/watch?v=m7dA86oyJvU)<br /><sub>Deep neural network learning.</sub>
 
+
 ## Levenberg-Marquardt
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpHqB55pyeUZH_OHA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYyL_C8AtpjwMhbXQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Levenberg-Marquardt)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
@@ -579,33 +568,35 @@ Levenberg-Marquardt instead of Backpropagation. Includes solutions for approxima
 time-series prediction and the exclusive-or (XOR) problem using neural networks
 trained by Levenberg-Marquardt. For more information regarding the method of Levenberg-Marquardt, please take a look on [Neural Network Learning by the Leveberg-Marquardt Algorithm with Bayesian Regularization](http://crsouza.blogspot.com.br/2009/11/neural-network-learning-by-levenberg_18.html).
 
-[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpHqB55pyeUZH_OHA)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-levenberg-marquardt.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYyL_C8AtpjwMhbXQ)<br /><sub>Levenberg-Marquardt algorithm for Approximation, Time Series, and the XOR problems.</sub>
 
 
 ## Perceptron
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpGUyp8pqQKazlU6A)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYxh47LtrIpUkbLig)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Perceptron)
 
 
 ## Resilient Backpropagation (RProp)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpFF7261l5FUMBWcA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYzKcsLD6o-V5qqwg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Resilient-Backpropagation)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
 Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Levenberg-Marquardt.
 
-[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIpFF7261l5FUMBWcA)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
+[![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYzKcsLD6o-V5qqwg)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
+
 
 ## Self-Organizing Maps (SOM)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYvxqbVZrY5HEJoxA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY0mgCZXRaHUPY59Q)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Self-Organizing%20Maps%20(SOM))
+
 
 ## Traveling Salesman (SOM)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIpETnI8_iuqbXMJXA)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY15YtTWM71tovBGA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Travelling%20Salesman%20(SOM))
 
 
@@ -613,6 +604,12 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
 
 
+
+
+
+<!---
+stopped updating applications here
+--->
 
 
 
