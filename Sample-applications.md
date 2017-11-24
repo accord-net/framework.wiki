@@ -3,7 +3,6 @@ This page enlists the sample applications that come with the framework, includin
 Table of Contents
 =================
 
-  * [Table of Contents](#table-of-contents)
   * [Audio](#audio)
     * [Audio beat detector](#audio-beat-detector)
     * [Spectrum analyzer (Fourier)](#spectrum-analyzer-fourier)
@@ -73,6 +72,8 @@ Table of Contents
     * [Mouse Gesture Recognition](#mouse-gesture-recognition)
     * [Filters](#filters-tables)
     * [Statistics Workbench](#statistics-workbench-distributions)
+  * [Unity](#unity)
+    * [Unity sample application](#unity-sample-application)
   * [Vision](#vision)
     * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
     * [Face Tracking (Camshift)](#face-tracking-camshift)
@@ -812,13 +813,55 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 
 
 
+# Unity
+
+## Unity sample application
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZdMKENtO648ET0UQ)
+ * Browse the source code
 
 
-<!---
-stopped updating applications here
---->
 
 
+# Video
+
+## Kinect Capture (v1)
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
+
+## Snapshot Maker
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZTvxn2yVLHTlSQ3w)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Snapshot%20Maker)
+
+## Two Cameras
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZSb4uR7x00i7dLdw)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Two%20Cameras)
+
+## Video Player
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZUPSWSBw_HJLysKg)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Video%20Player)
+
+## Ximea Sample
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZVUPrHXn1t0NT56A)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Ximea%20Sample)
+
+## Screencast Capture Lite
+
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZeCwJebrNetImPtw)
+ * Go to the [project's website](http://cesarsouza.github.io/screencast-capture/).
+
+Screencast Capture Lite is a tool for recording the desktop screen and saving it
+to a video file, preserving quality as much as possible. It is a real application,
+and also a demonstration of the use of the AForge.NET and Accord.NET Frameworks
+to build multimedia applications, capturing video and audio streams from different
+sources.
+
+[![Screencast capture lite](http://img.youtube.com/vi/nZp0ngXb_Ro/0.jpg)](http://www.youtube.com/watch?v=nZp0ngXb_Ro)<br /><sub>Screencast Capture Lite.</sub>
 
 
 
@@ -828,31 +871,31 @@ stopped updating applications here
 
 ## Face Detection (Haar object detector)
 
- * Download the [application](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZZG2yATtgpIjj_Iw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20detection%20(Viola-Jones))
  
 Face detection using the Face detection based in Haar-like rectangular features method often known as the Viola-Jones method
 
-[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+[![Haar cascade face detection](http://accord-framework.net/images/samples/accord-vision-face-detection-(viola-jones).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZZG2yATtgpIjj_Iw)
 
 <sub>Haar cascade face detection.</sub>
 
 
 ## Face Tracking (Camshift)
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZYaTSZLZoBAbxWOw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Face%20tracking%20(Camshift))
  
 Face (or object) tracking using Viola-Jones for face detection and Camshift as the object tracker. Can be used in RGB and HSL color spaces (may require some tuning for HSL)
 
-[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIorBiXOiIsiN5RSHg)
+[![Face tracking with the Camshift algorithm](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZYaTSZLZoBAbxWOw)
 
 <sub>Face tracking with the Camshift algorithm.</sub>
 
 
 ## Head-based Controller
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIoqE25MoYMdZoVaVQ)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZWsyVT2PDOD-2Obg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Controller%20(interface%20control))
 
 Sample application demonstrating how to use the Accord.Vision.Controls.Controller component to provide joystick-like controls for a Windows Form application. Its component design makes adding support for head-based controlling as easy as dragging and dropping a component into a Form.
@@ -864,61 +907,26 @@ Sample application demonstrating how to use the Accord.Vision.Controls.Controlle
 
 ## Color glove segmentation and tracking
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIom0d56xnlF563Tyw)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZaGFbZx3l5O7l0KA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Vision/Gloves%20(Color%20tracking))
 
 How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
 
-[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIom0d56xnlF563Tyw)
+[![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZaGFbZx3l5O7l0KA)
 
 <sub>Color-based video tracking.</sub>
 
 ## Dynamic Virtual Wall
 
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIopJatle45yZX1rXg)
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZX6ClUgGPQThAvmA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
 
 
+## Motion Detector
+ * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw)
+ * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Motion%20detection)
 
 
 
 
 
-# Video
-
-## Kinect Capture (v1)
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIowSHkZd68MyK7rxA)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
-
-## Snapshot Maker
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIovayvZ4NYWfgreig)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Snapshot%20Maker)
-
-## Two Cameras
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIot6x35OAX1f3o6-A)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Two%20Cameras)
-
-## Video Player
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIou7AJmc4MEX4lUDA)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Video%20Player)
-
-## Ximea Sample
-
- * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIoszsBAgy0QMAI_JQ)
- * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Ximea%20Sample)
-
-## Screencast Capture Lite
-
- * Go to the [project's website](http://cesarsouza.github.io/screencast-capture/).
-
-Screencast Capture Lite is a tool for recording the desktop screen and saving it
-to a video file, preserving quality as much as possible. It is a real application,
-and also a demonstration of the use of the AForge.NET and Accord.NET Frameworks
-to build multimedia applications, capturing video and audio streams from different
-sources.
-
-[![Screencast capture lite](http://img.youtube.com/vi/nZp0ngXb_Ro/0.jpg)](http://www.youtube.com/watch?v=nZp0ngXb_Ro)<br /><sub>Screencast Capture Lite.</sub>
