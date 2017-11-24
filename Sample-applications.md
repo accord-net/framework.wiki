@@ -283,11 +283,15 @@ The image filters sample application shows how to use the [more than 80 image fi
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYUZRXpxMoLzoYaDQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Hough%20Transform)
 
+[![Hough transform for straight line and/or circle detection.](http://accord-framework.net/images/samples/accord-imaging-hough.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)<br /><sub>Hough transform for straight line and/or circle detection.</sub>
+
 
 ## Image Viewer
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYV-_drfQWUgjJjcA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Image%20Viewer)
+
+[![Image viewer sample application.](http://accord-framework.net/images/samples/accord-imaging-image-viewer.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)<br /><sub>Image viewer sample application.</sub>
 
 
 ## Image stitching (FREAK)
@@ -356,6 +360,9 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYbSpSs3w0i__dgIA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Animat)
 
+[![Animat example for QLearning and Sarsa](http://accord-framework.net/images/samples/accord-machinelearning-animat.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYdur5_4-s-TyjzIw)<br /><sub>Animat example for QLearning and Sarsa.</sub>
+
+
 
 ## Classification (Kernel SVMs)
 
@@ -401,6 +408,8 @@ This sample application shows how to use the [K-Means clustering algorithm](http
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Clustering%202D%20(K-Means%2C%20MeanShift%2C%20GMM))
 
 This sample application shows how to use the [K-Means](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm), [MeanShift](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm), or [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering of data points in a 2D space.
+
+[![Data clustering with K-Means, MeanShift and GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-2d.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYgsNszvSjWpHAuEA)<br /><sub>Data clustering with K-Means, MeanShift and GMMs.</sub>
 
 
 ## Classification (Decision Trees)
@@ -506,12 +515,15 @@ Function regression using (Kernel) Support Vector Machines.
 * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYn50q8w_nZ9Vzn3Q)
 * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Matrices)
 
+[![Matrix usage examples](http://accord-framework.net/images/samples/accord-math-matrixoperations-img.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYtjm_7EGcd1ic1HA)<br /><sub>Matrix usage examples.</sub>  
+
   
 ## Pose Coordinates (POSIT)
 
 * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYsF75VT6FX_AOvkg)
 * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Pose%20Coordinates%20(POSIT))
   
+[![Pose coordinates estimation using POSIT](http://accord-framework.net/images/samples/accord-math-pose-estimeation-posit.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYtjm_7EGcd1ic1HA)<br /><sub>Pose coordinates estimation using POSIT.</sub>  
 
 
 ## Quadratic Programming / Goldfarb-Idnani (QP) Solver
