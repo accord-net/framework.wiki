@@ -74,11 +74,6 @@ Table of Contents
     * [Statistics Workbench](#statistics-workbench-distributions)
   * [Unity](#unity)
     * [Unity sample application](#unity-sample-application)
-  * [Vision](#vision)
-    * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
-    * [Face Tracking (Camshift)](#face-tracking-camshift)
-    * [Head-based Controller](#head-based-controller)
-    * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
   * [Video](#video)
     * [Kinect Capture](#kinect-capture)
     * [Snapshot Maker](#snapshot-maker)
@@ -86,6 +81,12 @@ Table of Contents
     * [Video Player](#video-player)
     * [Ximea Sample](#ximea-sample)
     * [Screencast Capture Lite](#screencast-capture-lite)
+  * [Vision](#vision)
+    * [Face Detection (Haar object detector)](#face-detection-haar-object-detector)
+    * [Face Tracking (Camshift)](#face-tracking-camshift)
+    * [Head-based Controller](#head-based-controller)
+    * [Color glove segmentation and tracking](#color-glove-segmentation-and-tracking)
+    * [Motion detector](#motion-detector)
 
 
 
