@@ -612,6 +612,11 @@ trained by Levenberg-Marquardt. For more information regarding the method of Lev
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYxh47LtrIpUkbLig)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Perceptron)
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYxh47LtrIpUkbLig"><img src="http://accord-framework.net/images/samples/accord-neuro-perceptron.png" width="400" alt="Delta rule learning, perceptron learning and multilayer perceptron learning" /></a> 
+<br /><sub>Delta rule learning, perceptron learning and multilayer perceptron learning.</sub>
+
+
+
 
 ## Resilient Backpropagation (RProp)
 
@@ -619,7 +624,7 @@ trained by Levenberg-Marquardt. For more information regarding the method of Lev
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Neuro/Resilient-Backpropagation)
 
 An adaptation of the original AForge.NET Neuro sample applications to work with
-Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Levenberg-Marquardt.
+Resilient Backpropagation instead of Backpropagation. Includes solutions for approximation, time-series prediction and the exclusive-or (XOR) problem using neural networks trained by Resilient Backpropagation.
 
 [![RProp algorithm for Approximation, Time Series, and the XOR problems](http://accord-framework.net/images/samples/accord-neuro-resilient-backpropagation.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYzKcsLD6o-V5qqwg)<br /><sub>RProp algorithm for Approximation, Time Series, and the XOR problems.</sub>
 
@@ -629,12 +634,17 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY0mgCZXRaHUPY59Q)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Self-Organizing%20Maps%20(SOM))
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLY0mgCZXRaHUPY59Q"><img src="http://accord-framework.net/images/samples/accord-neuro-clustering-som.png" width="400" alt="Color clustering using Self-Organizing Map Networks" /></a> 
+<br /><sub>Color clustering using Self-Organizing Map Networks.</sub>
+
 
 ## Traveling Salesman (SOM)
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY15YtTWM71tovBGA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Neuro/Travelling%20Salesman%20(SOM))
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLY15YtTWM71tovBGA"><img src="http://accord-framework.net/images/samples/accord-neuro-travelling-salesman.png" width="400" alt="Delta rule learning, perceptron learning and multilayer perceptron learning" /></a> 
+<br /><sub>Delta rule learning, perceptron learning and multilayer perceptron learning.</sub>
 
 
 
@@ -654,7 +664,11 @@ Resilient Backpropagation instead of Backpropagation. Includes solutions for app
 
 This sample application shows how to perform handwritten digit recognition using [Kernel Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_KernelDiscriminantAnalysis.htm) and [Linear Discriminant Analysis](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_LinearDiscriminantAnalysis.htm).
 
-[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-kda.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-(kda)-0.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
+
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-(kda)-1.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
+
+[![Recognition of handwritten digits with KDA](http://accord-framework.net/images/samples/accord-statistics-handwriting-(kda)-2.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY_tGkhqggSarsjgQ)
 
 <sub>Handwritten digits with KDA sample application</sub>
 
@@ -664,6 +678,7 @@ This sample application shows how to perform handwritten digit recognition using
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLY8AnTDcVBnLnLHag)
  * Browse the [source code](https://github.com/accord-net/framework/tree/master/Samples/Statistics/Filters)
 
+[![DataTable filters](http://accord-framework.net/images/samples/accord-statistics-filters.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLY8AnTDcVBnLnLHag)
 
 
 ## Hidden Markov Models
@@ -843,6 +858,8 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZGEYOPJNzLJ__7Kg)
  * Browse the [source code](https://github.com/cesarsouza/statistics-workbench)
  
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZGEYOPJNzLJ__7Kg"><img src="http://accord-framework.net/images/samples/accord-statistics-workbench.png" width="400" alt="Statistics Workbench, a sample application demonstrating all probability distributions available in the framework" /></a> 
+<br /><sub>Statistics Workbench, a sample application demonstrating all probability distributions available in the framework.</sub>
 
 
 
