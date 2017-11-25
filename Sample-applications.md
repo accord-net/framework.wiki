@@ -339,11 +339,19 @@ Demonstrates how to perform automatic image stitching by interest point matching
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYZrgyLbdkUICMCiA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Pose%20Estimation%20(POSIT))
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYZrgyLbdkUICMCiA"><img src="http://accord-framework.net/images/samples/accord-imaging-pose-estimation-posit.png" width="400" alt="Pose estimation with POSIT and coplanar POSIT algorithms" /></a> 
+<br /><sub>Pose estimation with POSIT and coplanar POSIT algorithms.</sub>
+
+
 
 ## Texture
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYXyZHJgICUyXtxxA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Texture)
+
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYXyZHJgICUyXtxxA"><img src="http://accord-framework.net/images/samples/accord-imaging-textures.png" width="400" alt="Texture generation" /></a> 
+<br /><sub>Texture generation.</sub>
+
 
 
 ## Wavelets
@@ -366,7 +374,8 @@ The Wavelet sample application shows how to use the [Wavelet transform filter](h
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYbSpSs3w0i__dgIA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Animat)
 
-[![Animat example for QLearning and Sarsa](http://accord-framework.net/images/samples/accord-machinelearning-animat.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYdur5_4-s-TyjzIw)<br /><sub>Animat example for QLearning and Sarsa.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYdur5_4-s-TyjzIw"><img src="http://accord-framework.net/images/samples/accord-machinelearning-animat.png" width="400" alt="Animat example for QLearning and Sarsa" /></a> 
+<br /><sub>Animat example for QLearning and Sarsa.</sub>
 
 
 
@@ -415,7 +424,9 @@ This sample application shows how to use the [K-Means clustering algorithm](http
 
 This sample application shows how to use the [K-Means](http://accord-framework.net/docs/html/T_Accord_MachineLearning_KMeans.htm), [MeanShift](http://accord-framework.net/docs/html/T_Accord_MachineLearning_MeanShift.htm), or [Gaussian Mixture Models](http://accord-framework.net/docs/html/T_Accord_MachineLearning_GaussianMixtureModel.htm) to perform clustering of data points in a 2D space.
 
-[![Data clustering with K-Means, MeanShift and GMMs](http://accord-framework.net/images/samples/accord-machinelearning-clustering-2d.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYgsNszvSjWpHAuEA)<br /><sub>Data clustering with K-Means, MeanShift and GMMs.</sub>
+
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYgsNszvSjWpHAuEA"><img src="http://accord-framework.net/images/samples/accord-machinelearning-clustering-2d.png" width="400" alt="Data clustering with K-Means, MeanShift and GMMs" /></a> 
+<br /><sub>Data clustering with K-Means, MeanShift and GMMs.</sub>
 
 
 ## Classification (Decision Trees)
