@@ -469,6 +469,10 @@ This sample application shows how to use the [Random Sample Consensus (RANSAC)](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYlmCe5rdKfhxT5MQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/MachineLearning/Gestures%20(SVMs))
 
+Demonstrates how to use Support Vector Machines (SVMs) with the Dynamic Time Warping (DTW) kernel to recognize sequences of discrete observations.
+
+[![Dynamic Time Warping sample application](http://accord-framework.net/images/samples/accord-machinelearning-gestures-svm.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYlmCe5rdKfhxT5MQ) 
+
 
 ## Handwriting (Multi-class SVM)
 
@@ -540,7 +544,7 @@ Function regression using (Kernel) Support Vector Machines.
 * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYsF75VT6FX_AOvkg)
 * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Math/Pose%20Coordinates%20(POSIT))
   
-[![Pose coordinates estimation using POSIT](http://accord-framework.net/images/samples/accord-math-pose-estimeation-posit.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYtjm_7EGcd1ic1HA)<br /><sub>Pose coordinates estimation using POSIT.</sub>  
+[![Pose coordinates estimation using POSIT](http://accord-framework.net/images/samples/accord-math-pose-estimation-posit.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYtjm_7EGcd1ic1HA)<br /><sub>Pose coordinates estimation using POSIT.</sub>  
 
 
 ## Quadratic Programming / Goldfarb-Idnani (QP) Solver
@@ -562,7 +566,7 @@ Idnani. Translated from the original Fortran code by Berwin A. Turlach.
 
 Demonstrates how to use Denavit-Hartenberg parameters and equations to model kinematic chains.
     
-[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-kinematics.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYrl22RsB-M_GZD8w)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
+[![Denavit-Hartenberg forward kinematics sample application.](http://accord-framework.net/images/samples/accord-math-denavit.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYrl22RsB-M_GZD8w)<br /><sub>Denavit-Hartenberg forward kinematics sample application.</sub>
 
 
 
