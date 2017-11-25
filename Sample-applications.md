@@ -143,7 +143,8 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Robot%20(Inference))
 
-[![Robot navigation - inference](http://accord-framework.net/images/samples/accord-fuzzy-inference.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw)<br /><sub>Robot navigation using Fuzzy logic sample application.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYIjvUqTs-vGVjyRw"><img src="http://accord-framework.net/images/samples/accord-fuzzy-inference.png" width="400" alt="Robot navigation - inference" /></a> 
+<br /><sub>Robot navigation using Fuzzy logic sample application.</sub>
 
 
 ## Sets (Fuzzy, Linguistic)
@@ -151,15 +152,8 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Fuzzy/Sets%20(Fuzzy%2C%20Linguistic))
 
-[![Fuzzy sets sample application](http://accord-framework.net/images/samples/accord-fuzzy-sets.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA)<br /><sub>Fuzzy logic sample application.</sub>
-
-
-
-
-
-
-
-
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoIptAs5i23ASkuNhdA"><img src="http://accord-framework.net/images/samples/accord-fuzzy-sets.png" width="400" alt="Fuzzy sets sample application" /></a> 
+<br /><sub>Fuzzy logic sample application.</sub>
 
 
 
@@ -171,7 +165,10 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYJ2jSXDKvzvxcMgQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Genetic%20Programming)
 
-[![Genetic programming sample application](http://accord-framework.net/images/samples/accord-genetic-programming.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYJ2jSXDKvzvxcMgQ)<br /><sub>Genetic programming sample application.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYJ2jSXDKvzvxcMgQ"><img src="http://accord-framework.net/images/samples/accord-genetic-programming.png" width="400" alt="Genetic programming sample application" /></a> 
+<br /><sub>Genetic programming sample application.</sub>
+
+
 
 
 
@@ -179,7 +176,8 @@ The Wave Recorder sample application demonstrates how to use the [IAudioOutput](
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYOGK89tt0lBJn55g)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Genetic/Travelling%20Salesman%20(GP))
 
-[![Genetic programming sample application](http://accord-framework.net/images/samples/accord-genetic-traveling-salesman.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYOGK89tt0lBJn55g)<br /><sub>Genetic programming sample application.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYOGK89tt0lBJn55g"><img src="http://accord-framework.net/images/samples/accord-genetic-traveling-salesman.png" width="400" alt="Travelling salesman with Genetic programming" /></a> 
+<br /><sub>Travelling salesman with Genetic programming.</sub>
 
 
 
@@ -206,7 +204,7 @@ The BoW model is used to transform the many SURF feature points in a image in a 
 
 [![Image classification sample application](http://accord-framework.net/images/samples/accord-imaging-classification.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)<br /><sub>Image classification sample application.</sub>
 
-[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)]https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)<br /><sub>SURF features extracted from one of the images.</sub>
+[![SURF features extracted from one of the images](http://accord-framework.net/images/samples/accord-imaging-classification-flower.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZcclFYX60m8DasfQ)<br /><sub>SURF features extracted from one of the images.</sub>
 
 
 ## Corners detection (FAST)
@@ -255,7 +253,9 @@ The current implementation is based on the excellent [OpenSURF library](http://w
 
 The Detection (blobs) sample application shows how to use the [BlobCounter](http://accord-framework.net/docs/html/T_Accord_Imaging_BlobCounter.htm), [Blob](http://accord-framework.net/docs/html/T_Accord_Imaging_Blob.htm) and [GrahamConvexHull classes](http://accord-framework.net/docs/html/T_Accord_Math_Geometry_GrahamConvexHull.htm) to obtain the shapes of different objects in an input image.
 
-[![Blobs identification with the BlobCounter class](http://accord-framework.net/images/samples/accord-imaging-blobs.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA)<br /><sub>Object shape detection through blob identification.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYQdS2uoBpxVp-moA"><img src="http://accord-framework.net/images/samples/accord-imaging-blobs.png" width="400" alt="Blobs identification with the BlobCounter class" /></a> 
+<br /><sub>Blobs identification with the BlobCounter class.</sub>
+
 
 
 ## Shape detection
@@ -265,7 +265,9 @@ The Detection (blobs) sample application shows how to use the [BlobCounter](http
 
 The Detection (shapes) sample application shows how to use the [SimpleShapeChecker](http://accord-framework.net/docs/html/T_Accord_Math_Geometry_SimpleShapeChecker.htm) to obtain the shapes of different objects in an input image.
 
-[![Shape identification with the SimpleShapeChecker class](http://accord-framework.net/images/samples/accord-imaging-shapes.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw)<br /><sub>Object shape detection through blob identification.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw"><img src="http://accord-framework.net/images/samples/accord-imaging-shapes.png" width="400" alt="Shape identification with the SimpleShapeChecker class" /></a> 
+<br /><sub>Object shape detection through blob identification.</sub>
+
 
 
 ## Image filters
@@ -275,7 +277,8 @@ The Detection (shapes) sample application shows how to use the [SimpleShapeCheck
 
 The image filters sample application shows how to use the [more than 80 image filters currently available at Accord.Imaging.Fitlers](http://accord-framework.net/docs/html/N_Accord_Imaging_Filters.htm).
 
-[![Image filtering with the Accord.Imaging.Filters namespace](http://accord-framework.net/images/samples/accord-imaging-filters.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYWzQs0dNEq1OOgiA)<br /><sub>Image filter applications.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYTkKk4qUNJHM9ZAw"><img src="http://accord-framework.net/images/samples/accord-imaging-filters.png" width="400" alt="Image filtering with the Accord.Imaging.Filters namespace" /></a> 
+<br /><sub>Image filter applications.</sub>
 
 
 ## Hough Transform
@@ -283,7 +286,8 @@ The image filters sample application shows how to use the [more than 80 image fi
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYUZRXpxMoLzoYaDQ)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Hough%20Transform)
 
-[![Hough transform for straight line and/or circle detection.](http://accord-framework.net/images/samples/accord-imaging-hough.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)<br /><sub>Hough transform for straight line and/or circle detection.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ"><img src="http://accord-framework.net/images/samples/accord-imaging-hough.png" width="400" alt="Hough transform for straight line and/or circle detection" /></a> 
+<br /><sub>Hough transform for straight line and/or circle detection.</sub>
 
 
 ## Image Viewer
@@ -291,7 +295,9 @@ The image filters sample application shows how to use the [more than 80 image fi
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLYV-_drfQWUgjJjcA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Imaging/Image%20Viewer)
 
-[![Image viewer sample application.](http://accord-framework.net/images/samples/accord-imaging-image-viewer.png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ)<br /><sub>Image viewer sample application.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLYYnHYopCgI3uTDbQ"><img src="http://accord-framework.net/images/samples/accord-imaging-image-viewer.png" width="400" alt="Image viewer sample application" /></a> 
+<br /><sub>Image viewer sample application.</sub>
+
 
 
 ## Image stitching (FREAK)
