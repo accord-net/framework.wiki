@@ -871,7 +871,8 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZdMKENtO648ET0UQ)
  * Browse the source code
 
-
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZdMKENtO648ET0UQ"><img src="http://accord-framework.net/images/samples/accord-unity-unity.png" width="400" alt="Sample application demonstrating how to use the Accord.NET Framework in Unity" /></a> 
+<br /><sub>Sample application demonstrating how to use the Accord.NET Framework in Unity.</sub>
 
 
 # Video
@@ -881,25 +882,49 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg"><img src="http://accord-framework.net/images/samples/accord-video-kinect.png" width="400" alt="Sample application demonstrating how to use the Accord.NET Framework in Unity" /></a> 
+<br /><sub>Sample application demonstrating how to use the Accord.NET Framework in Unity.</sub>
+
+
 ## Snapshot Maker
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZTvxn2yVLHTlSQ3w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Snapshot%20Maker)
+
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg"><img src="http://accord-framework.net/images/samples/accord-video-kinect.png" width="400" alt="Sample application demonstrating how to use the Accord.NET Framework in Unity" /></a> 
+<br /><sub>Sample application demonstrating how to use the Accord.NET Framework in Unity.</sub>
+
 
 ## Two Cameras
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZSb4uR7x00i7dLdw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Two%20Cameras)
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZSb4uR7x00i7dLdw"><img src="http://accord-framework.net/images/samples/accord-video-two-cameras.png" width="400" alt="Sample application demonstrating how to record from two cameras at the same time using Accord.NET" /></a> 
+<br /><sub>Sample application demonstrating how to record from two cameras at the same time using Accord.NET</sub>
+
+
+
+
 ## Video Player
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZUPSWSBw_HJLysKg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Video%20Player)
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZUPSWSBw_HJLysKg"><img src="http://accord-framework.net/images/samples/accord-video-video-player.png" width="400" alt="Sample application demonstrating how to replay video from a local capture device, a JPEG stream, a MJPEG stream, or another video source" /></a> 
+<br /><sub>Sample application demonstrating how to replay video from a local capture device, a JPEG stream, a MJPEG stream, or another video source.</sub>
+
+
+
 ## Ximea Sample
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZVUPrHXn1t0NT56A)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Ximea%20Sample)
+
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZVUPrHXn1t0NT56A"><img src="http://accord-framework.net/images/samples/accord-video-ximea.png" width="400" alt="Sample application demonstrating how to control a Ximea camera and make the camera interact with C#/.NET." /></a> 
+<br /><sub>Sample application demonstrating how to control a Ximea camera and make the camera interact with C#/.NET.</sub>
+
+
 
 ## Screencast Capture Lite
 
@@ -964,19 +989,25 @@ Sample application demonstrating how to use the Accord.Vision.Controls.Controlle
 How to segment and track color objects using a simple and inexpensive HSL-based color tracker.
 
 [![Color-based video tracking](http://accord-framework.net/images/samples/accord-vision-face-tracking-(camshift).png)](https://1drv.ms/u/s!AoiTwBxoR4OAoLZaGFbZx3l5O7l0KA)
-
 <sub>Color-based video tracking.</sub>
+
 
 ## Dynamic Virtual Wall
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZX6ClUgGPQThAvmA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="http://accord-framework.net/images/samples/accord-video-dynamic-virtual-wall.png" width="400" alt="Dynamic virtual wall sample application" /></a> 
+<br /><sub>Dynamic virtual wall sample application.</sub>
+
+
 
 ## Motion Detector
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Motion%20detection)
 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="http://accord-framework.net/images/samples/accord-video-motion-detector.png" width="400" alt="Motion detector sample application" /></a> 
+<br /><sub>Motion detector sample application.</sub>
 
 
 
