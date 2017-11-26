@@ -877,7 +877,7 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
 
 # Video
 
-## Kinect Capture (v1)
+## Kinect Capture
 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
