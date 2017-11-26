@@ -882,8 +882,8 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Kinect%20Capture)
 
-<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg"><img src="http://accord-framework.net/images/samples/accord-video-kinect.png" width="400" alt="Sample application demonstrating how to use the Accord.NET Framework in Unity" /></a> 
-<br /><sub>Sample application demonstrating how to use the Accord.NET Framework in Unity.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg"><img src="http://accord-framework.net/images/samples/accord-video-kinect.png" width="400" alt="Kinect (v1) Capture sample application" /></a> 
+<br /><sub>Sample application demonstrating how to capture depth images using the first-generation Kinect.</sub>
 
 
 ## Snapshot Maker
@@ -891,8 +891,8 @@ Learning and recognition of mouse gestures using hidden Markov model-based class
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZTvxn2yVLHTlSQ3w)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Video/Snapshot%20Maker)
 
-<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZRlH6wmNVruQDPqg"><img src="http://accord-framework.net/images/samples/accord-video-kinect.png" width="400" alt="Sample application demonstrating how to use the Accord.NET Framework in Unity" /></a> 
-<br /><sub>Sample application demonstrating how to use the Accord.NET Framework in Unity.</sub>
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZTvxn2yVLHTlSQ3w"><img src="http://accord-framework.net/images/samples/accord-video-snapshot-maker.png" width="400" alt="Snapshot maker sample application" /></a> 
+<br /><sub>Snapshot maker sample application.</sub>
 
 
 ## Two Cameras
@@ -1006,7 +1006,7 @@ How to segment and track color objects using a simple and inexpensive HSL-based 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Motion%20detection)
 
-<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="http://accord-framework.net/images/samples/accord-video-motion-detector.png" width="400" alt="Motion detector sample application" /></a> 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="http://accord-framework.net/images/samples/accord-vision-motion-detector.png" width="400" alt="Motion detector sample application" /></a> 
 <br /><sub>Motion detector sample application.</sub>
 
 
