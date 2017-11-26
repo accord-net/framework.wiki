@@ -997,7 +997,7 @@ How to segment and track color objects using a simple and inexpensive HSL-based 
  * Download the [application](https://1drv.ms/u/s!AoiTwBxoR4OAoLZX6ClUgGPQThAvmA)
  * Browse the [source code](https://github.com/accord-net/framework/tree/development/Samples/Vision/Dynamic%20Virtual%20Wall%20(Kinect))
 
-<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="http://accord-framework.net/images/samples/accord-video-dynamic-virtual-wall.png" width="400" alt="Dynamic virtual wall sample application" /></a> 
+<a href="https://1drv.ms/u/s!AoiTwBxoR4OAoLZb_PZXGkO-FePLYw"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Xbox-360-Kinect-Standalone.png/1200px-Xbox-360-Kinect-Standalone.png" width="400" alt="Dynamic virtual wall sample application" /></a> 
 <br /><sub>Dynamic virtual wall sample application.</sub>
 
 
