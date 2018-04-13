@@ -10,6 +10,8 @@
 ## K-Means
 
 ```csharp
+using Accord.MachineLearning;
+
 Accord.Math.Random.Generator.Seed = 0;
 
 // Declare some observations
