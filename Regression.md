@@ -82,6 +82,25 @@ double[][] outputs =
     new double[] {  6,  9 }, // corresponding output to sample 3
 };
 ```
+The same in Powershell :
+
+```Powershell
+$inputs = 
+@(
+    # variables:  x1  x2  x3
+    @(  1,  1,  1 ), # input sample 1
+    @(  2,  1,  1 ), # input sample 2
+    @(  3,  1,  1 ) # input sample 3
+);
+
+$outputs = 
+@(
+    # variables:  y1  y2
+    @(  2,  3 ), # corresponding output to sample 1
+    @(  4,  6 ), # corresponding output to sample 2
+    @(  6,  9 ) # corresponding output to sample 3
+);
+```
 With a quick eye inspection, it is possible to see that the first output variable y1 is always the double of the
 first input variable. The second output variable y2 is always the triple of the first input variable. The other
 input variables are unused. Nevertheless, we will fit a multivariate regression model and confirm the validity
