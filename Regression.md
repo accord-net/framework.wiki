@@ -29,6 +29,32 @@ double s = regression.Slope;     // -0.264706
 double c = regression.Intercept; // 50.588235
 ```
 
+If you prefer an interpreter like Powershell :
+
+```Powershell
+
+using namespace Accord.Statistics.Models.Regression.Linear
+
+# Declare some sample test data.
+$inputs = @( 80, 60, 10, 20, 30 );
+$outputs = @( 20, 40, 30, 50, 60 );
+
+# Use Ordinary Least Squares to learn the regression
+$ols = [OrdinaryLeastSquares]::new();
+
+# Use OLS to learn the simple linear regression
+$regression = $ols.Learn($inputs, $outputs);
+
+# Compute the output for a given input:
+$y = $regression.Transform(85); # The answer will be 28.088
+
+# We can also extract the slope and the intercept term
+# for the line. Those will be -0.26 and 50.5, respectively.
+$s = $regression.Slope;     # -0.264706
+$c = $regression.Intercept; # 50.588235
+
+```
+
 See [Simple Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_SimpleLinearRegression.htm)
 
 ## Multivariate Linear Regression
