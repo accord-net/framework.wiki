@@ -129,7 +129,7 @@ $regression = $ols.Learn($inputs, $outputs);
 # We can obtain predictions using
 $predictions = $regression.Transform($inputs);
 
-using Namespace Accord.Math.Optimization.Losses
+using namespace Accord.Math.Optimization.Losses
 
 # The prediction error is
 $NumericError = [SquareLoss]::new($outputs).Loss($predictions); # 0
@@ -178,6 +178,47 @@ double[] predicted = regression.Transform(inputs);
 
 // And the squared error loss using 
 double error = new SquareLoss(outputs).Loss(predicted);
+```
+
+``` Powershell 
+# We will use Ordinary Least Squares to create a
+# linear regression model with an intercept term
+
+using namespace Accord.Statistics.Models.Regression.Linear
+
+$ols = [OrdinaryLeastSquares]::new();
+$ols.UseIntercept = $true;
+
+# Now suppose you have some points
+$inputs = 
+@(
+    @( 1, 1 ),
+    @( 0, 1 ),
+    @( 1, 0 ),
+    @( 0, 0 )
+);
+
+# located in the same Z (z = 1)
+$outputs = @( 1, 1, 1, 1 );
+
+# Use Ordinary Least Squares to estimate a regression model
+$regression = $ols.Learn($inputs, $outputs);
+
+# As result, we will be given the following:
+$a = $regression.Coefficients[0]; # a = 0
+$b = $regression.Coefficients[1]; # b = 0
+$c = $regression.Intercept; # c = 1
+
+# This is the plane described by the equation
+# ax + by + c = z => 0x + 0y + 1 = z => 1 = z.
+
+# We can compute the predicted points using
+$predicted = $regression.Transform($inputs);
+
+using namespace Accord.Math.Optimization.Losses
+
+# And the squared error loss using 
+$NumError = [SquareLoss]::new($outputs).Loss($predicted);
 ```
 
 See [Multiple Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_MultipleLinearRegression.htm) and [Partial Least Squares](http://accord-framework.net/docs/html/T_Accord_Statistics_Analysis_PartialLeastSquaresAnalysis.htm)
