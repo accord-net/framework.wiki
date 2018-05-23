@@ -118,6 +118,22 @@ double[][] predictions = regression.Transform(inputs);
 // The prediction error is
 double error = new SquareLoss(outputs).Loss(predictions); // 0
 ```
+PS :
+```Powershell
+# Use Ordinary Least Squares to create the regression
+$ols = [OrdinaryLeastSquares]::new();
+
+# Now, compute the multivariate linear regression:
+$regression = $ols.Learn($inputs, $outputs);
+
+# We can obtain predictions using
+$predictions = $regression.Transform($inputs);
+
+using Namespace Accord.Math.Optimization.Losses
+
+# The prediction error is
+$NumericError = [SquareLoss]::new($outputs).Loss($predictions); # 0
+```
 
 See [Multivariate Linear Regression](http://accord-framework.net/docs/html/T_Accord_Statistics_Models_Regression_Linear_MultivariateLinearRegression.htm)
 
