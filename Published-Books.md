@@ -30,7 +30,7 @@ Practical C# and WPF for Financial Markets provides a complete explanation of .N
 •  Overview of C#, WPF programming, data binding, and MVVM pattern, which is necessary to create MVVM compatible .NET financial applications.
 •  Step-by-step approaches to create a variety of MVVM compatible 2D/3D charts, stock charts, and technical indicators using my own chart package and Microsoft chart control.
 •  Detailed procedures to price equity options and fixed-income instruments, including European/American/Barrier options, bonds, and CDS, as well as discussions on related topics such as cash flows, term structures, yield curves, discount factors, and zero-coupon bonds.
-•  Introduction to linear analysis, time series analysis, and machine learning in finance, which covers linear regression, PCA, SVM, and neural networks using famous Accord.NET machine learning Framework.
+• ** Introduction to linear analysis, time series analysis, and machine learning in finance, which covers linear regression, PCA, SVM, and neural networks using famous Accord.NET machine learning Framework.**
 •  In-depth descriptions of trading strategy development and backtesting, including strategies for single stock trading, stock pairs trading, and trading for multi-asset portfolios.
 
 
