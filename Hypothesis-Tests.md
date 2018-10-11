@@ -1,4 +1,4 @@
-Most interesting theories can’t be proven right, they can only be proven wrong. By continuously refuting alternatives, a theory becomes stronger (but most likely never reaching the ‘truth’). To perform an hypothesis test means verifying if a theory holds even when confronted with alternative theories. In statistical hypothesis testing, this often means checking if a hypothesis holds true even when confronted with the fact that it may have just happened to be true by pure chance or plain luck.
+Most interesting theories can’t be proven right, they can only be proven wrong. By continuously refuting alternatives, a theory becomes stronger (but most likely never reaching the ‘truth’). To perform a hypothesis test means verifying if a theory holds even when confronted with alternative theories. In statistical hypothesis testing, this often means checking if a hypothesis holds true even when confronted with the fact that it may have just happened to be true by pure chance or plain luck.
 
 << add an example of the Lady testing tea (https://en.wikipedia.org/wiki/Lady_tasting_tea)
 
@@ -38,7 +38,7 @@ Most interesting theories can’t be proven right, they can only be proven wrong
 
 ### Problem 1. Clairvoyant card game.
 
-This is the second example from Wikipedia's page on hypothesis testing. In this example, a person is tested for clairvoyance (ability of gaining information about something through extra sensory perception; detecting something without using the known human senses.
+This is the second example from Wikipedia's page on hypothesis testing. In this example, a person is tested for clairvoyance (the ability to gain information about something through extra sensory perception; detecting something without using the known human senses.
 
 ```
     // A person is shown the reverse of a playing card 25 times and is
@@ -52,7 +52,7 @@ This is the second example from Wikipedia's page on hypothesis testing. In this 
     // chance alone would be of 1/4.
 
     // And finally, we must consider we are interested in which the
-    // subject performs better than what would expected by chance. 
+    // subject performs better than what would be expected by chance. 
     // In other words, that the person's probability of predicting
     // a card is higher than the chance hypothesized value of 1/4.
 
@@ -62,7 +62,7 @@ This is the second example from Wikipedia's page on hypothesis testing. In this 
         alternate: OneSampleHypothesis.ValueIsGreaterThanHypothesis);
 
     Console.WriteLine("Test p-Value: " + test.PValue);     // ~ 0.003
-    Console.WriteLine("Significant? " + test.Significant); // True.</pre>
+    Console.WriteLine("Significant? " + test.Significant); // True.
 ```
 
 ### Problem 2. Worried insurance company
@@ -87,7 +87,7 @@ This is a common example with variations given by many sources. Some of them can
 
     OneSampleHypothesis alternate = OneSampleHypothesis.ValueIsGreaterThanHypothesis;
 
-    // To verify those hypothesis, we draw 40 random claims and obtain a
+    // To verify those hypotheses, we draw 40 random claims and obtain a
     // sample mean of $1,950\. The standard deviation of claims is assumed
     // to be around $500.
 
@@ -144,7 +144,7 @@ The last line in the example shows the ANOVA table using the framework's DataGri
 
 ###  Problem 4. Biased bees
 
-This example comes from the stats page of the College of Saint Benedict and Saint John's University ([Kirkman, 1996](http://www.physics.csbsju.edu/stats/)). It is a very interesting example as it shows a case in which a t-test fails to see a difference between the samples because of the non-normality of of the sample's distributions. The Kolmogorov-Smirnov nonparametric test, on the other hand, succeeds. The example deals with the preference of bees between two nearby blooming trees in an empty field. The experimenter has colelcted data measurinbg how much time does a bee spents near a particular tree. The time starts to be measured when a bee first touches the tree, and is stopped when the bee moves more than 1 meter far from it. The samples below represents the measured time, in seconds, of the observed bees for each of the trees.
+This example comes from the stats page of the College of Saint Benedict and Saint John's University ([Kirkman, 1996](http://www.physics.csbsju.edu/stats/)). It is a very interesting example as it shows a case in which a t-test fails to see a difference between the samples because of the non-normality of the sample's distributions. The Kolmogorov-Smirnov nonparametric test, on the other hand, succeeds. The example deals with the preference of bees between two nearby blooming trees in an empty field. The experimenter has collected data measuring how much time does a bee spent near a particular tree. The time starts to be measured when a bee first touches the tree, and is stopped when the bee moves more than 1 meter far from it. The samples below represent the measured time, in seconds, of the observed bees for each of the trees.
 
 ```
     double[] redwell = 
@@ -186,7 +186,7 @@ This example comes from the stats page of the College of Saint Benedict and Sain
 
 ### Problem 5. Comparing classifier performances
 
-The last example comes from ([E. Ientilucci, 2006](http://www.cis.rit.edu/~ejipci/Reports/On_Using_and_Computing_the_Kappa_Statistic.pdf)) and deals with comparing the performance of two different raters (classifiers) to see if their performance are significantly different. Suppose an experimenter has two classification systems, both trained to classify observations into one of 4 mutually exclusive categories. In order to measure the performance of each classifier, the experimenter confronted their classification labels with the ground truth for a testing dataset, writing the respective results in the form of contingency tables. The hypothesis to be tested is that the performance of the two classifiers are the same.
+The last example comes from ([E. Ientilucci, 2006](http://www.cis.rit.edu/~ejipci/Reports/On_Using_and_Computing_the_Kappa_Statistic.pdf)) and deals with comparing the performance of two different raters (classifiers) to see if their performance are significantly different. Suppose an experimenter has two classification systems, both trained to classify observations into one of 4 mutually exclusive categories. In order to measure the performance of each classifier, the experimenter confronted their classification labels with the ground truth for a testing dataset, writing the respective results in the form of contingency tables. The hypothesis to be tested is that the performance of the two classifiers is the same.
 
 ```           
     // Create the confusion matrix for the first sytem.
@@ -213,7 +213,7 @@ The last example comes from ([E. Ientilucci, 2006](http://www.cis.rit.edu/~ejipc
     Console.WriteLine("Significant? " + test.Significant); // false
 ```
 
-In this case, the test didn't show enough evidence to confidently reject the null hypothesis. Therefore, one should restrain from affirming anything about differences between the two systems, unless the power for the test is known. Unfortunately I could not find a clear indication in the literature about the power of a two matrix Kappa test. However, since the test statistic is asymptotically normal, one would try checking the power for this test by analysis the power of the underlying Z-test. If there is enough power, one could possibly accept the null hypothesis that there are no large differences between the two systems.
+In this case, the test didn't show enough evidence to confidently reject the null hypothesis. Therefore, one should restrain from affirming anything about differences between the two systems, unless the power for the test is known. Unfortunately, I could not find a clear indication in the literature about the power of a two matrix Kappa test. However, since the test statistic is asymptotically normal, one would try checking the power for this test by analysis the power of the underlying Z-test. If there is enough power, one could possibly accept the null hypothesis that there are no large differences between the two systems.
 
 ## Suggestions
 
