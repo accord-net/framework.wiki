@@ -5,6 +5,12 @@ _by Mathias Brandewinder_
 
 Machine Learning Projects for .NET Developers shows you how to build smarter .NET applications that learn from data, using simple algorithms and techniques that can be applied to a wide range of real-world problems. You will code each project in the familiar setting of Visual Studio, while the machine learning logic uses F#, a language ideally suited to machine learning applications in .NET. If you are new to F#, this book will give you everything you need to get started. If you are already familiar with F#, this is your chance to put the language into action in an exciting new context.
 
+# [F# High Performance](https://www.packtpub.com/application-development/f-high-performance?utm_source=accordframework&utm_medium=refferal&utm_campaign=Outreach5dollar)
+_by Eriawan Kusumawardhono_
+
+[<img src="images/books/machine-learning-projects.jpg" width="128" align="right">](https://www.packtpub.com/media/catalog/product/cache/e4d64343b1bc593f1c5348fe05efa4a6/8/0/8079cov_.jpg)
+
+This book will help you make F# applications run faster with examples you can easily break down and take into your own work. You will be able to assess the performance of the program and identify bottlenecks. Beginning with a gentle overview of concurrency features in F#, you will get to know the advanced topics of concurrency optimizations in F#, such as F# message passing agent of MailboxProcessor and further interoperation with .NET TPL. Based on this knowledge, you will be able to enhance the performance optimizations when implementing and using other F# language features.
 
 # [Mastering .NET Machine Learning](https://www.packtpub.com/big-data-and-business-intelligence/mastering-net-machine-learning)
 _by Jamie Dixon_
