@@ -472,8 +472,9 @@ var mostLikely = analysis.GoodnessOfFit[0];
 
 // The result should be Poisson(x; lambda = 0.420961)
 var result = mostLikely.Distribution.ToString();
+```
+
 As you can see, the framework could correctly guess that the samples came from a Poisson distribution.
-```csharp
 
 ## More advanced examples
 
